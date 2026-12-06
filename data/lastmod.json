@@ -722,5 +722,13 @@
  "/resources/how-to-start-a-sportsbook/": {
   "h": "043e217039dd",
   "d": "2026-12-05"
+ },
+ "/casino-wallet-integration/": {
+  "h": "4582c933e29a",
+  "d": "2026-12-06"
+ },
+ "/prediction-market-platform-development/": {
+  "h": "4ecc21c461a2",
+  "d": "2026-12-06"
  }
 }
