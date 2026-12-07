@@ -2433,6 +2433,11 @@
         "to": "/sweepstakes-casino-development/",
         "anchor": "sweepstakes casino development",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/fish-table-game-development/",
+        "anchor": "fish table software for US operators",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -2951,6 +2956,11 @@
       {
         "to": "/casino-wallet-integration/",
         "anchor": "seamless wallet integration",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/remote-gaming-server-development/",
+        "anchor": "build your own remote gaming server",
         "reason": "hub-spoke"
       }
     ],
@@ -5433,6 +5443,11 @@
       {
         "to": "/casino-wallet-integration/",
         "anchor": "casino wallet integration",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/remote-gaming-server-development/",
+        "anchor": "remote gaming server development",
         "reason": "hub-spoke"
       }
     ],
@@ -17339,6 +17354,11 @@
       {
         "to": "/slot-game-art-design/",
         "anchor": "slot game art",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/remote-gaming-server-development/",
+        "anchor": "RGS development for slot studios",
         "reason": "hub-spoke"
       }
     ],
@@ -30680,6 +30700,11 @@
         "to": "/baccarat-game-development/",
         "anchor": "baccarat game development",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/fish-table-game-development/",
+        "anchor": "fish table game development",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -38501,6 +38526,417 @@
       "/sports-exchange-development/",
       "/peer-to-peer-betting-system/",
       "/betting-exchange-software/"
+    ],
+    "audit_missing": []
+  },
+  "/fish-table-game-development/": {
+    "path": "/fish-table-game-development/",
+    "layer": "subservice",
+    "seo_title": "Fish Table Software Development | Sudonex",
+    "meta_description": "Fish table software and fish game development: server-authoritative multiplayer, configurable payout maths, anti-cheat and live ops. Talk to Sudonex.",
+    "h1": "Fish Table Software and Fish Shooting Game Development",
+    "canonical": "https://www.sudonex.com/fish-table-game-development/",
+    "body_html": "<p>Fish table software is the engine behind multiplayer fish shooting games, where players aim and fire at moving sea creatures that pay out according to their value. Building one well means a server-authoritative game loop, configurable payout maths, strong anti-abuse controls and a lightweight client that runs on ordinary phones. This guide explains each layer, and how fish games sit within a wider <a href=\"/casino-game-development-company/\">casino game development company</a> offering.</p>\n<h2 id=\"what\">What Fish Table Software Includes</h2>\n<p>A fish game looks simple on screen: a shared table, a cannon per seat and a stream of fish swimming across. Underneath, fish table software is a real-time multiplayer system with a game server, a rules engine, a wallet connection, an admin back office and a client application.</p>\n<figure class=\"post-image\"><img src=\"/images/fish-table-game-development.webp\" alt=\"Neon-lit arcade with rows of game machines, the setting for fish table and shooting games\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Operators usually commission it for one of three reasons. Some want a signature arcade title to widen a casino lobby beyond slots. Others serve markets where fish games are already popular and want a platform they control rather than a rented one. A third group builds for sweepstakes or social-style products, where the legal setup differs from regulated real-money play.</p>\n<p>The core modules are the same in each case, and they follow the structure of our wider <a href=\"/casino-game-development/\">casino game development</a> work:</p>\n<ul>\n<li>A table or room service that seats players and runs the simulation.</li>\n<li>A fish spawner and path system that decides what appears and how it moves.</li>\n<li>A hit and payout resolver that decides what each shot is worth.</li>\n<li>A wallet and session layer that debits shots and credits wins.</li>\n<li>A back office for configuration, reporting and player support.</li>\n</ul>\n<h2 id=\"gameplay\">Core Gameplay Loop, Fish Types and Weapons</h2>\n<p>The fish game loop is short: pick a bet level, fire, watch the shot travel, and collect a reward if it hits. Depth comes from variety. Small, fast fish pay little and appear often. Larger fish pay more and take more hits. Special fish trigger effects such as chain lightning, area blasts or temporary multipliers, and boss fish create shared moments that bring the whole table together.</p>\n<p>Weapons add a second layer. Players can upgrade cannons, switch bet sizes, activate freeze or lock-on tools and earn bonus rounds. Each of these changes the economics, so every power-up needs its cost, duration and expected value defined in configuration rather than hard-coded.</p>\n<p>Good design keeps the table readable. Players should always understand what hit what, how much they won and why. Clear hit feedback, restrained particle effects and consistent fish silhouettes matter more than visual spectacle, especially on small screens.</p>\n<h2 id=\"math\">Hit Probability, Payout Maths and RTP Configuration</h2>\n<p>Fish games work differently from slots. A slot outcome is decided by a spin result. A fish game decides each shot separately, usually by combining the geometry of the shot with a probability of capture that depends on the fish type and the bet.</p>\n<p>For the game itself, see how our team approaches <a href=\"/slot-game-development/\">slot game development</a>, from maths model to certified build.</p>\n<table>\n<thead><tr><th>Fish tier</th><th>Typical behaviour</th><th>Design consideration</th></tr></thead>\n<tbody>\n<tr><td>Small</td><td>Fast, frequent, low payout</td><td>Keeps the table lively and gives constant feedback</td></tr>\n<tr><td>Medium</td><td>Moderate speed, mid payout</td><td>Main source of steady play and mid-sized wins</td></tr>\n<tr><td>Large</td><td>Slow, multi-hit, high payout</td><td>Capture probability must be tuned carefully against value</td></tr>\n<tr><td>Special or boss</td><td>Rare, with effects or shared rewards</td><td>Needs caps, audit logging and clear rules for shared payouts</td></tr>\n</tbody>\n</table>\n<p>The target return to player for fish table software should be a configured number, not an accident of the code. Capture probabilities, payout values and bonus triggers all feed into the final figure, so the maths model should be simulated over very large numbers of shots before release. The same discipline described in our guide to <a href=\"/slot-game-math-rng/\">slot game math and RNG</a> applies: random outcomes come from a well-seeded generator on the server, never the client, and every configuration change is versioned.</p>\n<h2 id=\"server\">Server-Authoritative Multiplayer Architecture</h2>\n<p>Fish tables are shared real-time simulations, so the server owns the truth. Clients send intent, such as aim direction and fire, and the server decides which fish exist, where they are, whether a shot hits and what it pays. A client that renders the result but cannot influence it is the only safe design for a money game.</p>\n<h3>Game loop and transport</h3>\n<p>Each table runs a fixed-tick simulation, commonly several updates per second, and streams state deltas to clients over WebSocket. Fish paths can be defined as deterministic curves from a seed and a start time, which lets clients animate smoothly between updates while the server remains the referee.</p>\n<h3>Latency and fairness</h3>\n<p>Because players have different connection quality, the server needs lag compensation rules that decide how late-arriving shots are treated. Whatever rule is chosen should be consistent, documented and visible in the logs, since latency disputes are a common source of support tickets.</p>\n<h3>Scaling tables</h3>\n<p>Tables are naturally shardable. Stateless gateways authenticate players and route them to table workers, Redis holds ephemeral session and lobby state, and a durable store keeps wallet transactions and round logs. Workers written in Go or Node.js are a common fit, and our <a href=\"/casino-backend-development/\">casino backend development</a> services cover the wallet, session and reporting layers around them.</p>\n<h2 id=\"client\">Client Technology and Art Pipeline</h2>\n<p>Fish games are visual and animation-heavy, and many players are on mid-range phones, so client performance is a feature. There are two common routes: an HTML5 client built on Pixi.js or a similar renderer (see our <a href=\"/html5-slot-game-development/\">HTML5 game development</a> approach), which loads in a browser with no install, and a Unity client for richer effects and native distribution. Our <a href=\"/unity-slot-game-development/\">Unity game development</a> experience applies directly to the second route.</p>\n<p>Whichever you choose, the pipeline should include sprite atlases, texture compression, object pooling for bullets and fish, level-of-detail settings and a frame-rate budget that is tested on low-end devices. Audio should be compressed and lazy-loaded so the first playable frame arrives quickly.</p>\n<p>Art direction deserves early attention. Original characters, animation and sound separate a product from the many near-identical titles on the market, and original assets also avoid intellectual property problems that can arise when themes or characters are copied from existing games.</p>\n<h2 id=\"abuse\">Anti-Cheat, Bot Detection and Fraud Controls</h2>\n<p>Fish tables attract automation, because repeated aim-and-fire behaviour is easy to script. Without controls, bots can drain payout pools or distort the economy for honest players.</p>\n<figure class=\"post-image\"><img src=\"/images/fish-table-game-development-2.webp\" alt=\"Colourful tropical fish swimming underwater, the visual theme of fish shooting game development\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Layered defences work best. Server-side validation rejects impossible shot rates and out-of-range aim data. Behavioural analysis looks for inhuman timing, perfectly regular patterns and unusually efficient targeting. Device and account signals help link multi-account abuse, and collusion checks watch for coordinated play between seats at the same table.</p>\n<p>Every flagged session needs a review path in the back office, with round history, shot logs and the ability to hold withdrawals pending investigation. The aim is proportionate enforcement with evidence, not blanket bans that punish genuine players.</p>\n<h2 id=\"legal\">Legal Status, Certification and Distribution</h2>\n<p>The legal position of fish games is not uniform. Depending on the jurisdiction, a fish game may be treated as a gambling product, a skill game or a sweepstakes-style product, and regulators and courts have taken different views over time. Do not assume that a game is permitted in a market because it is common in another. Take local legal advice before launching, and confirm current licence conditions with the relevant regulator.</p>\n<p>Where the game is offered for real money in a licensed market, expect to need a certified random number generator, test-lab reports and records of the maths model. Our <a href=\"/rng-integration-testing/\">RNG integration testing</a> work covers how to prepare a build for lab review. Operators must be licensed, and players must meet the minimum age for the market.</p>\n<p>Distribution is a second question. App store policies on gambling-style content differ by store and country, which is one reason many operators combine a web client with a native wrapper. For US-facing launches, our <a href=\"/casino-app-development-company-usa/\">casino app development company in the USA</a> page explains the state-by-state realities that affect distribution.</p>\n<h2 id=\"liveops\">Live Operations, Economy Tuning and the Back Office</h2>\n<p>A fish game is a live service, not a one-off release. Operators need a back office where they can adjust configuration without a deployment: fish values, capture probabilities within approved bounds, bet limits, bonus rules and tournament schedules.</p>\n<p>Reporting should cover turnover, payouts, return per table, per-fish performance and player-level activity. Events such as timed tournaments, boss-fish campaigns and seasonal themes keep the content fresh, and a connected CRM can trigger offers based on play patterns. Responsible-gambling tools, including deposit limits, session reminders and self-exclusion, belong in the platform from the start wherever gambling rules apply.</p>\n<h2 id=\"sudonex\">How Sudonex Builds Fish Table Software</h2>\n<p>We build fish table software as a set of services: table servers, a maths and configuration service, wallet and session integration, anti-abuse tooling, an admin console and a client in HTML5 or Unity. The simulation is server-authoritative, outcomes are logged for audit, and the maths model is tested before any build reaches players.</p>\n<p>Cost and timeline depend on scope: the number of fish types and weapons, whether you need both web and native clients, the amount of original art and animation, and the certification route. A first release with a single table type usually arrives sooner than a full catalogue, and any early estimate is indicative until scoping is complete. If you want to discuss a fish game for your lobby or market, start a conversation through our <a href=\"/contact/\">contact page</a> and bring your target jurisdictions and reference titles.</p>",
+    "toc": [
+      {
+        "text": "What Fish Table Software Includes",
+        "href": "#what"
+      },
+      {
+        "text": "Core Gameplay Loop, Fish Types and Weapons",
+        "href": "#gameplay"
+      },
+      {
+        "text": "Hit Probability, Payout Maths and RTP Configuration",
+        "href": "#math"
+      },
+      {
+        "text": "Server-Authoritative Multiplayer Architecture",
+        "href": "#server"
+      },
+      {
+        "text": "Client Technology and Art Pipeline",
+        "href": "#client"
+      },
+      {
+        "text": "Anti-Cheat, Bot Detection and Fraud Controls",
+        "href": "#abuse"
+      },
+      {
+        "text": "Legal Status, Certification and Distribution",
+        "href": "#legal"
+      },
+      {
+        "text": "Live Operations, Economy Tuning and the Back Office",
+        "href": "#liveops"
+      },
+      {
+        "text": "How Sudonex Builds Fish Table Software",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is fish table software?",
+        "a": "Fish table software is the game server, client and back office behind multiplayer fish shooting games. Players aim and fire at moving fish, and the server decides hits, payouts and shared effects while logging every round for reporting and audit."
+      },
+      {
+        "q": "How does a fish game determine payouts?",
+        "a": "Each shot is resolved on the server using the fish type, bet level and a configured capture probability. Payout values and probabilities together set the return to player, which should be simulated at scale before release."
+      },
+      {
+        "q": "Is a fish table game legal?",
+        "a": "It depends on the jurisdiction and on how the product is structured. Fish games may be treated as gambling, skill games or sweepstakes products, so get local legal advice and confirm current licence conditions before launching."
+      },
+      {
+        "q": "How do you stop bots in fish games?",
+        "a": "Use server-side validation of shot rates and aim data, behavioural analysis for inhuman patterns, device and account linking, and collusion checks. Flagged sessions go to a review queue where withdrawals can be held pending investigation."
+      },
+      {
+        "q": "Which technology suits fish game development?",
+        "a": "An HTML5 client on Pixi.js runs in a browser with no install, while Unity suits richer effects and native apps. Both connect over WebSocket to a server-authoritative backend, often written in Go or Node.js."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Fish Table Game Development",
+        "provider": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        },
+        "name": "Fish Table Software Development | Sudonex",
+        "description": "Fish table software and fish game development: server-authoritative multiplayer, configurable payout maths, anti-cheat and live ops. Talk to Sudonex.",
+        "url": "https://www.sudonex.com/fish-table-game-development/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://sudonex.com/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fish Table Software and Fish Shooting Game Development",
+            "item": "https://www.sudonex.com/fish-table-game-development/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is fish table software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fish table software is the game server, client and back office behind multiplayer fish shooting games. Players aim and fire at moving fish, and the server decides hits, payouts and shared effects while logging every round for reporting and audit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does a fish game determine payouts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each shot is resolved on the server using the fish type, bet level and a configured capture probability. Payout values and probabilities together set the return to player, which should be simulated at scale before release."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a fish table game legal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the jurisdiction and on how the product is structured. Fish games may be treated as gambling, skill games or sweepstakes products, so get local legal advice and confirm current licence conditions before launching."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you stop bots in fish games?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use server-side validation of shot rates and aim data, behavioural analysis for inhuman patterns, device and account linking, and collusion checks. Flagged sessions go to a review queue where withdrawals can be held pending investigation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which technology suits fish game development?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An HTML5 client on Pixi.js runs in a browser with no install, while Unity suits richer effects and native apps. Both connect over WebSocket to a server-authoritative backend, often written in Go or Node.js."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "commercial",
+    "funnel": "BOFU",
+    "cluster": "games",
+    "primary_kw": "fish table software",
+    "secondary_kws": [
+      "fish game development",
+      "fish shooting game software",
+      "fish table game development",
+      "arcade fish game platform",
+      "multiplayer fish hunter game",
+      "fish game server architecture",
+      "skill-based fish game",
+      "fish game RTP configuration"
+    ],
+    "outbound_links": [
+      {
+        "to": "/casino-game-development-company/",
+        "anchor": "casino game development company",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/casino-app-development-company-usa/",
+        "anchor": "casino app development company in the USA",
+        "reason": "sibling"
+      },
+      {
+        "to": "/casino-game-development/",
+        "anchor": "casino game development",
+        "reason": "related"
+      },
+      {
+        "to": "/slot-game-math-rng/",
+        "anchor": "slot game math and RNG",
+        "reason": "related"
+      },
+      {
+        "to": "/rng-integration-testing/",
+        "anchor": "RNG integration testing",
+        "reason": "related"
+      },
+      {
+        "to": "/unity-slot-game-development/",
+        "anchor": "Unity game development",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/casino-game-development-company/",
+      "/casino-app-development-company-usa/"
+    ],
+    "audit_missing": []
+  },
+  "/remote-gaming-server-development/": {
+    "path": "/remote-gaming-server-development/",
+    "layer": "subservice",
+    "seo_title": "Remote Gaming Server Development for iGaming | Sudonex",
+    "meta_description": "Remote gaming server development for studios and operators: round engine, wallet API, certified RNG, replay and audit logs. Brief Sudonex on your RGS build.",
+    "h1": "Remote Gaming Server Development: Build an RGS for Your Games",
+    "canonical": "https://www.sudonex.com/remote-gaming-server-development/",
+    "body_html": "<p>A remote gaming server is the supplier-side system that holds game logic, random number generation and round state, while the operator's platform keeps the player account and money. Remote gaming server development means building that round engine, the wallet-facing API, the math and RNG layer and the audit trail, so that your games can be plugged into many operators without each one touching your code. It sits inside the wider scope of <a href=\"/igaming-api-integration/\">iGaming API integration</a>.</p>\n<h2 id=\"what\">What a Remote Gaming Server Actually Does</h2>\n<p>The easiest way to understand an RGS is by what it refuses to do. It does not own the player, the balance or the licence relationship with the end customer. It owns the outcome of a game round and the rules that produced it. The operator's platform calls it with a session token and a stake; the RGS returns a result, a win amount and a round identifier, and the operator settles the money.</p>\n<figure class=\"post-image\"><img src=\"/images/remote-gaming-server-development.webp\" alt=\"Blue server rack in a datacenter, the hardware layer behind a remote gaming server\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>That split is why studios build one. A single remote gaming server lets a supplier keep its maths and assets under its own control, push a fix once, and serve operators on different platforms. For operators, a supplier-hosted server removes the burden of hosting and certifying every game individually. Both sides gain, provided the contract between them (the API) is precise.</p>\n<p>The same pattern applies beyond slots: crash games, instant wins, table games and bingo variants can all run through a round-based server, although session length and state size differ.</p>\n<h2 id=\"architecture\">RGS Architecture: Engine, Session and Wallet Adapter</h2>\n<p>A production-ready remote gaming server is usually a set of cooperating services rather than one binary. The boundaries below keep certification scope small and let teams scale the busiest parts independently.</p>\n<ul>\n<li><strong>Game engine service:</strong> executes the certified maths model, requests random numbers, and produces the round outcome. It is stateless between rounds where the game allows.</li>\n<li><strong>Session and token service:</strong> validates launch tokens from the operator, binds a player session to a currency and language, and expires idle sessions.</li>\n<li><strong>Wallet adapter:</strong> translates a round into the operator's wallet calls and handles retries, so game code never speaks to a payment system directly.</li>\n<li><strong>Round store:</strong> persists every round in an append-only record with inputs, random draws, outcome and settlement status.</li>\n<li><strong>Configuration service:</strong> holds RTP variants, bet limits, jackpot contributions and per-operator feature flags.</li>\n</ul>\n<p>Typical implementations use Go or Node.js for the API tier, PostgreSQL for the round store, Redis for session state and Kafka for event streaming, although the right mix depends on throughput targets and the team that will run it.</p>\n<h2 id=\"lifecycle\">The Game Round Lifecycle and Core API Calls</h2>\n<p>Operators judge an RGS by how predictable its API is. Most integrations revolve around a short list of calls, and each one must be idempotent so a network retry never double-charges or double-pays a player.</p>\n<table><thead><tr><th>Call</th><th>Purpose</th><th>Key design rule</th></tr></thead><tbody>\n<tr><td>Launch / authenticate</td><td>Exchange the operator token for a game session</td><td>Short-lived signed tokens, bound to currency and player</td></tr>\n<tr><td>Balance</td><td>Show the current balance in the game client</td><td>Never cached beyond a round</td></tr>\n<tr><td>Bet / play</td><td>Debit the stake and resolve the outcome</td><td>Unique transaction ID per request</td></tr>\n<tr><td>Win / settle</td><td>Credit the payout</td><td>Retried until acknowledged</td></tr>\n<tr><td>End round</td><td>Close the round and release state</td><td>Safe to repeat</td></tr>\n<tr><td>Rollback / cancel</td><td>Reverse a debit when a round cannot complete</td><td>Reference the original transaction</td></tr>\n</tbody></table>\n<p>The hardest cases are the failures between calls: a debit that succeeded while the response was lost, or a win credit that timed out. A good design records intent first, settles second, and exposes a reconciliation endpoint so both parties can compare totals.</p>\n<h2 id=\"wallet\">Wallet Models and Operator Integration</h2>\n<p>Most operators use a seamless wallet, where the RGS calls the operator for every debit and credit. A smaller number still use a transfer model, moving funds in and out of a game-side balance. Supporting both in one remote gaming server is possible but adds reconciliation work, so decide early which models you will certify and support. Our <a href=\"/resources/igaming-api-integration-guide/\">iGaming API integration guide</a> walks through wallet, webhook and protocol choices in more depth.</p>\n<p>Security basics are non-negotiable: signed requests (for example HMAC or asymmetric signatures), IP allow-listing, TLS everywhere, replay protection through timestamps and nonces, and strict schema validation. Operators will also expect sandbox credentials, a test wallet that can simulate failures, and versioned API documentation.</p>\n<h2 id=\"rng\">RNG, Maths Models and the Certification Boundary</h2>\n<p>The RGS is where certification attaches. Test laboratories such as GLI, BMM Testlabs and iTech Labs typically examine the RNG, the maths model, the game rules and the integrity of the round record. Keeping those pieces in a small, well-defined component means a change elsewhere, such as a lobby update, does not force re-testing. Confirm current requirements with the lab and the regulator for each market, because they differ by jurisdiction.</p>\n<p>Design choices that help certification include a single code path for random draws, deterministic replay of any round from stored inputs, version-stamped maths files, and a clear separation between configurable RTP variants and the core logic. Our <a href=\"/rng-integration-testing/\">RNG integration testing</a> service covers the evidence labs usually ask for.</p>\n<p>Provably fair or blockchain-seeded randomness can be added for crypto-facing products, but it still needs to sit alongside conventional audit records where a licence demands them.</p>\n<h2 id=\"scale\">Scaling, Latency and Resilience</h2>\n<p>Game traffic is spiky. A popular launch, a streamer or a tournament can multiply rounds per second within minutes, and the server is judged on how steady response times stay. Practical measures include horizontal scaling of stateless game engines, partitioning round data by operator or time, queueing settlement retries, and keeping hot session state in Redis rather than the primary database.</p>\n<figure class=\"post-image\"><img src=\"/images/remote-gaming-server-development-2.webp\" alt=\"Rows of server racks in a data center hosting game rounds for a remote gaming server\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Plan for dependency failure too. If an operator's wallet slows down, the RGS needs timeouts, circuit breakers and a clear policy for unfinished rounds. Multi-region deployment, health checks and automated failover reduce the blast radius of an outage, and a staged release process lets you roll out game updates to a small share of operators first. Our <a href=\"/casino-backend-development/\">casino backend development</a> practice applies the same patterns to full platforms.</p>\n<h2 id=\"audit\">Replay, Reporting and the Audit Trail</h2>\n<p>Regulators and operators both need to answer one question months later: what exactly happened in this round? A remote gaming server should store enough to reconstruct it, including the stake, game version, random inputs, outcome, wallet transaction references and timestamps. Retention periods vary by market, so make them configurable rather than hard-coded.</p>\n<p>Reporting adds the commercial view: gross gaming revenue by game and operator, realised against theoretical RTP, bonus and free-spin usage, and error rates by call. Dashboards that compare realised and theoretical return over large samples help spot configuration mistakes early. Player support also benefits from a round-lookup tool that shows a customer's disputed round without engineering involvement.</p>\n<h2 id=\"how\">How Sudonex Builds a Remote Gaming Server</h2>\n<p>We start from your game portfolio and the operators you want to reach, then specify the API contract before writing engine code. Delivery typically moves through discovery and API design, a thin vertical slice with one game, wallet adapter and sandbox, then hardening, load testing and lab preparation. We build in Go or Node.js with PostgreSQL, Redis and Kafka where they fit, and hand over source code, documentation and runbooks so you own the result.</p>\n<p>If your goal is distribution rather than hosting your own server, we also connect games to a <a href=\"/casino-game-aggregator-api/\">casino game aggregator API</a>, and for the content itself our <a href=\"/slot-game-development/\">slot game development</a> team can supply maths and art. The wider platform context is covered under <a href=\"/igaming-software-development/\">iGaming software development</a>.</p>\n<h2 id=\"timeline\">Timeline, Cost Drivers and Pitfalls</h2>\n<p>Timelines depend on how many game types, wallet models and operator integrations you need. A single-game proof of concept with one wallet model is a matter of weeks, while a multi-game, multi-operator server with lab-ready evidence generally takes several months. Treat any figure as indicative until a scoping call, because certification queues and operator onboarding sit partly outside your control.</p>\n<p>The cost drivers are predictable: number of game types, certification scope, wallet and currency support, jackpot or tournament features, reporting depth and uptime commitments. Common pitfalls include non-idempotent calls, mixing game logic with wallet code, skipping replay tooling, and underestimating the effort of operator-specific quirks. Operators must hold the appropriate licence for the markets they serve, and play is restricted to adults of legal age in each jurisdiction.</p>\n<p>Planning an RGS? <a href=\"/contact/\">Contact Sudonex</a> with your game list and target operators, and we will outline an architecture and delivery plan.</p>",
+    "toc": [
+      {
+        "text": "What a Remote Gaming Server Actually Does",
+        "href": "#what"
+      },
+      {
+        "text": "RGS Architecture: Engine, Session and Wallet Adapter",
+        "href": "#architecture"
+      },
+      {
+        "text": "The Game Round Lifecycle and Core API Calls",
+        "href": "#lifecycle"
+      },
+      {
+        "text": "Wallet Models and Operator Integration",
+        "href": "#wallet"
+      },
+      {
+        "text": "RNG, Maths Models and the Certification Boundary",
+        "href": "#rng"
+      },
+      {
+        "text": "Scaling, Latency and Resilience",
+        "href": "#scale"
+      },
+      {
+        "text": "Replay, Reporting and the Audit Trail",
+        "href": "#audit"
+      },
+      {
+        "text": "How Sudonex Builds a Remote Gaming Server",
+        "href": "#how"
+      },
+      {
+        "text": "Timeline, Cost Drivers and Pitfalls",
+        "href": "#timeline"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is a remote gaming server?",
+        "a": "A remote gaming server is the supplier-side system that runs game logic, generates random outcomes and records each round, while the operator's platform manages the player account and wallet. Operators call it through an API for every bet and win."
+      },
+      {
+        "q": "What is the difference between an RGS and a game aggregator?",
+        "a": "An RGS hosts and runs the games of one supplier. An aggregator sits in front of many suppliers and gives operators a single integration. Studios build or use an RGS to run games, then connect to aggregators for wider distribution."
+      },
+      {
+        "q": "Does a remote gaming server need certification?",
+        "a": "In most regulated markets the RNG, maths model and round integrity are tested by an accredited laboratory such as GLI, BMM Testlabs or iTech Labs. Requirements differ by jurisdiction, so confirm them with the lab and regulator before you build."
+      },
+      {
+        "q": "Which technologies are used to build an RGS?",
+        "a": "Common choices are Go or Node.js for the API tier, PostgreSQL for round storage, Redis for sessions and Kafka for events. The right selection depends on expected rounds per second, team skills and the operators you intend to integrate with."
+      },
+      {
+        "q": "How long does remote gaming server development take?",
+        "a": "A single-game proof of concept with one wallet model typically takes weeks, while a multi-game, multi-operator server with certification evidence generally takes several months. Scope, wallet models and lab schedules drive the range, so confirm timing after scoping."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Remote Gaming Server Development",
+        "provider": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        },
+        "name": "Remote Gaming Server Development for iGaming | Sudonex",
+        "description": "Remote gaming server development for studios and operators: round engine, wallet API, certified RNG, replay and audit logs. Brief Sudonex on your RGS build.",
+        "url": "https://www.sudonex.com/remote-gaming-server-development/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://sudonex.com/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Remote Gaming Server Development: Build an RGS for Your Games",
+            "item": "https://www.sudonex.com/remote-gaming-server-development/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a remote gaming server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A remote gaming server is the supplier-side system that runs game logic, generates random outcomes and records each round, while the operator's platform manages the player account and wallet. Operators call it through an API for every bet and win."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between an RGS and a game aggregator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An RGS hosts and runs the games of one supplier. An aggregator sits in front of many suppliers and gives operators a single integration. Studios build or use an RGS to run games, then connect to aggregators for wider distribution."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a remote gaming server need certification?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In most regulated markets the RNG, maths model and round integrity are tested by an accredited laboratory such as GLI, BMM Testlabs or iTech Labs. Requirements differ by jurisdiction, so confirm them with the lab and regulator before you build."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which technologies are used to build an RGS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Common choices are Go or Node.js for the API tier, PostgreSQL for round storage, Redis for sessions and Kafka for events. The right selection depends on expected rounds per second, team skills and the operators you intend to integrate with."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does remote gaming server development take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A single-game proof of concept with one wallet model typically takes weeks, while a multi-game, multi-operator server with certification evidence generally takes several months. Scope, wallet models and lab schedules drive the range, so confirm timing after scoping."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "commercial",
+    "funnel": "BOFU",
+    "cluster": "igaming-api",
+    "primary_kw": "remote gaming server",
+    "secondary_kws": [
+      "rgs development",
+      "rgs integration casino games",
+      "rgs architecture",
+      "game round lifecycle api",
+      "custom rgs for slot studios",
+      "rgs and aggregator integration",
+      "game server audit trail",
+      "rgs build timeline"
+    ],
+    "outbound_links": [
+      {
+        "to": "/igaming-api-integration/",
+        "anchor": "iGaming API integration",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/resources/igaming-api-integration-guide/",
+        "anchor": "iGaming API integration guide",
+        "reason": "related"
+      },
+      {
+        "to": "/rng-integration-testing/",
+        "anchor": "RNG integration testing",
+        "reason": "related"
+      },
+      {
+        "to": "/casino-backend-development/",
+        "anchor": "casino backend development",
+        "reason": "related"
+      },
+      {
+        "to": "/casino-game-aggregator-api/",
+        "anchor": "casino game aggregator API",
+        "reason": "sibling"
+      },
+      {
+        "to": "/slot-game-development/",
+        "anchor": "slot game development",
+        "reason": "sibling"
+      }
+    ],
+    "inbound_from": [
+      "/igaming-api-integration/",
+      "/casino-game-aggregator-api/",
+      "/slot-game-development/"
     ],
     "audit_missing": []
   }
