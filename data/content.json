@@ -3178,6 +3178,11 @@
         "to": "/igaming-geolocation-compliance/",
         "anchor": "iGaming geolocation",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/gli-19-certification/",
+        "anchor": "GLI-19 certification guide",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -16760,6 +16765,11 @@
         "to": "/virtual-sports-betting-software/",
         "anchor": "virtual sports betting software",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/gli-19-certification/",
+        "anchor": "what GLI-19 requires of an RNG",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -20695,6 +20705,11 @@
         "to": "/casino-licensing-compliance/",
         "anchor": "casino licensing and compliance services",
         "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/resources/gli-19-certification/",
+        "anchor": "GLI-19 certification requirements",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -26844,6 +26859,11 @@
         "to": "/player-account-management-system/",
         "anchor": "player account management system",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/how-online-casinos-make-money/",
+        "anchor": "how online casinos make money",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -28472,6 +28492,11 @@
         "to": "/resources/how-to-launch-igaming-startup/",
         "anchor": "how to launch an iGaming startup",
         "reason": "orphan-fix"
+      },
+      {
+        "to": "/resources/how-online-casinos-make-money/",
+        "anchor": "online casino revenue guide",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -38937,6 +38962,420 @@
       "/igaming-api-integration/",
       "/casino-game-aggregator-api/",
       "/slot-game-development/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/gli-19-certification/": {
+    "path": "/resources/gli-19-certification/",
+    "layer": "resource",
+    "seo_title": "GLI-19 Certification Explained: Scope and Checklist | Sudonex",
+    "meta_description": "GLI-19 certification explained: what the interactive gaming systems standard covers, how it compares with GLI-33, and a prep checklist. Talk to Sudonex first.",
+    "h1": "GLI-19 Certification Explained: Scope, Evidence and Checklist",
+    "canonical": "https://www.sudonex.com/resources/gli-19-certification/",
+    "body_html": "<p>GLI-19 is the Gaming Laboratories International standard for interactive gaming systems, and a GLI-19 certification is the lab's written confirmation that an online platform's core systems meet it. Regulators in many markets either name the standard directly or accept it as the baseline for their own technical rules. This guide explains what it covers, how to prepare evidence, and where it fits within <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a>.</p>\n<h2 id=\"what\">What GLI-19 Covers and Who Needs It</h2>\n<p>The standard is written for the whole interactive system rather than a single game. It applies to the platform that registers players, holds their funds, offers games and records every transaction. A game supplier's content is usually tested under related standards, while the operator-facing platform answers to this one.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-gli-19-certification.webp\" alt=\"Developer reviewing source code on a tablet as part of GLI-19 testing\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Whether you need a certificate depends on the licence and market. Some regulators issue their own technical rules and use a lab to test against them, others recognise a lab report from a named test house, and a few give flexibility on which lab you pick. Always ask the regulator or your licensing adviser which standard and which version applies, because jurisdictions adopt revisions on their own schedules.</p>\n<p>The practical point for founders: certification is rarely optional once you take real-money play. It sits on the critical path between a finished build and a live launch.</p>\n<p>It also affects commercial conversations. Payment providers, aggregators and enterprise partners frequently ask for a lab report or a clear certification timeline before they onboard a new operator, so the report often matters to partners as much as the licence itself. Budget time for it in the launch plan from the first sprint, not the last.</p>\n<h2 id=\"domains\">The Main Requirement Areas in Plain English</h2>\n<p>The standard is organised around themes. Names and numbering vary by version, so treat the list below as a map of what labs typically examine rather than a copy of the text.</p>\n<ul>\n<li><strong>Player accounts and funds:</strong> registration, authentication, balance handling, deposits and withdrawals, and protection of player money in the system.</li>\n<li><strong>Game integrity:</strong> fair outcomes, published rules, return-to-player behaviour, and what happens when a round is interrupted.</li>\n<li><strong>Randomness:</strong> how random numbers are produced, seeded, scaled to game outcomes and protected from tampering.</li>\n<li><strong>Security and data:</strong> encryption in transit, access control, privileged-user management, change control and secure logging.</li>\n<li><strong>Logging and reporting:</strong> an auditable record of significant events, plus reports regulators and operators can rely on.</li>\n<li><strong>Responsible gambling controls:</strong> limits, self-exclusion hooks and session reminders where required.</li>\n<li><strong>Remote access and environments:</strong> how production is administered and how test and live separation is maintained.</li>\n</ul>\n<p>Notice how much of this is engineering discipline rather than game design. Labs look at how you build and run, not only at what the player sees.</p>\n<h2 id=\"rng\">How a GLI-Certified RNG Fits In</h2>\n<p>A GLI certified RNG is one input to the larger certificate. Labs review the generator and seeding approach, then run statistical tests on large output samples and examine how raw numbers are mapped to outcomes such as reel positions or card orders. Scaling mistakes, such as modulo bias, are a classic finding.</p>\n<p>If your games come from third-party studios, their RNG and maths are usually certified separately, and your platform certification covers how you integrate them. If you build your own games, the generator, maths and platform evidence may be submitted together. Our <a href=\"/rng-integration-testing/\">RNG integration testing</a> page describes the evidence package, and the <a href=\"/resources/igaming-certification-testing-guide/\">iGaming certification testing guide</a> compares test houses and timelines.</p>\n<h2 id=\"compare\">GLI-19 vs GLI-33 and Other GLI Standards</h2>\n<p>GLI publishes a family of standards, and teams often mix them up. The table gives the short version. Confirm the exact scope with the lab, since a product that spans verticals can need more than one.</p>\n<table><thead><tr><th>Standard</th><th>Typically applies to</th><th>Think of it as</th></tr></thead><tbody>\n<tr><td>GLI-19</td><td>Interactive gaming systems: online casino, poker and similar platforms</td><td>The platform and its game integrity</td></tr>\n<tr><td>GLI-33</td><td>Event wagering systems: sportsbook and betting platforms</td><td>The bet, odds and settlement side</td></tr>\n<tr><td>GLI-11</td><td>Gaming devices: slot machines and their game programs</td><td>The device or game program itself</td></tr>\n</tbody></table>\n<p>Operators that run both casino and sportsbook products should plan for GLI-33 event wagering evidence alongside the casino work. Sportsbook-specific topics include odds integrity, bet settlement, voided events and market suspension, which an <a href=\"/igaming-software-development/\">iGaming software development</a> partner should have mapped before the build starts. For product context, see our <a href=\"/sportsbook-software/\">sportsbook software</a> overview.</p>\n<h2 id=\"process\">The Certification Process From Submission to Report</h2>\n<p>Most labs follow a similar flow. You submit documentation and a build, the lab reviews and tests it, you answer queries, and the lab issues a report and certificate for the tested version.</p>\n<ol>\n<li><strong>Scoping:</strong> agree standard, version, jurisdiction and which components are in scope.</li>\n<li><strong>Submission:</strong> deliver the technical file, source or access as requested, and a stable test environment.</li>\n<li><strong>Testing:</strong> the lab exercises functions, reviews code or configuration, and runs statistical and security checks.</li>\n<li><strong>Queries and fixes:</strong> findings come back as questions or required changes; each fix may need re-test.</li>\n<li><strong>Report and certificate:</strong> tied to a specific build identifier, which is why release discipline matters.</li>\n<li><strong>Regulator submission:</strong> the lab report supports your licence or product approval application.</li>\n</ol>\n<p>Timelines depend on lab queue, scope and how many query rounds you need, so confirm them in the engagement letter rather than assuming a fixed duration.</p>\n<h2 id=\"file\">Building the Technical File Labs Expect</h2>\n<p>The technical file is the biggest preventable delay. It describes your system so a reviewer can judge it without guessing. A solid file generally includes:</p>\n<figure class=\"post-image\"><img src=\"/images/resources-gli-19-certification-2.webp\" alt=\"Auditor reading compliance documents for gaming certification evidence review\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<ul>\n<li>an architecture overview showing components, data flows and trust boundaries;</li>\n<li>a description of the wallet and ledger logic, including how failed or duplicated transactions are handled;</li>\n<li>game rules, maths summaries and RTP configuration for each title;</li>\n<li>RNG design, seeding and scaling description;</li>\n<li>security policies, access control, key management and change-control procedures;</li>\n<li>logging schema, retention settings and report samples;</li>\n<li>a build and version identification method, so the certified build can be matched in production.</li>\n</ul>\n<p>Writing this document while you design, instead of after, usually exposes gaps early. For a deeper look at the commercial side of that process, see <a href=\"/resources/igaming-api-integration-guide/\">our iGaming API integration guide</a>, which covers the interfaces labs often ask to see.</p>\n<h2 id=\"checklist\">A Pre-Submission Checklist</h2>\n<p>Before you book lab time, run through these questions internally. Any \"no\" is worth fixing first.</p>\n<ul>\n<li>Do we know which standard, version and regulator rules apply to each target market?</li>\n<li>Is there one reproducible build with a visible version identifier?</li>\n<li>Can we replay any game round from stored data?</li>\n<li>Are administrative actions logged with user, time and reason?</li>\n<li>Have we tested what happens when a payment, game call or database write fails halfway?</li>\n<li>Are production credentials, keys and remote access policies documented and enforced?</li>\n<li>Are responsible gambling limits enforced on the server, not only in the interface?</li>\n<li>Is there a controlled process for changes after certification?</li>\n</ul>\n<p>Independent testing before submission pays for itself: a <a href=\"/security-audit-penetration-testing/\">security audit and penetration test</a> often surfaces access-control and session issues that a lab would otherwise raise as formal findings.</p>\n<p>The change-control point matters because a certificate covers the tested build. Later changes are usually classified by impact, and significant ones may need lab review or regulator notification, so agree a classification approach with the lab in advance.</p>\n<h2 id=\"mistakes\">Common Mistakes When Preparing for GLI-19</h2>\n<p>The same issues recur across projects. Late discovery of logging gaps tops the list, followed by wallet edge cases, weak access control on admin tools (our <a href=\"/resources/casino-security-guide/\">casino security guide</a> covers the basics) and unclear separation of test and live environments. Another frequent mistake is certifying a build and then shipping a quick hotfix without checking whether it affects scope.</p>\n<p>Teams also underestimate coordination: game suppliers, payment providers and your own engineers all produce evidence, and someone must own the file. Assign a single certification owner early, and keep a change log tied to build numbers.</p>\n<p>A final trap is treating the certificate as the finish line. Licensing, payment onboarding and operational readiness still follow, as covered in the licensing guidance above, so keep the schedule realistic.</p>\n<h2 id=\"sudonex\">How Sudonex Helps With Certification Readiness</h2>\n<p>Sudonex designs platforms with lab review in mind: append-only ledgers, round replay, structured logs, role-based admin access and versioned releases. We help assemble the technical file, prepare test environments and respond to lab queries, while your licensing adviser handles the regulatory strategy. Operators must be licensed for the markets they serve, and games are for adults of legal age only.</p>\n<p>If you are planning a launch and want a candid view of certification scope before you commit budget, <a href=\"/contact/\">talk to Sudonex</a>.</p>",
+    "toc": [
+      {
+        "text": "What GLI-19 Covers and Who Needs It",
+        "href": "#what"
+      },
+      {
+        "text": "The Main Requirement Areas in Plain English",
+        "href": "#domains"
+      },
+      {
+        "text": "How a GLI-Certified RNG Fits In",
+        "href": "#rng"
+      },
+      {
+        "text": "GLI-19 vs GLI-33 and Other GLI Standards",
+        "href": "#compare"
+      },
+      {
+        "text": "The Certification Process From Submission to Report",
+        "href": "#process"
+      },
+      {
+        "text": "Building the Technical File Labs Expect",
+        "href": "#file"
+      },
+      {
+        "text": "A Pre-Submission Checklist",
+        "href": "#checklist"
+      },
+      {
+        "text": "Common Mistakes When Preparing for GLI-19",
+        "href": "#mistakes"
+      },
+      {
+        "text": "How Sudonex Helps With Certification Readiness",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is GLI-19?",
+        "a": "GLI-19 is the Gaming Laboratories International standard for interactive gaming systems. It sets technical requirements for online platforms, covering areas such as player accounts, game integrity, randomness, security and logging. Regulators may adopt it directly or use it as a baseline."
+      },
+      {
+        "q": "Is GLI-19 certification mandatory?",
+        "a": "It depends on the licence and market. Some regulators require testing against GLI-19 or an equivalent technical standard, while others publish their own rules. Check the standard and version your target regulator accepts before you finalise your build plan."
+      },
+      {
+        "q": "What is the difference between GLI-19 and GLI-33?",
+        "a": "GLI-19 applies to interactive gaming systems such as online casinos, while GLI-33 applies to event wagering systems such as sportsbooks. A business running both verticals should expect to prepare evidence for each, and confirm scope with the test lab."
+      },
+      {
+        "q": "Does a GLI certified RNG replace platform certification?",
+        "a": "No. A certified RNG covers the generator and its output, but the platform still needs testing for wallets, logging, security and game integration. Suppliers usually certify games separately, and your platform certificate covers how you integrate them."
+      },
+      {
+        "q": "How long does the certification process take?",
+        "a": "Duration depends on lab queue, scope, document quality and how many query rounds arise. Well-prepared teams with a complete technical file and stable test environment usually move faster. Confirm timing in the lab's engagement letter rather than relying on generic estimates."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "GLI-19 Certification Explained: Scope, Evidence and Checklist",
+        "author": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://www.sudonex.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://www.sudonex.com/"
+        },
+        "description": "GLI-19 certification explained: what the interactive gaming systems standard covers, how it compares with GLI-33, and a prep checklist. Talk to Sudonex first."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "GLI-19 Certification Explained: Scope, Evidence and Checklist",
+            "item": "https://www.sudonex.com/resources/gli-19-certification/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is GLI-19?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GLI-19 is the Gaming Laboratories International standard for interactive gaming systems. It sets technical requirements for online platforms, covering areas such as player accounts, game integrity, randomness, security and logging. Regulators may adopt it directly or use it as a baseline."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is GLI-19 certification mandatory?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the licence and market. Some regulators require testing against GLI-19 or an equivalent technical standard, while others publish their own rules. Check the standard and version your target regulator accepts before you finalise your build plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between GLI-19 and GLI-33?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GLI-19 applies to interactive gaming systems such as online casinos, while GLI-33 applies to event wagering systems such as sportsbooks. A business running both verticals should expect to prepare evidence for each, and confirm scope with the test lab."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a GLI certified RNG replace platform certification?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A certified RNG covers the generator and its output, but the platform still needs testing for wallets, logging, security and game integration. Suppliers usually certify games separately, and your platform certificate covers how you integrate them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does the certification process take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Duration depends on lab queue, scope, document quality and how many query rounds arise. Well-prepared teams with a complete technical file and stable test environment usually move faster. Confirm timing in the lab's engagement letter rather than relying on generic estimates."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "informational",
+    "funnel": "MOFU",
+    "cluster": "compliance",
+    "primary_kw": "gli-19",
+    "secondary_kws": [
+      "gli-19 standard online gaming systems",
+      "gli-33 event wagering",
+      "gli certified rng",
+      "gli-19 checklist",
+      "interactive gaming systems certification",
+      "online casino platform certification",
+      "gli-19 technical file",
+      "gli-19 vs gli-33"
+    ],
+    "outbound_links": [
+      {
+        "to": "/casino-licensing-compliance/",
+        "anchor": "casino licensing and compliance",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/rng-integration-testing/",
+        "anchor": "RNG integration testing",
+        "reason": "sibling"
+      },
+      {
+        "to": "/resources/igaming-certification-testing-guide/",
+        "anchor": "iGaming certification testing guide",
+        "reason": "sibling"
+      },
+      {
+        "to": "/igaming-software-development/",
+        "anchor": "iGaming software development",
+        "reason": "related"
+      },
+      {
+        "to": "/sportsbook-software/",
+        "anchor": "sportsbook software",
+        "reason": "related"
+      },
+      {
+        "to": "/resources/igaming-api-integration-guide/",
+        "anchor": "our iGaming API integration guide",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/casino-licensing-compliance/",
+      "/resources/igaming-certification-testing-guide/",
+      "/rng-integration-testing/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/how-online-casinos-make-money/": {
+    "path": "/resources/how-online-casinos-make-money/",
+    "layer": "resource",
+    "seo_title": "How Do Online Casinos Make Money? House Edge Guide | Sudonex",
+    "meta_description": "How do online casinos make money? See how house edge, RTP, GGR, bonuses and costs work, then talk to Sudonex about building a casino platform.",
+    "h1": "How Do Online Casinos Make Money? The Economics Explained",
+    "canonical": "https://www.sudonex.com/resources/how-online-casinos-make-money/",
+    "body_html": "<p>How do online casinos make money? Almost entirely through the house edge: each game is built so that, across a very large number of bets, it returns slightly less to players than it takes in, and that gap is the operator's gross gaming revenue (GGR). This guide walks through the mechanics - RTP, variance, game mix, bonuses, fees and taxes - and links them to the decisions you make when specifying <a href=\"/online-casino-software/\">online casino software</a>. Online gambling is for adults only (18+ or 21+ depending on the jurisdiction) and operators must hold the right license.</p>\n<h2 id=\"short-answer\">How Do Online Casinos Make Money? The Short Answer</h2>\n<p>An online casino earns a small, predictable percentage of every amount wagered. Players win and lose in the short term, sometimes dramatically, but the maths of each game guarantees that the average outcome over millions of rounds sits slightly in the operator's favour. That edge is not a trick. It is published in game rules, tested by independent labs and enforced by regulators.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-how-online-casinos-make-money.webp\" alt=\"Roulette table with colourful chips, the house-edge games that drive online casino revenue\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Three ideas explain nearly everything else in this guide. First, <strong>turnover</strong> (the total amount staked) is the raw material. Second, the <strong>house edge</strong> converts turnover into GGR. Third, a stack of costs - bonuses, payment fees, game royalties, marketing, taxes and staff - sits between GGR and profit. A casino with high turnover but heavy bonus spending can earn less than a smaller, tightly run competitor, which is why unit economics matter as much as traffic.</p>\n<h2 id=\"house-edge\">House Edge and RTP: The Math Behind Every Bet</h2>\n<p>Return to player (RTP) is the share of stakes a game pays back over its theoretical lifetime, and the house edge is simply 100% minus RTP. A slot configured at 96% RTP keeps 4% of turnover in theory. Because outcomes are driven by a certified random number generator (RNG), no individual spin is predictable, yet the long-run average converges on the designed figure.</p>\n<p>Two further terms matter. <strong>Volatility</strong> describes how bumpy the ride is: a high-volatility slot pays rarely but heavily, while a low-volatility one pays small wins often. Volatility does not change the long-run edge, but it changes how far real results drift from theory in any given week. <strong>Hold</strong> is the actual percentage the casino kept in a period, which will differ from the theoretical edge until volume is large enough. For a deeper look at how designers tune these numbers, see our guide to <a href=\"/resources/slot-game-math-rtp/\">slot game math and RTP</a>.</p>\n<h2 id=\"worked-example\">A Worked Example With Illustrative Numbers</h2>\n<p>To make the question of how do online casinos make money concrete, the figures below are invented purely to show the mechanics, not to describe any real operator. Suppose players stake 1,000,000 units on a slot at 96% RTP in a month.</p>\n<p>Teams that also need a player-facing app can see how we approach <a href=\"/casino-app-development/\">casino app development</a> from design to certification.</p>\n<table>\n<thead><tr><th>Line item</th><th>Illustrative amount</th><th>Note</th></tr></thead>\n<tbody>\n<tr><td>Turnover (stakes)</td><td>1,000,000</td><td>Total amount wagered</td></tr>\n<tr><td>Paid back as wins</td><td>960,000</td><td>Matches the 96% RTP in theory</td></tr>\n<tr><td>GGR (theoretical)</td><td>40,000</td><td>Stakes minus winnings</td></tr>\n<tr><td>Bonus cost</td><td>8,000</td><td>Free spins and match credit redeemed</td></tr>\n<tr><td>Payment and game fees</td><td>5,000</td><td>PSP charges and content royalties</td></tr>\n<tr><td>Net gaming revenue (NGR)</td><td>27,000</td><td>Before tax and overheads</td></tr>\n</tbody>\n</table>\n<p>Even in this simplified case, a 4% edge becomes an NGR of roughly 2.7% of turnover before gaming tax, marketing and payroll. Real operators report different ratios, and the exact definition of NGR varies by jurisdiction and accounting policy, so treat any benchmark with care.</p>\n<h2 id=\"by-game\">Where the Margin Comes From, Game by Game</h2>\n<p>When people ask how do online casinos make money, the answer differs by vertical, because each product earns its margin in a different way, and a healthy casino usually blends several of them. The table summarises the general pattern; actual edges depend on rules, paytables and limits chosen by the operator or studio.</p>\n<table>\n<thead><tr><th>Product</th><th>How the margin is earned</th><th>Typical character</th></tr></thead>\n<tbody>\n<tr><td>Slots</td><td>Configured RTP below 100% on every spin</td><td>High volume, most of the revenue in many casinos</td></tr>\n<tr><td>Table games</td><td>Rule-based edge, for example the zero on a roulette wheel</td><td>Lower edge per bet, long sessions</td></tr>\n<tr><td>Live dealer</td><td>Same table edges, plus studio and dealer cost</td><td>Higher operating cost, strong retention</td></tr>\n<tr><td>Sportsbook</td><td>Margin (overround) built into the odds</td><td>Event-driven, exposed to results</td></tr>\n<tr><td>Jackpot games</td><td>A slice of each stake feeds the prize pool</td><td>Marketing value, pooled liability</td></tr>\n</tbody>\n</table>\n<p>Operators running a sportsbook alongside a casino can cross-sell the same wallet, which is one reason integrated platforms such as <a href=\"/live-casino-software/\">live casino software</a> and <a href=\"/sportsbook-software/\">sportsbook software</a> often share account, payment and bonus modules.</p>\n<h2 id=\"variance\">Variance, Bonuses and Why Reported Revenue Is Not Profit</h2>\n<p>Anyone asking how do online casinos make money should also ask how they lose it. Short-term variance means a single large win can erase a day or a week of GGR, especially on a young platform with modest volume. Mature operators smooth this through volume, stake limits, jackpot controls and, for sports, trading and hedging.</p>\n<p>Bonuses are the second moving part. A welcome offer, free spins or reload bonus is a marketing cost recorded against revenue, and wagering requirements determine how much of it is ever converted to withdrawable cash. Poorly designed promotions attract bonus hunters who extract value without producing GGR. A flexible bonus engine with per-product contribution weights, expiry rules and abuse detection protects margin, and it belongs in the platform specification from day one rather than as a later add-on.</p>\n<h2 id=\"costs\">The Costs That Sit Between GGR and Profit</h2>\n<p>Any honest answer to how do online casinos make money has to include the costs: GGR is a revenue line, not a profit line. The main deductions are worth listing, because each one maps to something you must build or buy:</p>\n<figure class=\"post-image\"><img src=\"/images/resources-how-online-casinos-make-money-2.webp\" alt=\"Stacks of gold coins with a dollar sign, representing online casino revenue and profit margins\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<ul>\n<li><strong>Game content:</strong> studios usually charge a revenue share or license fee per aggregated title.</li>\n<li><strong>Payments:</strong> PSP fees, chargeback losses, currency conversion and, for crypto, network and conversion costs.</li>\n<li><strong>Gaming tax and levies:</strong> rates and bases vary widely by jurisdiction, so confirm current rules with counsel.</li>\n<li><strong>Compliance:</strong> licensing, KYC and AML tooling, audits and responsible-gambling programmes.</li>\n<li><strong>Acquisition:</strong> affiliate commissions, paid media, CRM and retention spend.</li>\n<li><strong>Platform and people:</strong> hosting, support, fraud and risk teams, and the technology team.</li>\n</ul>\n<p>The <a href=\"/online-casino-business/\">online casino business</a> overview covers the cost stack in more detail, and our <a href=\"/resources/casino-software-cost-guide/\">casino software cost guide</a> shows what the technology portion typically involves.</p>\n<h2 id=\"players\">Different Players Pay Differently: Casuals, VIPs and Retention</h2>\n<p>Revenue is rarely spread evenly. In most player databases a minority of customers generate a large share of GGR, while many others deposit once or twice and leave. This concentration shapes the business: VIP hosting, tailored limits and personal service matter, but so do the safeguards. Responsible gambling tools such as deposit limits, reality checks and self-exclusion are mandatory in regulated markets and protect vulnerable players and the operator's license alike.</p>\n<p>Retention is cheaper than acquisition, so lifetime value drives marketing budgets. Segmentation, lifecycle campaigns and loyalty tiers inside an <a href=\"/igaming-crm-solutions/\">iGaming CRM</a> turn first-time depositors into repeat players, provided messages respect consent rules and affordability checks. Revenue built on pressure or ignored warning signs tends to attract regulatory action sooner or later.</p>\n<h2 id=\"licence\">Why the License and Jurisdiction Change the Economics</h2>\n<p>The same game mix produces different results depending on where you operate. Tax regimes, mandatory contributions to player protection, advertising restrictions, payment availability and local certification all change margins. A heavily regulated market may offer deeper, more trusted demand but a higher compliance burden, while lighter regimes can reduce entry cost but may limit banking options and brand credibility. Our overview of <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a> explains how these trade-offs show up in practice.</p>\n<p>It also affects revenue recognition. Some regulators publish reporting formats and certify the systems that calculate GGR, which means the reporting layer of your platform is a compliance asset as well as a management tool.</p>\n<h2 id=\"build\">What This Means If You Are Building a Platform</h2>\n<p>With the question of how do online casinos make money answered, the economics translate into concrete product requirements. You need an auditable wallet and ledger so GGR, bonus cost and NGR reconcile to the cent, a bonus engine with product weighting and abuse rules, reporting by game, provider, payment method and player segment, and risk controls that cap exposure. Those capabilities are cheaper to design in than to retrofit.</p>\n<p><strong>How Sudonex builds it:</strong> we develop the wallet, bonus engine, reporting and back-office tooling as connected modules on our <a href=\"/resources/how-to-build-online-casino/\">online casino build framework</a>, with certified RNG integration and configurable RTP handling per game. We do not promise revenue outcomes, because they depend on market, licensing and marketing execution, but we do make sure the numbers your team sees are accurate and auditable. If you are modelling a launch, <a href=\"/contact/\">talk to the Sudonex team</a> about the platform, payments and compliance scope.</p>",
+    "toc": [
+      {
+        "text": "How Do Online Casinos Make Money? The Short Answer",
+        "href": "#short-answer"
+      },
+      {
+        "text": "House Edge and RTP: The Math Behind Every Bet",
+        "href": "#house-edge"
+      },
+      {
+        "text": "A Worked Example With Illustrative Numbers",
+        "href": "#worked-example"
+      },
+      {
+        "text": "Where the Margin Comes From, Game by Game",
+        "href": "#by-game"
+      },
+      {
+        "text": "Variance, Bonuses and Why Reported Revenue Is Not Profit",
+        "href": "#variance"
+      },
+      {
+        "text": "The Costs That Sit Between GGR and Profit",
+        "href": "#costs"
+      },
+      {
+        "text": "Different Players Pay Differently: Casuals, VIPs and Retention",
+        "href": "#players"
+      },
+      {
+        "text": "Why the License and Jurisdiction Change the Economics",
+        "href": "#licence"
+      },
+      {
+        "text": "What This Means If You Are Building a Platform",
+        "href": "#build"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do online casinos make money in simple terms?",
+        "a": "They keep a small built-in percentage of every bet, called the house edge. Over many thousands of bets, a game returns slightly less than it takes in, and the difference is gross gaming revenue before bonuses, fees, taxes and operating costs."
+      },
+      {
+        "q": "What is the difference between RTP and house edge?",
+        "a": "RTP is the share of stakes a game is designed to pay back over time, while house edge is the remainder. A 96% RTP game has a 4% house edge in theory. Real results vary until play volume becomes large."
+      },
+      {
+        "q": "Do online casinos always make a profit?",
+        "a": "No. Variance means a day or week can show losses, especially on small volume, and revenue is only part of the picture. Bonuses, payment fees, game royalties, tax, marketing and staff costs can leave thin margins if they are managed poorly."
+      },
+      {
+        "q": "What is the difference between GGR and NGR?",
+        "a": "GGR is stakes minus winnings. NGR starts from GGR and subtracts items such as bonus cost and sometimes fees or levies. Definitions differ by jurisdiction and accounting policy, so confirm the exact formula your regulator and auditors use."
+      },
+      {
+        "q": "Which games earn online casinos the most?",
+        "a": "In many casinos slots produce the largest share of revenue because of high volume and configurable RTP, with live dealer, table games and sports adding diversification. The mix varies by market and audience, so there is no universal split."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "name": "How Do Online Casinos Make Money? House Edge Guide | Sudonex",
+        "headline": "How Do Online Casinos Make Money? The Economics Explained",
+        "description": "How do online casinos make money? See how house edge, RTP, GGR, bonuses and costs work, then talk to Sudonex about building a casino platform.",
+        "url": "https://www.sudonex.com/resources/how-online-casinos-make-money/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How Do Online Casinos Make Money?",
+            "item": "https://www.sudonex.com/resources/how-online-casinos-make-money/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do online casinos make money in simple terms?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They keep a small built-in percentage of every bet, called the house edge. Over many thousands of bets, a game returns slightly less than it takes in, and the difference is gross gaming revenue before bonuses, fees, taxes and operating costs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between RTP and house edge?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "RTP is the share of stakes a game is designed to pay back over time, while house edge is the remainder. A 96% RTP game has a 4% house edge in theory. Real results vary until play volume becomes large."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do online casinos always make a profit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Variance means a day or week can show losses, especially on small volume, and revenue is only part of the picture. Bonuses, payment fees, game royalties, tax, marketing and staff costs can leave thin margins if they are managed poorly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between GGR and NGR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GGR is stakes minus winnings. NGR starts from GGR and subtracts items such as bonus cost and sometimes fees or levies. Definitions differ by jurisdiction and accounting policy, so confirm the exact formula your regulator and auditors use."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which games earn online casinos the most?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In many casinos slots produce the largest share of revenue because of high volume and configurable RTP, with live dealer, table games and sports adding diversification. The mix varies by market and audience, so there is no universal split."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "informational",
+    "funnel": "TOFU",
+    "cluster": "online-casino",
+    "primary_kw": "how do online casinos make money",
+    "secondary_kws": [
+      "online casino revenue model",
+      "casino house edge and ggr",
+      "house edge vs RTP explained",
+      "online casino gross gaming revenue",
+      "casino hold percentage",
+      "online casino profit margins",
+      "how casino bonuses affect revenue",
+      "casino revenue by game type"
+    ],
+    "outbound_links": [
+      {
+        "to": "/online-casino-software/",
+        "anchor": "online casino software",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/resources/slot-game-math-rtp/",
+        "anchor": "slot game math and RTP",
+        "reason": "related"
+      },
+      {
+        "to": "/live-casino-software/",
+        "anchor": "live casino software",
+        "reason": "related"
+      },
+      {
+        "to": "/sportsbook-software/",
+        "anchor": "sportsbook software",
+        "reason": "related"
+      },
+      {
+        "to": "/online-casino-business/",
+        "anchor": "online casino business",
+        "reason": "sibling"
+      },
+      {
+        "to": "/resources/casino-software-cost-guide/",
+        "anchor": "casino software cost guide",
+        "reason": "sibling"
+      }
+    ],
+    "inbound_from": [
+      "/online-casino-software/",
+      "/online-casino-business/"
     ],
     "audit_missing": []
   }
