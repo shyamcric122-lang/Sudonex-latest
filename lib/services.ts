@@ -32,7 +32,7 @@ export const SERVICES: ServiceItem[] = [
     headline: 'Licensed casino apps. Real-money ready.',
     description:
       'Full-stack casino platforms with player accounts, payments, RNG integration, and licensing workflows — built for MGA, UKGC, and multi-jurisdiction operators.',
-    image: '/services/casino.jpg',
+    image: '/services/casino.webp',
     imageAlt: 'Mobile casino app with cards, chips, and roulette',
     icon: Gamepad2,
   },
@@ -44,7 +44,7 @@ export const SERVICES: ServiceItem[] = [
     headline: 'Custom slots. Certified math. Shipped fast.',
     description:
       'HTML5 and Unity slot titles with RTP modelling, volatility tuning, bonus mechanics, and GLI-ready RNG — from concept to aggregator-ready delivery.',
-    image: '/services/slots.jpg',
+    image: '/services/slots.webp',
     imageAlt: 'Jackpot slot machine with sevens, coins, and casino chips',
     icon: Dice5,
   },
@@ -56,7 +56,7 @@ export const SERVICES: ServiceItem[] = [
     headline: 'Peer-to-peer markets. Zero book risk.',
     description:
       'Exchange architecture with matching engines, live odds feeds, liquidity tools, and commission-based revenue — no traditional book liability.',
-    image: '/services/sports.jpg',
+    image: '/services/sports.webp',
     imageAlt: 'Sports exchange platform on laptop and mobile with cricket and stadium gear',
     icon: Trophy,
   },
@@ -68,7 +68,7 @@ export const SERVICES: ServiceItem[] = [
     headline: 'Payments, KYC, games — one clean stack.',
     description:
       'Payment gateways, KYC/AML, game aggregators, sports data, and crypto wallets — integrated with observability, security, and operator-grade SLAs.',
-    image: '/services/api.jpg',
+    image: '/services/api.webp',
     imageAlt: 'API integration diagram linking developer app to casino and sports platform',
     icon: Plug,
   },
@@ -80,7 +80,7 @@ export const SERVICES: ServiceItem[] = [
     headline: 'Lobbies players trust. Flows that convert.',
     description:
       'Casino lobbies, sportsbook layouts, onboarding, and responsible-gaming UX — wireframes and UI tuned for retention and regulatory clarity.',
-    image: '/services/design.jpg',
+    image: '/services/design.webp',
     imageAlt: 'Premium dark-mode casino app UI screens for lobby, slots, and wallet',
     icon: Palette,
   },
@@ -92,7 +92,7 @@ export const SERVICES: ServiceItem[] = [
     headline: 'Uptime when handle spikes. Fixes before players notice.',
     description:
       '24/7 monitoring, incident response, performance tuning, security patches, and compliance-ready change management for live platforms.',
-    image: '/services/maintenance.jpg',
+    image: '/services/maintenance.webp',
     imageAlt: 'System health dashboard for maintenance, monitoring, and debugging',
     icon: Wrench,
   },
@@ -104,7 +104,7 @@ export const SERVICES: ServiceItem[] = [
     headline: 'From pitch deck to funded MVP in weeks.',
     description:
       'Scope, compliance roadmap, and a production-grade MVP in 8–12 weeks — validate with investors and operators before full-scale build.',
-    image: '/services/mvp.jpg',
+    image: '/services/mvp.webp',
     imageAlt: 'Team discussing casino and slot game MVP scope, features, and tech stack',
     icon: Rocket,
   },

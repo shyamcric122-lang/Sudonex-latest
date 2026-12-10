@@ -5,10 +5,11 @@ export default function Logo({ className = '', onClick }: { className?: string; 
   return (
     <Link href="/" onClick={onClick} className={`inline-flex items-center group ${className}`}>
       <Image
-        src="/logo.png"
+        src="/logo-112.webp"
         alt="Sudonex — Software | Solutions | Success"
-        width={200}
-        height={200}
+        width={56}
+        height={56}
+        unoptimized
         priority
         className="h-14 w-auto object-contain group-hover:scale-105 transition-transform"
       />

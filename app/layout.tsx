@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
-import { GoogleAnalytics } from '@next/third-parties/google';
+import Script from 'next/script';
+import { Inter, Poppins } from 'next/font/google';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -32,9 +33,12 @@ export const metadata: Metadata = {
   },
 };
 
+const inter = Inter({ subsets: ['latin'], display: 'optional', variable: '--font-inter' });
+const poppins = Poppins({ subsets: ['latin'], weight: ['500', '600', '700', '800'], display: 'optional', variable: '--font-poppins' });
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${inter.variable} ${poppins.variable}`}>
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema()) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
@@ -51,7 +55,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <WhatsAppFloat />
         </ContactModalProvider>
       </body>
-      <GoogleAnalytics gaId="G-KRGSCC1P3Z" />
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-KRGSCC1P3Z" strategy="lazyOnload" />
+      <Script id="ga-init" strategy="lazyOnload">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-KRGSCC1P3Z');`}</Script>
     </html>
   );
 }

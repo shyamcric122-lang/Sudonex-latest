@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -13,7 +12,7 @@ html { scroll-behavior: smooth; }
 body {
   background: var(--bg);
   color: #FFFFFF;
-  font-family: 'Inter', ui-sans-serif, system-ui;
+  font-family: var(--font-inter), 'Inter', ui-sans-serif, system-ui;
   -webkit-font-smoothing: antialiased;
 }
 body.site-theme {
@@ -508,7 +507,7 @@ body.site-theme {
   letter-spacing: 0.12em;
   color: #e9d5ff;
   margin-bottom: 8px;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
 }
 .casino-mobile-reels {
   display: flex;
@@ -534,7 +533,7 @@ body.site-theme {
   font-size: 0.85rem;
   font-weight: 800;
   color: #e9d5ff;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
 }
 .casino-mobile-spin {
   margin-top: 8px;
@@ -546,7 +545,7 @@ body.site-theme {
   background: linear-gradient(135deg, #a855f7, #ec4899);
   border-radius: 6px;
   padding: 5px 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
 }
 
 .casino-poker-felt {
@@ -563,7 +562,7 @@ body.site-theme {
   letter-spacing: 0.15em;
   color: #fbbf24;
   margin-top: 8px;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
 }
 
 /* Page hero — unique scene slot (matches casino card sizing) */
@@ -645,9 +644,9 @@ body.site-theme {
 }
 
 /* Article prose styling */
-.prose-sx h2 { font-size: 1.625rem; font-weight: 700; margin: 2.25rem 0 1rem; color: #fff; font-family: 'Poppins', sans-serif; letter-spacing: -0.01em; position: relative; padding-left: 1rem; }
+.prose-sx h2 { font-size: 1.625rem; font-weight: 700; margin: 2.25rem 0 1rem; color: #fff; font-family: var(--font-poppins), 'Poppins', sans-serif; letter-spacing: -0.01em; position: relative; padding-left: 1rem; }
 .prose-sx h2::before { content: ''; position: absolute; left: 0; top: 0.55rem; bottom: 0.55rem; width: 3px; background: linear-gradient(180deg, #FF6600, #FF5500); border-radius: 2px; }
-.prose-sx h3 { font-size: 1.25rem; font-weight: 600; margin: 1.75rem 0 0.75rem; color: #f1f5f9; font-family: 'Poppins', sans-serif; }
+.prose-sx h3 { font-size: 1.25rem; font-weight: 600; margin: 1.75rem 0 0.75rem; color: #f1f5f9; font-family: var(--font-poppins), 'Poppins', sans-serif; }
 .prose-sx h4 { font-size: 1.05rem; font-weight: 600; margin: 1.25rem 0 0.5rem; color: #e2e8f0; }
 .prose-sx p { color: #A0A0A0; line-height: 1.75; margin-bottom: 1.1rem; }
 .prose-sx ul, .prose-sx ol { color: #A0A0A0; padding-left: 1.5rem; margin: 0.75rem 0 1.25rem; }
@@ -875,7 +874,7 @@ body.site-theme {
   padding: 6px;
 }
 .casino-card-rank {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
   font-weight: 800;
   font-size: 1.1rem;
   line-height: 1;
@@ -946,7 +945,7 @@ body.site-theme {
   font-size: 0.85rem;
   font-weight: 800;
   color: #fbbf24;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
   line-height: 1.2;
 }
 .casino-slot-lever {
@@ -1067,7 +1066,7 @@ body.site-theme {
 }
 .casino-hero-slot-jackpot {
   display: block;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
   font-weight: 800;
   font-size: 0.7rem;
   letter-spacing: 0.25em;
@@ -1115,7 +1114,7 @@ body.site-theme {
   place-items: center;
   font-size: 2rem;
   font-weight: 800;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
   color: #fff;
   flex-shrink: 0;
 }
@@ -1144,7 +1143,7 @@ body.site-theme {
   border: 1px solid rgba(251, 191, 36, 0.3);
 }
 .casino-hero-slot-label {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 0.65rem;
   letter-spacing: 0.3em;
@@ -1239,7 +1238,7 @@ body.site-theme {
 }
 .casino-chip-value {
   position: relative;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
   font-weight: 800;
   font-size: 0.7rem;
   color: #fff;
@@ -1447,3 +1446,8 @@ body.site-theme {
 .wa-inline a{display:inline-flex;align-items:center;gap:12px;background:#25D366;color:#fff;font-weight:700;font-size:16px;line-height:1;padding:15px 28px;border-radius:14px;text-decoration:none;box-shadow:0 6px 20px rgba(37,211,102,.35);transition:transform .2s,box-shadow .2s}
 .wa-inline a:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(37,211,102,.5)}
 .wa-inline svg{width:24px;height:24px;fill:#fff;flex:0 0 auto}
+
+/* Hero entrance: transform-only so text paints at first frame (no opacity:0 → no LCP delay) */
+@keyframes hero-rise { from { transform: translateY(10px); } to { transform: none; } }
+.hero-rise { animation: hero-rise .5s cubic-bezier(.2,.8,.2,1) both; }
+@media (prefers-reduced-motion: reduce) { .hero-rise { animation: none; } }
