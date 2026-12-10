@@ -38,8 +38,8 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: ['Inter', 'ui-sans-serif', 'system-ui'],
-        display: ['Poppins', 'Inter', 'sans-serif'],
+        sans: ['var(--font-inter)', 'Inter', 'ui-sans-serif', 'system-ui'],
+        display: ['var(--font-poppins)', 'Poppins', 'var(--font-inter)', 'Inter', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'ui-monospace'],
       },
       backgroundImage: {

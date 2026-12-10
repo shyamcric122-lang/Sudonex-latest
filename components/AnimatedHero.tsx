@@ -22,54 +22,39 @@ export default function AnimatedHero({
   const themed = accentTheme || casinoTheme;
 
   const badge = eyebrow && (
-    <motion.div
-      initial={{ opacity: 0, y: -10 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5 }}
-      className="home-hero-badge inline-flex items-center gap-2 px-4 py-1.5 rounded-full border text-xs font-medium w-fit"
+    <div
+      className="hero-rise home-hero-badge inline-flex items-center gap-2 px-4 py-1.5 rounded-full border text-xs font-medium w-fit"
     >
       <Sparkles size={12} className="text-brand-500 shrink-0" />
       <span>{eyebrow}</span>
-    </motion.div>
+    </div>
   );
 
   const heading = (
-    <h1 className="font-display font-bold tracking-tight text-[2rem] leading-[1.12] sm:text-4xl md:text-5xl lg:text-[3.25rem] xl:text-[3.5rem] lg:leading-[1.08]">
+    <h1 className="hero-rise font-display font-bold tracking-tight text-[2rem] leading-[1.12] sm:text-4xl md:text-5xl lg:text-[3.25rem] xl:text-[3.5rem] lg:leading-[1.08]">
       {words.map((w, i) => (
-        <motion.span
-          key={i}
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: i * 0.05 }}
-          className="inline-block mr-[0.25em]"
-        >
+        <span key={i} className="inline-block mr-[0.25em]">
           {i >= highlightStart ? (
             <span className={themed ? 'home-hero-gradient' : 'text-brand-500'}>{w}</span>
           ) : (
             <span className="text-white">{w}</span>
           )}
-        </motion.span>
+        </span>
       ))}
     </h1>
   );
 
   const body = subtitle && (
-    <motion.p
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 0.6, delay: 0.4 }}
+    <p
       className="max-w-xl text-sm sm:text-base md:text-lg text-ink-muted leading-relaxed"
     >
       {subtitle}
-    </motion.p>
+    </p>
   );
 
   const actions = (primaryCta || secondaryCta) && (
-    <motion.div
-      initial={{ opacity: 0, y: 10 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5, delay: 0.6 }}
-      className={`flex flex-col sm:flex-row gap-3 w-full sm:w-auto ${
+    <div
+      className={`hero-rise flex flex-col sm:flex-row gap-3 w-full sm:w-auto ${
         casinoTheme ? 'justify-start' : 'justify-center'
       }`}
     >
@@ -86,14 +71,11 @@ export default function AnimatedHero({
           {secondaryCta.label}
         </Link>
       )}
-    </motion.div>
+    </div>
   );
 
   const trust = (
-    <motion.div
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ delay: 0.9 }}
+    <div
       className={
         casinoTheme
           ? 'flex flex-wrap gap-x-6 gap-y-2.5 text-xs text-ink-dim'
@@ -109,7 +91,7 @@ export default function AnimatedHero({
       <div className="flex items-center gap-2">
         <Sparkles size={14} className="text-brand-500 shrink-0" /> MGA / UKGC fluent
       </div>
-    </motion.div>
+    </div>
   );
 
   return (

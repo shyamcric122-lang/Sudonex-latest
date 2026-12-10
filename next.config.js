@@ -7,6 +7,7 @@ module.exports = {
   productionBrowserSourceMaps: false,
   experimental: {
     optimizePackageImports: ['framer-motion', 'lucide-react'],
+    inlineCss: true,
   },
   // output: 'export', // uncomment for fully static export
 };
