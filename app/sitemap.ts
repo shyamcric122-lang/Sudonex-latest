@@ -1,8 +1,9 @@
 import type { MetadataRoute } from 'next';
 import { getAllPaths, getPage } from '@/lib/content';
 
-export const dynamic = 'force-static';
 import LASTMOD from '@/data/lastmod.json';
+
+export const dynamic = 'force-static';
 
 const BASE = 'https://www.sudonex.com';
 
