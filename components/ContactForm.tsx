@@ -330,12 +330,12 @@ export default function ContactForm() {
                   <div>
                     <p className="text-ink-dim text-xs mb-0.5">Phone / WhatsApp</p>
                     <a
-                      href="https://wa.me/918252595013"
+                      href="https://wa.me/918084300298"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-white hover:text-purple-300 transition-colors"
                     >
-                      8252595013
+                      8084300298
                     </a>
                   </div>
                 </li>
