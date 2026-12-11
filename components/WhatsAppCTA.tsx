@@ -3,7 +3,7 @@
 import { trackLead } from '@/lib/track';
 
 const WA_HREF =
-  'https://wa.me/918084300298?text=' +
+  'https://wa.me/918252595013?text=' +
   encodeURIComponent("Hi Sudonex, I'm interested in your iGaming development services.");
 
 const WA_PATH =
