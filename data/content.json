@@ -25958,6 +25958,11 @@
         "to": "/white-label-casino-with-license/",
         "anchor": "white label casino license options",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/white-label-to-own-platform-migration/",
+        "anchor": "white label casino migration",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -26496,6 +26501,11 @@
         "to": "/turnkey-slot-game-development/",
         "anchor": "turnkey slot game development",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/white-label-to-own-platform-migration/",
+        "anchor": "white label to turnkey migration",
+        "reason": "sibling"
       }
     ],
     "inbound_from": [
@@ -26746,6 +26756,11 @@
         "to": "/white-label-casino-cost/",
         "anchor": "white label casino cost",
         "reason": "sibling-spoke"
+      },
+      {
+        "to": "/white-label-to-own-platform-migration/",
+        "anchor": "migrating from a custom white label platform",
+        "reason": "sibling"
       }
     ],
     "inbound_from": [
@@ -27860,6 +27875,11 @@
         "to": "/how-to-start-an-online-casino/",
         "anchor": "how to start an online casino",
         "reason": "sibling-spoke"
+      },
+      {
+        "to": "/resources/b2b-vs-b2c-igaming/",
+        "anchor": "B2B vs B2C iGaming",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -28149,6 +28169,11 @@
         "to": "/lottery-software-development/",
         "anchor": "lottery software development",
         "reason": "sibling-spoke"
+      },
+      {
+        "to": "/resources/b2b-vs-b2c-igaming/",
+        "anchor": "B2B iGaming",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -28675,6 +28700,11 @@
       {
         "to": "/resources/how-online-casinos-make-money/",
         "anchor": "online casino revenue guide",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/b2b-vs-b2c-igaming/",
+        "anchor": "B2B iGaming companies",
         "reason": "hub-spoke"
       }
     ],
@@ -40794,6 +40824,420 @@
       "/casino-app-development/",
       "/real-money-casino-app-development/",
       "/casino-game-development/"
+    ],
+    "audit_missing": []
+  },
+  "/white-label-to-own-platform-migration/": {
+    "path": "/white-label-to-own-platform-migration/",
+    "layer": "subservice",
+    "seo_title": "White Label Casino Migration to Your Own Platform | Sudonex",
+    "meta_description": "White label casino migration plan: move players, balances, games and payments from a white label to your own platform with a safe cutover. Talk to Sudonex.",
+    "h1": "White Label Casino Migration: Moving to Your Own Platform",
+    "canonical": "https://www.sudonex.com/white-label-to-own-platform-migration/",
+    "body_html": "<p>White label casino migration is the controlled move of your brand, players, balances, games and payment flows from a provider's shared platform to a turnkey, custom or self-hosted system you control. Done well, players notice little more than a refreshed lobby; done badly, balances mismatch, payments stall and the license file raises questions. This guide sets out a practical migration plan covering readiness checks, data mapping, game and payment re-integration, cutover options and contract points to settle before you give notice. It follows on from the options in our <a href=\"/white-label-igaming-solutions/\">white label iGaming solutions</a> overview.</p>\n<h2 id=\"why\">Why Operators Start a White Label Casino Migration</h2>\n<p>Operators rarely leave because the first platform failed. They leave because the business outgrew it. Common triggers include revenue-share costs that exceed the cost of owning the stack, limited control over bonus logic and player data, a roadmap that depends on the provider's priorities, or a need for markets and payment methods the provider does not support.</p>\n<figure class=\"post-image\"><img src=\"/images/white-label-to-own-platform-migration.webp\" alt=\"Network switch with connected cables representing migrating a casino from white label to own platform\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Before committing, test the economics. Our <a href=\"/white-label-casino-cost/\">white label casino cost</a> guide shows how to compare a revenue-share model with an owned platform. Migration is a project with real cost and risk, so the case should rest on numbers and on strategic control, not frustration alone.</p>\n<p>Strategic reasons count too. Owning the stack lets you add markets, run several brands from one back office, negotiate directly with studios and payment providers, and treat player data as an asset you control. Those benefits only materialise if the migration itself is run carefully.</p>\n<h2 id=\"readiness\">White Label Casino Migration Readiness Checklist</h2>\n<p>Start with an honest audit. Many migration delays trace back to assumptions nobody checked until week ten.</p>\n<ul>\n<li><strong>Contract:</strong> notice periods, data-export rights, post-termination support and any exclusivity.</li>\n<li><strong>License:</strong> who is the operator of record today and what changes if you move to your own permission or a new provider.</li>\n<li><strong>Data inventory:</strong> what the provider will actually export, in which formats and how quickly.</li>\n<li><strong>Integrations:</strong> payment providers, game aggregators, KYC vendors, CRM and affiliate tracking tied to the old platform.</li>\n<li><strong>Team:</strong> who owns compliance, payments, support and the cutover decision.</li>\n</ul>\n<p>If the contract does not guarantee a usable data export, resolve that first. Everything else in the plan depends on it.</p>\n<h2 id=\"target\">Choosing the Target Platform</h2>\n<p>The destination shapes the whole plan. A white label casino migration can land on one of three models, each with different effort and control.</p>\n<table><thead><tr><th>Target</th><th>Best for</th><th>Migration effort</th></tr></thead><tbody>\n<tr><td>Turnkey platform</td><td>Faster move with configurable standard stack</td><td>Moderate</td></tr>\n<tr><td>Custom white label</td><td>Branded platform with bespoke features on managed core</td><td>Moderate to high</td></tr>\n<tr><td>Owned custom platform</td><td>Full control, multi-brand or multi-license plans</td><td>Highest</td></tr>\n</tbody></table>\n<p>See our pages on <a href=\"/turnkey-igaming-solutions/\">turnkey iGaming solutions</a> and <a href=\"/custom-white-label-igaming-software/\">custom white label iGaming software</a> for what each model includes. A full build is explained in <a href=\"/igaming-platform-development/\">iGaming platform development</a>.</p>\n<p>Your route also depends on license strategy. If you are moving to your own license at the same time, sequence the license application and the technical build so the new platform can demonstrate its controls when the regulator reviews it.</p>\n<h2 id=\"data\">Migrating Player Data and Balances</h2>\n<p>Player data is the most sensitive part of the move because it combines personal information with money. Map every field from the source system to the target before writing scripts.</p>\n<h3>Accounts and credentials</h3>\n<p>Export profiles, contact details, verification status and consents. Passwords are usually stored as hashes; if the source algorithm is known and exportable, the new system can verify legacy hashes and upgrade them on first login. Otherwise plan a password-reset flow and warn players in advance.</p>\n<h3>KYC documents and status</h3>\n<p>Verification evidence often has to be retained for regulatory reasons, so decide whether documents transfer or remain accessible under agreed terms. Keep the verification level so players are not asked to re-verify unnecessarily.</p>\n<h3>Balances and bonuses</h3>\n<p>Migrate real-money, bonus and locked balances separately with wagering progress intact. Balances should reconcile exactly: total in the source on the freeze date equals total in the target after import, with an exceptions report for any difference.</p>\n<h3>Transaction history</h3>\n<p>Import enough history to support disputes, responsible gambling checks and statutory records. Retention rules differ by jurisdiction, so confirm your obligations with counsel.</p>\n<h3>Reconciliation and audit trail</h3>\n<p>Produce signed-off reconciliation reports at each rehearsal and at final cutover: player counts, balance totals by currency, open bonuses and pending withdrawals. Keep the reports with your compliance records so you can show regulators and auditors exactly what moved and when.</p>\n<h2 id=\"games\">Games, Payments and Integrations</h2>\n<p>Game content normally arrives through an aggregator or direct studio contracts, and the provider may hold those agreements. Expect to sign new content deals or connect through your own aggregator account. Plan for lobby parity so players find their favourite titles after the move, and decide how in-progress rounds settle before the freeze. Pending withdrawals need explicit rules as well, either processed or carried over, so no player is left waiting in limbo. Our <a href=\"/casino-game-aggregator-api/\">casino game aggregator API</a> page explains how wallet callbacks work during integration.</p>\n<p>Payments need the same attention. Merchant accounts and PSP agreements held by the provider usually do not transfer, so onboarding new processors is often the longest lead item. Start it early and run test transactions before cutover. See <a href=\"/psp-integration-casino/\">PSP integration for casinos</a> for typical routing and failover design.</p>\n<p>Finally, reconnect CRM, affiliate tracking, analytics and support tools, and check that tracking links and postbacks still attribute correctly.</p>\n<h2 id=\"cutover\">Cutover Strategies</h2>\n<p>There are two main ways to run a white label casino migration cutover, and the right one depends on risk appetite and the size of your player base.</p>\n<h3>Big-bang cutover</h3>\n<p>Freeze the old platform during a short maintenance window, run the final export, import, reconcile and go live on the new stack. It is simpler to manage and communicate, but it needs rehearsal and a clear rollback plan.</p>\n<h3>Phased or parallel migration</h3>\n<p>Move cohorts, brands or product lines in stages, running both platforms for a period. It reduces risk per step but needs two-way synchronisation or careful segregation so a player never has two live balances.</p>\n<p>Whichever route you choose, rehearse the full cycle on a copy of production data at least once, measure how long the export and import take, and agree go and no-go criteria in advance.</p>\n<h2 id=\"continuity\">Compliance, Communication and SEO Continuity</h2>\n<p>A white label casino migration is a material change, so check whether your regulator expects notification or approval, and whether a change of platform affects certification of games, RNG or systems. Our <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a> overview explains the underlying duties, but your lawyer should confirm the specifics.</p>\n<p>Tell players what to expect: dates, downtime, password resets and any changes to bonuses or loyalty points. Keep support staffed during the window and publish clear status updates.</p>\n<p>Protect organic visibility as well. Keep the domain and URL structure where possible, map any changed URLs with permanent redirects, preserve metadata and test the sitemap after launch. Avoid removing established pages without a redirect plan.</p>\n<h2 id=\"sudonex\">How Sudonex Runs a Migration</h2>\n<p>Our approach is sequenced and evidence-driven. We begin with an audit of contracts, data exports and integrations, then agree a target architecture and a dated plan with rehearsal milestones. Data mapping, reconciliation scripts and rollback procedures are written and tested before the production window.</p>\n<ol>\n<li><strong>Audit and plan:</strong> inventory, risk register and target design.</li>\n<li><strong>Build and integrate:</strong> new platform, games, payments, KYC and CRM.</li>\n<li><strong>Rehearse:</strong> dry runs with reconciliation reports.</li>\n<li><strong>Cut over:</strong> controlled release with monitoring and support.</li>\n<li><strong>Stabilise:</strong> post-launch fixes, tuning and handover.</li>\n</ol>\n<p>Timelines depend on data quality, number of integrations and payment onboarding, so we estimate after the audit instead of promising a fixed duration. Platform work draws on our <a href=\"/mvp-to-scale-roadmap/\">MVP to scale roadmap</a>.</p>\n<h2 id=\"next\">Start Your Migration Plan</h2>\n<p>If you are weighing an exit from your provider, the first step is a short review of your contract, data and integrations. We can tell you what is realistic, what to renegotiate and which target model fits your plans. <a href=\"/contact/\">Contact Sudonex</a> to discuss your white label casino migration. Operators must remain licensed for every market they serve during and after the move, and responsible gambling controls must stay active throughout.</p>",
+    "toc": [
+      {
+        "text": "Why Operators Start a White Label Casino Migration",
+        "href": "#why"
+      },
+      {
+        "text": "White Label Casino Migration Readiness Checklist",
+        "href": "#readiness"
+      },
+      {
+        "text": "Choosing the Target Platform",
+        "href": "#target"
+      },
+      {
+        "text": "Migrating Player Data and Balances",
+        "href": "#data"
+      },
+      {
+        "text": "Games, Payments and Integrations",
+        "href": "#games"
+      },
+      {
+        "text": "Cutover Strategies",
+        "href": "#cutover"
+      },
+      {
+        "text": "Compliance, Communication and SEO Continuity",
+        "href": "#continuity"
+      },
+      {
+        "text": "How Sudonex Runs a Migration",
+        "href": "#sudonex"
+      },
+      {
+        "text": "Start Your Migration Plan",
+        "href": "#next"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is white label casino migration?",
+        "a": "It is moving your casino brand, players, balances, games and payments from a provider's shared platform to a turnkey, custom or self-hosted system you control, while keeping service running and records accurate."
+      },
+      {
+        "q": "Can I take my player data when I leave a white label?",
+        "a": "That depends on your contract and the provider's export tools. Check data-export rights, formats and timelines before giving notice, and confirm with a lawyer what you may transfer under data-protection and license rules."
+      },
+      {
+        "q": "How long does a casino platform migration take?",
+        "a": "It varies with data quality, integrations and payment onboarding. Payment processor setup is often the longest item. Sudonex gives a dated estimate after auditing your contract, data exports and integrations rather than quoting a fixed duration."
+      },
+      {
+        "q": "Should I migrate all players at once?",
+        "a": "A big-bang cutover is simpler but needs rehearsal and rollback planning. A phased migration lowers risk per step but requires careful synchronisation. The right choice depends on your player base, risk appetite and platform design."
+      },
+      {
+        "q": "Will my license be affected by migrating?",
+        "a": "Possibly. Check whether your regulator needs notification or approval for a platform change and whether certification applies to new systems. Your own license status depends on the structure you operate under today, so take legal advice."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "White Label Casino Migration",
+        "provider": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        },
+        "name": "White Label Casino Migration to Your Own Platform | Sudonex",
+        "description": "White label casino migration plan: move players, balances, games and payments from a white label to your own platform with a safe cutover. Talk to Sudonex.",
+        "url": "https://www.sudonex.com/white-label-to-own-platform-migration/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://sudonex.com/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "White Label Casino Migration: Moving to Your Own Platform",
+            "item": "https://www.sudonex.com/white-label-to-own-platform-migration/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is white label casino migration?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is moving your casino brand, players, balances, games and payments from a provider's shared platform to a turnkey, custom or self-hosted system you control, while keeping service running and records accurate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I take my player data when I leave a white label?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "That depends on your contract and the provider's export tools. Check data-export rights, formats and timelines before giving notice, and confirm with a lawyer what you may transfer under data-protection and license rules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does a casino platform migration take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It varies with data quality, integrations and payment onboarding. Payment processor setup is often the longest item. Sudonex gives a dated estimate after auditing your contract, data exports and integrations rather than quoting a fixed duration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I migrate all players at once?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A big-bang cutover is simpler but needs rehearsal and rollback planning. A phased migration lowers risk per step but requires careful synchronisation. The right choice depends on your player base, risk appetite and platform design."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will my license be affected by migrating?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Possibly. Check whether your regulator needs notification or approval for a platform change and whether certification applies to new systems. Your own license status depends on the structure you operate under today, so take legal advice."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "commercial",
+    "funnel": "BOFU",
+    "cluster": "white-label",
+    "primary_kw": "white label casino migration",
+    "secondary_kws": [
+      "migrate from white label casino",
+      "white label to turnkey migration",
+      "casino platform migration plan",
+      "move casino to own platform",
+      "player data migration casino",
+      "casino cutover strategy",
+      "white label exit strategy",
+      "casino wallet balance migration"
+    ],
+    "outbound_links": [
+      {
+        "to": "/white-label-igaming-solutions/",
+        "anchor": "white label iGaming solutions",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/turnkey-igaming-solutions/",
+        "anchor": "turnkey iGaming solutions",
+        "reason": "sibling-spoke"
+      },
+      {
+        "to": "/custom-white-label-igaming-software/",
+        "anchor": "custom white label iGaming software",
+        "reason": "sibling-spoke"
+      },
+      {
+        "to": "/white-label-casino-cost/",
+        "anchor": "white label casino cost",
+        "reason": "content-to-service"
+      },
+      {
+        "to": "/igaming-platform-development/",
+        "anchor": "iGaming platform development",
+        "reason": "content-to-service"
+      },
+      {
+        "to": "/casino-game-aggregator-api/",
+        "anchor": "casino game aggregator API",
+        "reason": "content-to-service"
+      }
+    ],
+    "inbound_from": [
+      "/white-label-igaming-solutions/",
+      "/turnkey-igaming-solutions/",
+      "/custom-white-label-igaming-software/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/b2b-vs-b2c-igaming/": {
+    "path": "/resources/b2b-vs-b2c-igaming/",
+    "layer": "resource",
+    "seo_title": "B2B vs B2C iGaming: How the Two Sides Differ | Sudonex",
+    "meta_description": "B2B iGaming explained: how suppliers differ from B2C operators, who sells what, how each earns and what regulation applies. Compare and choose a model.",
+    "h1": "B2B iGaming vs B2C iGaming: How the Two Sides of the Industry Work",
+    "canonical": "https://www.sudonex.com/resources/b2b-vs-b2c-igaming/",
+    "body_html": "<p>B2B iGaming is the supplier side of online gambling: companies that build and sell platforms, games, payments, data feeds and tools to operators, while the B2C side faces players directly under a gambling licence. If you sell a casino platform, a slot studio's games or a sportsbook feed, you are in B2B iGaming. If you run the brand players log into, you are B2C. The split shapes who earns what, who holds which licence and who carries which risk. This guide explains both models, how they connect, and which suits your plans, with links into our <a href=\"/igaming-platform-provider/\">iGaming platform provider</a> material for the supplier view.</p>\n<h2 id=\"meaning\">What B2B iGaming Means in Practice</h2>\n<p>In B2B iGaming, the customer is a business, and the buyer is usually a technical and commercial team rather than an individual player. A supplier builds technology or content, licenses it to operators, and supports integration and updates. Operators then package those components into a brand, market it and take bets from the public.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-b2b-vs-b2c-igaming.webp\" alt=\"Close-up business handshake representing a B2B iGaming supplier partnership\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Typical B2B suppliers include platform and player-account providers, game studios, game aggregators, sportsbook and odds providers, payment and KYC vendors, affiliate and CRM tool makers, and live-dealer studios. A single operator commonly uses a dozen or more of them, joined by APIs. Understanding that chain explains why integration quality is such a big theme in the industry.</p>\n<h2 id=\"b2c\">What the B2C Operator Does</h2>\n<p>The B2C operator owns the player relationship. It acquires players through marketing and affiliates, onboards and verifies them, takes deposits, offers games and bets, pays winnings, and handles support and responsible-gambling duties. Because it deals with consumers and takes the wagers, it normally needs a gambling licence in each market it serves and carries the main regulatory responsibility.</p>\n<p>Operators differ in how much they build themselves. Some assemble suppliers into a custom product, others adopt a <a href=\"/white-label-casino-software/\">white label casino software</a> package that bundles platform, content and sometimes licence cover. Our <a href=\"/online-casino-business/\">online casino business</a> guide looks at that decision from the operator's side.</p>\n<h2 id=\"compare\">B2B vs B2C iGaming Side by Side</h2>\n<p>The two models share a vocabulary but behave differently on almost every commercial dimension.</p>\n<p>Teams that also need a player-facing app can see how we approach <a href=\"/casino-app-development/\">mobile casino app development</a> from design to certification.</p>\n<table>\n<thead><tr><th>Area</th><th>B2B supplier</th><th>B2C operator</th></tr></thead>\n<tbody>\n<tr><td>Customer</td><td>Operators and other businesses</td><td>Players</td></tr>\n<tr><td>Product</td><td>Platform, games, feeds, tools</td><td>A branded casino or sportsbook</td></tr>\n<tr><td>Revenue</td><td>Licence fees, revenue share, service fees</td><td>Gross gaming revenue after payouts</td></tr>\n<tr><td>Regulation</td><td>Supplier licence or certification in many markets</td><td>Operator licence in each market</td></tr>\n<tr><td>Main risk</td><td>Concentration on a few large clients</td><td>Player acquisition cost, compliance, payments</td></tr>\n<tr><td>Sales cycle</td><td>Long, technical, integration-heavy</td><td>Short, marketing-driven</td></tr>\n</tbody>\n</table>\n<p>Neither is simply better. B2B iGaming tends toward steadier, contract-based income with technology risk, while B2C carries more market and regulatory volatility with higher potential upside.</p>\n<h2 id=\"economics\">How Each Side Earns Money</h2>\n<p>Suppliers are commonly paid through a mix of set-up fees, monthly platform fees and a revenue share of the gaming revenue their product generates, though structures vary widely by deal. Game studios often take a share of the revenue on each title, while payment and KYC vendors usually charge per transaction or per check.</p>\n<p>Operators earn the margin between player stakes and payouts, then pay away supplier fees, marketing, taxes, payment costs and staff. The practical lesson is that supplier income follows operator success, which is why serious suppliers invest in reliability, integrations and support. Tax and licence costs vary by jurisdiction and change over time, so model them with an adviser instead of assuming figures.</p>\n<h2 id=\"regulation\">Licences, Certification and Compliance</h2>\n<p>Regulators treat the two sides differently. Operators generally need a full licence, such as those issued by the UKGC, the MGA or US state regulators. Many regulators also expect suppliers of critical systems to hold a supplier licence or to register, and games usually need testing by a lab such as GLI, BMM Testlabs, iTech Labs or eCOGRA before launch.</p>\n<p>Rules differ by market, so check the current position with each regulator before signing contracts. For suppliers, this means building to certifiable standards from the start. Our <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a> page explains how those expectations shape platform design and how we support them.</p>\n<h2 id=\"value-chain\">How the Pieces Connect</h2>\n<p>A modern operator runs on an integrated stack. The platform manages players, wallets and bonuses. Games arrive through a <a href=\"/casino-game-aggregator-api/\">casino game aggregator API</a> or direct studio integrations. Payment service providers handle deposits and withdrawals, identity vendors verify players, and CRM and affiliate tools drive growth.</p>\n<p>Each connection is a contract and an interface. Weak integrations create wallet mismatches, delayed payouts and support tickets, so strong B2B suppliers document their APIs, offer sandbox environments and test with the operator before go-live. When you evaluate a supplier, ask how many operators use the same integration and how upgrades are rolled out.</p>\n<h2 id=\"choose\">Which Side Should You Be On?</h2>\n<p>The right B2B iGaming or B2C decision depends on your strengths and capital. If your edge is engineering, content or data, B2B lets you sell to many operators without taking player risk. If your edge is marketing and brand, B2C lets you capture player value, but you need licensing, payments, compliance staff and a marketing budget.</p>\n<ul>\n<li><strong>Choose B2B</strong> if you can build reliable technology, support clients and wait through long sales cycles.</li>\n<li><strong>Choose B2C</strong> if you can acquire players profitably and carry licensing and compliance duties.</li>\n<li><strong>Combine them</strong> carefully: a supplier that also runs a brand can compete with its own clients, which some buyers avoid.</li>\n</ul>\n<p>Many new entrants start as an operator on a turnkey or white label stack, then build proprietary components once volume justifies it.</p>\n<h2 id=\"mistakes\">Common Mistakes in Both Models</h2>\n<p>In B2B iGaming, suppliers often underestimate certification effort, sign deals with unclear support obligations, or depend on one anchor client. Operators often choose a platform for the lowest price and discover limits on customisation, payments or data access later. Both sides underestimate the time that licensing and testing take.</p>\n<p>A simple discipline helps: write down who owns the player data, who holds the licence, who is responsible for each incident type and how a contract ends. The <a href=\"/igaming-software-providers/\">iGaming software providers</a> overview is a useful starting point for comparing suppliers.</p>\n<h3>How to Evaluate a B2B iGaming Supplier</h3>\n<p>If you are an operator buying from the B2B side, a structured review saves expensive surprises. Start with what the supplier actually owns. Ask whether the platform source is theirs, which components are third-party, and what happens to your data and integrations if the relationship ends.</p>\n<ul>\n<li><strong>Certification record:</strong> which lab reports and licences the supplier can show for the markets you plan to enter.</li>\n<li><strong>Integration quality:</strong> API documentation, sandbox access and how many operators run the same integration.</li>\n<li><strong>Support model:</strong> response and resolution commitments, out-of-hours cover and escalation routes.</li>\n<li><strong>Commercial terms:</strong> revenue-share structure, minimum fees, exit rights and change-request pricing.</li>\n<li><strong>Roadmap and stability:</strong> how updates are shipped and how breaking changes are communicated.</li>\n</ul>\n<p>Operators comparing formal packages can review our <a href=\"/turnkey-igaming-solutions/\">turnkey iGaming solutions</a> for an example of what a bundled supplier offer includes, and the <a href=\"/igaming-software-development/\">iGaming software development</a> overview for the custom route.</p>\n<h3>How the Supplier Landscape Is Changing</h3>\n<p>Several shifts are reshaping B2B iGaming. Operators increasingly prefer modular stacks, choosing separate best-fit suppliers for games, payments and identity rather than one monolith. Aggregation has made it easy to add content without separate integrations. Compliance expectations are also moving toward the supplier, with regulators and operators asking for proof of testing, security practices and responsible-gambling tooling.</p>\n<p>For suppliers, this raises the bar on documentation, uptime and certifiable engineering. For operators, it makes contract clarity more important than ever. Neither side benefits from hidden dependencies, so keep an up-to-date map of every supplier, what it touches and who to call when it fails.</p>\n<h2 id=\"sudonex\">Where Sudonex Fits</h2>\n<p>Sudonex is a B2B supplier: we build casino, sportsbook and game platforms that operators own and run under their own licences. In B2B iGaming we work with startups assembling a first product and with established operators replacing or extending a stack. We do not operate gambling brands or hold player funds, and operators remain responsible for licensing and compliance in their markets.</p>\n<p>If you are deciding between supplier and operator models, or planning a platform for operators to adopt, <a href=\"/contact/\">get in touch with Sudonex</a> to talk through scope and options.</p>",
+    "toc": [
+      {
+        "text": "What B2B iGaming Means in Practice",
+        "href": "#meaning"
+      },
+      {
+        "text": "What the B2C Operator Does",
+        "href": "#b2c"
+      },
+      {
+        "text": "B2B vs B2C iGaming Side by Side",
+        "href": "#compare"
+      },
+      {
+        "text": "How Each Side Earns Money",
+        "href": "#economics"
+      },
+      {
+        "text": "Licences, Certification and Compliance",
+        "href": "#regulation"
+      },
+      {
+        "text": "How the Pieces Connect",
+        "href": "#value-chain"
+      },
+      {
+        "text": "Which Side Should You Be On?",
+        "href": "#choose"
+      },
+      {
+        "text": "Common Mistakes in Both Models",
+        "href": "#mistakes"
+      },
+      {
+        "text": "Where Sudonex Fits",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What does B2B iGaming mean?",
+        "a": "B2B iGaming refers to businesses that supply online gambling operators, such as platform providers, game studios, aggregators, odds and data feed providers, payment and KYC vendors, rather than serving players directly."
+      },
+      {
+        "q": "What is the difference between B2B and B2C iGaming?",
+        "a": "B2B companies sell technology, content or services to operators. B2C companies are the operators who face players, take wagers under a gambling licence and carry the main regulatory and consumer responsibilities."
+      },
+      {
+        "q": "Do B2B iGaming suppliers need a gambling licence?",
+        "a": "It depends on the market. Many regulators require suppliers of critical systems or games to hold a supplier licence or register and have products tested. Check each regulator's current rules before contracting."
+      },
+      {
+        "q": "How do B2B iGaming companies make money?",
+        "a": "Commonly through set-up fees, monthly platform fees, revenue share on the gaming revenue their product generates, and per-transaction or per-check charges. Structures vary widely between deals and suppliers."
+      },
+      {
+        "q": "Is B2B or B2C iGaming a better business?",
+        "a": "Neither is better in general. B2B offers contract-based income and technology risk with longer sales cycles, while B2C offers larger upside but higher marketing, licensing and compliance exposure. Your skills and capital should decide."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "B2B iGaming vs B2C iGaming: How the Two Sides of the Industry Work",
+        "author": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://www.sudonex.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://www.sudonex.com/"
+        },
+        "description": "B2B iGaming explained: how suppliers differ from B2C operators, who sells what, how each earns and what regulation applies. Compare and choose a model."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "B2B iGaming vs B2C iGaming: How the Two Sides of the Industry Work",
+            "item": "https://www.sudonex.com/resources/b2b-vs-b2c-igaming/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does B2B iGaming mean?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "B2B iGaming refers to businesses that supply online gambling operators, such as platform providers, game studios, aggregators, odds and data feed providers, payment and KYC vendors, rather than serving players directly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between B2B and B2C iGaming?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "B2B companies sell technology, content or services to operators. B2C companies are the operators who face players, take wagers under a gambling licence and carry the main regulatory and consumer responsibilities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do B2B iGaming suppliers need a gambling licence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the market. Many regulators require suppliers of critical systems or games to hold a supplier licence or register and have products tested. Check each regulator's current rules before contracting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do B2B iGaming companies make money?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Commonly through set-up fees, monthly platform fees, revenue share on the gaming revenue their product generates, and per-transaction or per-check charges. Structures vary widely between deals and suppliers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is B2B or B2C iGaming a better business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Neither is better in general. B2B offers contract-based income and technology risk with longer sales cycles, while B2C offers larger upside but higher marketing, licensing and compliance exposure. Your skills and capital should decide."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "comparison",
+    "funnel": "TOFU",
+    "cluster": "online-casino",
+    "primary_kw": "b2b igaming",
+    "secondary_kws": [
+      "b2b vs b2c igaming",
+      "igaming supplier vs operator",
+      "b2b igaming companies",
+      "b2c igaming operator",
+      "igaming business models",
+      "igaming supplier licence",
+      "igaming value chain"
+    ],
+    "outbound_links": [
+      {
+        "to": "/igaming-platform-provider/",
+        "anchor": "iGaming platform provider",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/casino-software-provider/",
+        "anchor": "casino software provider",
+        "reason": "sibling"
+      },
+      {
+        "to": "/online-casino-business/",
+        "anchor": "online casino business",
+        "reason": "sibling"
+      },
+      {
+        "to": "/white-label-casino-software/",
+        "anchor": "white label casino software",
+        "reason": "related"
+      },
+      {
+        "to": "/casino-game-aggregator-api/",
+        "anchor": "casino game aggregator API",
+        "reason": "related"
+      },
+      {
+        "to": "/casino-licensing-compliance/",
+        "anchor": "casino licensing and compliance",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/igaming-platform-provider/",
+      "/casino-software-provider/",
+      "/online-casino-business/"
     ],
     "audit_missing": []
   }
