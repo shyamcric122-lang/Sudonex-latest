@@ -15,7 +15,7 @@ const cols = [
 
 export default function Footer() {
   return (
-    <footer className="relative mt-32 border-t border-white/5 bg-bg-deep overflow-hidden">
+    <footer className="relative mt-24 border-t border-white/5 bg-bg-deep overflow-hidden">
       <div className="hero-curve-orange w-[400px] h-[400px] -top-40 -left-40 opacity-30" style={{ borderRadius: '50%' }} />
 
       <div className="relative max-w-7xl mx-auto px-6 py-16">

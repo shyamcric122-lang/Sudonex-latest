@@ -4,6 +4,7 @@ import { Inter, Poppins } from 'next/font/google';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import LocationMap from '@/components/LocationMap';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 import { organizationSchema } from '@/lib/authors';
 import { ContactModalProvider } from '@/components/ContactModal';
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ContactModalProvider>
           <Header />
           <main>{children}</main>
+          <LocationMap />
           <Footer />
           <WhatsAppFloat />
         </ContactModalProvider>
