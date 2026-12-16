@@ -802,5 +802,13 @@
  "/resources/betting-exchange-matching-engine/": {
   "h": "d1b1c064c2d0",
   "d": "2026-12-15"
+ },
+ "/betfair-api-integration/": {
+  "h": "f2678ab0d24f",
+  "d": "2026-12-16"
+ },
+ "/resources/ukgc-licence-requirements/": {
+  "h": "fca1c8bef638",
+  "d": "2026-12-16"
  }
 }
