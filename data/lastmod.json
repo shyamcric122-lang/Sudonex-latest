@@ -810,5 +810,13 @@
  "/resources/ukgc-licence-requirements/": {
   "h": "fca1c8bef638",
   "d": "2026-12-16"
+ },
+ "/gambling-age-verification-integration/": {
+  "h": "240d41923522",
+  "d": "2026-12-18"
+ },
+ "/resources/igaming-glossary/": {
+  "h": "3ea0bd28fd86",
+  "d": "2026-12-18"
  }
 }

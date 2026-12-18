@@ -3241,6 +3241,11 @@
         "to": "/resources/ukgc-licence-requirements/",
         "anchor": "UKGC license requirements",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/gambling-age-verification-integration/",
+        "anchor": "age verification for gambling",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -12325,6 +12330,11 @@
         "to": "/igaming-geolocation-compliance/",
         "anchor": "gambling geolocation software",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/gambling-age-verification-integration/",
+        "anchor": "age verification API for casinos",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -15957,6 +15967,11 @@
         "to": "/",
         "anchor": "iGaming development company",
         "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/resources/igaming-glossary/",
+        "anchor": "iGaming glossary of terms",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [],
@@ -21452,6 +21467,11 @@
         "to": "/igaming-development-company-germany/",
         "anchor": "iGaming development company Germany",
         "reason": "hub-to-spoke"
+      },
+      {
+        "to": "/resources/igaming-glossary/",
+        "anchor": "iGaming glossary",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -22089,6 +22109,11 @@
       {
         "to": "/resources/online-casino-architecture/",
         "anchor": "casino platform architecture guide",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/igaming-glossary/",
+        "anchor": "iGaming terms glossary",
         "reason": "hub-spoke"
       }
     ]
@@ -23791,6 +23816,11 @@
       {
         "to": "/responsible-gambling-software-development/",
         "anchor": "safer gambling and self-exclusion tools",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/gambling-age-verification-integration/",
+        "anchor": "gambling age verification integration",
         "reason": "hub-spoke"
       }
     ],
@@ -42985,6 +43015,410 @@
       "/casino-licensing-compliance/",
       "/igaming-development-company-uk/",
       "/slot-game-development-company-uk/"
+    ],
+    "audit_missing": []
+  },
+  "/gambling-age-verification-integration/": {
+    "path": "/gambling-age-verification-integration/",
+    "layer": "subservice",
+    "seo_title": "Age Verification for Gambling Integration | Sudonex",
+    "meta_description": "Age verification for gambling platforms: IDV vendor integration, decision rules, 18+/21+ gating and audit logs. Talk to Sudonex about your build.",
+    "h1": "Age Verification for Gambling: Integration Into Your Casino or Sportsbook",
+    "canonical": "https://www.sudonex.com/gambling-age-verification-integration/",
+    "body_html": "<p>Age verification for gambling is the set of checks that confirm a customer has reached the legal age before they can deposit or play, and the integration work is deciding when each check runs, which provider answers it and what the platform does when the answer is unclear. Done well, most genuine adults pass in seconds while minors are stopped before any money moves. This page describes how Sudonex builds those flows within our broader <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a> delivery, and how they connect to full KYC and anti-money laundering controls.</p>\n<h2 id=\"rules\">Age Verification for Gambling: What the Rules Expect</h2>\n<p>Regulators set the minimum age and, increasingly, the timing of the check. Many markets use 18, while many US states use 21 for online casino and sports betting, and a few products carry different limits. In Great Britain, licence conditions expect age to be verified before a customer is allowed to gamble, apart from limited free-play exceptions. Because rules differ by jurisdiction and change over time, confirm the current conditions for each market you target rather than relying on a general summary.</p>\n<figure class=\"post-image\"><img src=\"/images/gambling-age-verification-integration.webp\" alt=\"Photo identity driving licence card used for age verification checks\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n<p>The practical consequence is that the platform needs a jurisdiction-aware rule layer: minimum age per market, the stage at which verification must complete and what the player may do while a check is pending. Hard-coding a single age or flow into the registration screen is the most common reason operators have to rebuild this component later.</p>\n<h2 id=\"methods\">Verification Methods Compared</h2>\n<p>No single method fits every player, so mature platforms combine several and fall back from one to the next.</p><table><thead><tr><th>Method</th><th>How it works</th><th>Friction</th><th>Typical role</th></tr></thead><tbody><tr><td>Database match</td><td>Name, date of birth and address checked against trusted records</td><td>Very low</td><td>First pass at sign-up</td></tr><tr><td>Document and selfie</td><td>ID image captured, authenticity checked, face matched with liveness</td><td>Medium</td><td>Fallback and enhanced checks</td></tr><tr><td>Electronic ID or bank-based</td><td>Identity confirmed through a national scheme or bank login</td><td>Low where available</td><td>Markets with mature eID</td></tr><tr><td>Facial age estimation</td><td>Model estimates age band from a live image</td><td>Low</td><td>Triage, with documents for borderline cases</td></tr><tr><td>Manual review</td><td>Trained agent examines evidence</td><td>High, slow</td><td>Exceptions and appeals</td></tr></tbody></table><p>Teams comparing options for age verification for gambling should ask each vendor for supported countries, accepted document types, the liveness approach and how results are returned. Coverage varies by country and by provider, so verify what each vendor supports in your target markets before committing. A thin-file customer, such as a young adult with little credit or address history, is the group most likely to fail a database check and must have a smooth document route.</p>\n<h2 id=\"journey\">Where the Check Sits in the Player Journey</h2>\n<p>Timing is a product decision constrained by regulation. Some operators verify at registration, others allow account creation but block deposits until the check passes, and in some markets play must also wait. A typical state model has pending, verified, failed and restricted states, each with clear permissions. For example, a pending player may browse the lobby but not deposit, a failed player is guided to the document route and a restricted player is locked pending manual review.</p><p>Re-verification triggers matter as well. Changes to name, date of birth or payment instrument, unusual withdrawal patterns and suspected account sharing are all events that can send a verified account back into review. Those rules live in the same decision layer as the initial check, which keeps behaviour consistent and auditable. Good age verification for gambling is invisible to most players, which is why it should be measured at every step of the funnel rather than only at the end.</p>\n<h2 id=\"architecture\">Integration Architecture for IDV Providers</h2>\n<p>We build age verification for gambling as a provider-agnostic service rather than a hard link to one vendor. An adapter per provider translates the vendor's request and response format into your internal schema; a decision engine applies jurisdiction rules to the combined result; and a verification record stores outcome, evidence references and timestamps. Webhooks from the provider update the record asynchronously, and the player client polls or subscribes for the result over WebSocket so the screen updates the moment the decision lands.</p><p>Cascading across providers raises pass rates: if the first source returns no match, the engine tries the next before asking the player for a document. It also gives you commercial flexibility and resilience, because an outage at one vendor does not stop registration. Calls should carry idempotency keys, time out predictably and degrade to a safe default, usually pending-with-restrictions, rather than an open door. Our <a href=\"/igaming-api-integration/\">iGaming API integration</a> practice supplies the patterns for this, and <a href=\"/casino-backend-development/\">casino backend development</a> hosts the service alongside the wallet and player account.</p>\n<h2 id=\"edge\">Edge Cases, Failures and Underage Detection</h2>\n<p>The interesting engineering sits in the exceptions. Name mismatches between a document and a registration form, hyphenated or transliterated names, expired documents, poor-quality images and customers without standard documents all need defined handling. Each failure path should offer one clear next step and a route to a human reviewer, so genuine adults are not stranded and the support team has context. Appeals deserve a documented response target and a named owner, because a slow appeal process turns a compliance control into a complaint and a lost customer.</p><p>When a customer is found to be under age, the platform must be able to freeze the account immediately, block further deposits and play, preserve the evidence and trigger the refund and closure process your licence and local rules require. Build this as a tested, one-click workflow with logging, not an improvised support task. Minor-protection monitoring can also look for signals such as repeated failed attempts with different details from one device.</p>\n<h2 id=\"privacy\">Data Protection, Retention and Security</h2>\n<p>Age verification for gambling collects sensitive personal data, so the privacy review should happen before vendor selection, not after. Identity images and dates of birth need particular care. Under GDPR and similar laws you should collect only what the check needs, state the purpose clearly, set retention periods that satisfy both privacy law and gambling record-keeping duties and sign data processing agreements with each vendor. Encrypt data in transit and at rest, restrict access by role, and keep raw images out of general application databases where possible by storing a reference to the provider's record instead.</p><p>Security review of this component is worthwhile because a verification service is an attractive target for fraudsters trying to bypass checks. Our <a href=\"/resources/casino-security-guide/\">casino security guide</a> outlines the wider controls we apply across player-facing systems.</p>\n<h2 id=\"beyond\">Beyond Sign-Up: Marketing, Affiliates and Monitoring</h2>\n<p>Protecting minors extends past the registration form. Marketing channels should avoid targeting under-age audiences, social and affiliate placements should respect age restrictions and promotional emails should only go to verified, opted-in adults. Affiliate traffic needs the same gates as direct traffic, which is one reason tracking and rules in an <a href=\"/igaming-affiliate-software/\">iGaming affiliate platform</a> should be connected to verification status.</p><p>Operationally, track funnel metrics such as the share of players verified automatically, the document-route completion rate, time to decision and manual review backlog. Those numbers show whether the flow is blocking minors without punishing adults, and they provide the evidence regulators and partners may ask for. We do not publish benchmark figures because they vary widely by market and provider.</p>\n<h2 id=\"sudonex\">How Sudonex Builds Age Verification Flows</h2>\n<p>Sudonex integrates your chosen identity and age verification providers, or helps you shortlist them, and builds the decision engine, state model, review queue and audit log around them as part of our <a href=\"/igaming-platform-development/\">iGaming platform development</a> service. The deliverables include configurable jurisdiction rules, provider adapters, webhook handling, admin tooling for reviewers and test suites that exercise the failure paths, with source code and documentation handed over to you.</p><p>The same service connects to the wider identity stack described on our <a href=\"/igaming-kyc-solutions/\">iGaming KYC solutions</a> and <a href=\"/kyc-aml-api-integration/\">KYC and AML API integration</a> pages. For age verification for gambling that regulators will accept and players will tolerate, <a href=\"/contact/\">contact Sudonex</a> to discuss your markets. Gambling is for adults only, and operators must hold the appropriate licence.</p>",
+    "toc": [
+      {
+        "text": "Age Verification for Gambling: What the Rules Expect",
+        "href": "#rules"
+      },
+      {
+        "text": "Verification Methods Compared",
+        "href": "#methods"
+      },
+      {
+        "text": "Where the Check Sits in the Player Journey",
+        "href": "#journey"
+      },
+      {
+        "text": "Integration Architecture for IDV Providers",
+        "href": "#architecture"
+      },
+      {
+        "text": "Edge Cases, Failures and Underage Detection",
+        "href": "#edge"
+      },
+      {
+        "text": "Data Protection, Retention and Security",
+        "href": "#privacy"
+      },
+      {
+        "text": "Beyond Sign-Up: Marketing, Affiliates and Monitoring",
+        "href": "#beyond"
+      },
+      {
+        "text": "How Sudonex Builds Age Verification Flows",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why is age verification for gambling important?",
+        "a": "It stops minors from gambling, which is a core licensing objective and a legal duty in regulated markets. Failing to verify age can lead to enforcement action, refund obligations and reputational damage, so the check is built into registration and cashier flows."
+      },
+      {
+        "q": "What is the minimum gambling age?",
+        "a": "It depends on the jurisdiction and product. Many markets use 18, while many US states set 21 for online casino and sports betting. Confirm the current limit for every market you target and build it as a configurable rule."
+      },
+      {
+        "q": "When should age verification happen?",
+        "a": "Rules differ, but regulators increasingly expect verification before a customer can gamble. Operators commonly verify at registration or before the first deposit, with restrictions while a check is pending. Confirm current licence conditions for each jurisdiction."
+      },
+      {
+        "q": "Which age verification methods do online casinos use?",
+        "a": "Common methods include database checks, document and selfie verification with liveness, electronic ID or bank-based schemes and facial age estimation, with manual review for exceptions. Platforms usually cascade several methods to raise pass rates without adding needless friction."
+      },
+      {
+        "q": "How long does it take to integrate an age verification provider?",
+        "a": "It depends on the provider, markets, number of fallback methods and reviewer tooling. A single-vendor connection is usually quicker, while a multi-vendor cascade with jurisdiction rules, a review queue and audit logging typically takes longer. Scope it against your licence requirements."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Gambling Age Verification Integration",
+        "provider": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        },
+        "name": "Age Verification for Gambling Integration | Sudonex",
+        "description": "Age verification for gambling platforms: IDV vendor integration, decision rules, 18+/21+ gating and audit logs. Talk to Sudonex about your build.",
+        "url": "https://www.sudonex.com/gambling-age-verification-integration/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://sudonex.com/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Age Verification for Gambling: Integration Into Your Casino or Sportsbook",
+            "item": "https://www.sudonex.com/gambling-age-verification-integration/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why is age verification for gambling important?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It stops minors from gambling, which is a core licensing objective and a legal duty in regulated markets. Failing to verify age can lead to enforcement action, refund obligations and reputational damage, so the check is built into registration and cashier flows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the minimum gambling age?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the jurisdiction and product. Many markets use 18, while many US states set 21 for online casino and sports betting. Confirm the current limit for every market you target and build it as a configurable rule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should age verification happen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rules differ, but regulators increasingly expect verification before a customer can gamble. Operators commonly verify at registration or before the first deposit, with restrictions while a check is pending. Confirm current licence conditions for each jurisdiction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which age verification methods do online casinos use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Common methods include database checks, document and selfie verification with liveness, electronic ID or bank-based schemes and facial age estimation, with manual review for exceptions. Platforms usually cascade several methods to raise pass rates without adding needless friction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to integrate an age verification provider?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the provider, markets, number of fallback methods and reviewer tooling. A single-vendor connection is usually quicker, while a multi-vendor cascade with jurisdiction rules, a review queue and audit logging typically takes longer. Scope it against your licence requirements."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "commercial",
+    "funnel": "BOFU",
+    "cluster": "compliance",
+    "primary_kw": "age verification for gambling",
+    "secondary_kws": [
+      "age verification api casino",
+      "idv for online gambling",
+      "online casino age check",
+      "gambling age verification integration",
+      "underage gambling prevention",
+      "age assurance for betting",
+      "identity verification provider integration",
+      "18+ and 21+ age gating"
+    ],
+    "outbound_links": [
+      {
+        "to": "/casino-licensing-compliance/",
+        "anchor": "casino licensing and compliance",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/igaming-kyc-solutions/",
+        "anchor": "iGaming KYC solutions",
+        "reason": "sibling"
+      },
+      {
+        "to": "/kyc-aml-api-integration/",
+        "anchor": "KYC and AML API integration",
+        "reason": "sibling"
+      },
+      {
+        "to": "/igaming-api-integration/",
+        "anchor": "iGaming API integration",
+        "reason": "content-to-service"
+      },
+      {
+        "to": "/igaming-affiliate-software/",
+        "anchor": "iGaming affiliate platform",
+        "reason": "content-to-service"
+      },
+      {
+        "to": "/resources/casino-security-guide/",
+        "anchor": "casino security guide",
+        "reason": "related-resource"
+      }
+    ],
+    "inbound_from": [
+      "/casino-licensing-compliance/",
+      "/igaming-kyc-solutions/",
+      "/kyc-aml-api-integration/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/igaming-glossary/": {
+    "path": "/resources/igaming-glossary/",
+    "layer": "resource",
+    "seo_title": "iGaming Glossary: 70+ Terms Explained | Sudonex",
+    "meta_description": "An iGaming glossary of business, game math, platform, payment, regulation and sportsbook terms in plain English. Questions? Talk to Sudonex.",
+    "h1": "iGaming Glossary: Plain-English Definitions for Operators and Developers",
+    "canonical": "https://www.sudonex.com/resources/igaming-glossary/",
+    "body_html": "<p>This iGaming glossary defines the terms that operators, developers and regulators use every day, from GGR and RTP to PAM, KYC and overround, in plain English and grouped by topic so you can scan to what you need. Definitions describe common industry usage; individual operators, regulators and contracts sometimes define the same word slightly differently, so check the wording in any agreement you sign. It sits alongside our <a href=\"/igaming-software-development/\">iGaming software development</a> guidance and is written for founders, product managers and engineers new to the sector.</p>\n<h2 id=\"business\">iGaming Glossary: Business and Revenue Terms</h2>\n<ul><li><strong>GGR (gross gaming revenue):</strong> total stakes minus winnings paid to players, before bonuses, taxes and fees.</li><li><strong>NGR (net gaming revenue):</strong> GGR after deducting items such as bonuses, taxes and provider or payment fees. Exact deductions vary by operator and regulator.</li><li><strong>ARPU:</strong> average revenue per user over a stated period.</li><li><strong>LTV (lifetime value):</strong> the net revenue a player is expected to generate over their whole relationship with the brand.</li><li><strong>FTD (first-time depositor):</strong> a player making their first real-money deposit, a key conversion point.</li><li><strong>Churn:</strong> the share of players who stop playing in a given period.</li><li><strong>Handle:</strong> the total amount wagered, a common sportsbook measure.</li><li><strong>Hold:</strong> the share of handle that the operator keeps after paying winners.</li></ul>\n<h2 id=\"games\">Game and Math Terms in the iGaming Glossary</h2>\n<p>Game mathematics is where most newcomers get confused, so this part of the iGaming glossary keeps each definition short and practical.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-igaming-glossary.webp\" alt=\"Close-up of a dictionary page with word definitions, representing an iGaming glossary of plain-English terms\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n<ul><li><strong>RTP (return to player):</strong> the percentage of wagers a game is designed to return over a very long run. A 96 percent RTP game returns 96 per 100 wagered theoretically, not in any single session. See our <a href=\"/resources/slot-game-math-rtp/\">slot game math and RTP guide</a> for the maths.</li><li><strong>House edge:</strong> the opposite of RTP; the long-run share of wagers the operator keeps.</li><li><strong>Volatility (variance):</strong> how widely results swing. High volatility means larger, rarer wins.</li><li><strong>Hit frequency:</strong> the proportion of rounds that return any win.</li><li><strong>RNG (random number generator):</strong> the component that produces unpredictable outcomes for each round.</li><li><strong>PRNG:</strong> a pseudo-random number generator, a deterministic algorithm whose output is statistically random.</li><li><strong>Paytable:</strong> the table showing what each symbol or combination pays.</li><li><strong>Virtual reel:</strong> a weighted symbol strip used to map random numbers to reel positions.</li><li><strong>Progressive jackpot:</strong> a prize pool that grows with wagers until a player wins it.</li><li><strong>Provably fair:</strong> a cryptographic method, usually using hashed seeds, that lets players verify an outcome was not altered.</li><li><strong>Max win:</strong> the cap on what a single round can pay.</li><li><strong>Bonus buy:</strong> a feature letting a player pay to trigger the bonus round directly, restricted in some markets.</li></ul>\n<h2 id=\"platform\">Platform and Technology Terms</h2>\n<p>Platform vocabulary changes between vendors, but this iGaming glossary section reflects the names most teams use.</p><ul><li><strong>PAM (player account management):</strong> the system holding player profiles, balances, permissions and limits.</li><li><strong>Single (seamless) wallet:</strong> the operator holds the balance and game providers debit and credit it per bet through an API.</li><li><strong>Transfer wallet:</strong> funds move into the game provider's system before play and back out afterwards.</li><li><strong>Aggregator:</strong> a provider that supplies games from many studios through one integration.</li><li><strong>RGS (remote game server):</strong> the server that runs game logic and outcomes for an operator's players.</li><li><strong>API:</strong> an application programming interface, the contract by which two systems exchange data.</li><li><strong>WebSocket:</strong> a persistent two-way connection used for live updates such as odds and balances.</li><li><strong>Lobby:</strong> the screen where players browse and launch games.</li><li><strong>Back office:</strong> the admin tool for support, risk, finance and reporting teams.</li><li><strong>White-label:</strong> launching under a provider's platform, and typically its licence, with your own branding.</li><li><strong>Turnkey:</strong> a ready platform you configure and operate, usually under your own licence.</li><li><strong>Ledger:</strong> the immutable record of every money movement on the platform.</li></ul><p>For how these pieces are commonly implemented, see our overview of the <a href=\"/resources/igaming-tech-stack/\">iGaming tech stack</a>.</p>\n<h2 id=\"payments\">Payments, Risk and Compliance Terms</h2>\n<ul><li><strong>PSP (payment service provider):</strong> a company that processes payments on the operator's behalf.</li><li><strong>Cascading:</strong> retrying a failed payment through another PSP to improve approval rates.</li><li><strong>Chargeback:</strong> a card transaction reversed after the cardholder disputes it with their bank.</li><li><strong>3-D Secure:</strong> an extra card authentication step that shifts liability for some fraud cases.</li><li><strong>PCI DSS:</strong> the security standard for organisations that store, process or transmit card data.</li><li><strong>Cashier:</strong> the deposit and withdrawal service and screens.</li><li><strong>KYC (know your customer):</strong> verifying who a player is and, where relevant, their age and address.</li><li><strong>AML (anti-money laundering):</strong> the controls that detect and report suspicious financial behaviour.</li><li><strong>PEP:</strong> a politically exposed person, who requires enhanced due diligence.</li><li><strong>SAR:</strong> a suspicious activity report filed with the relevant authority.</li><li><strong>Velocity checks:</strong> rules that limit how often or how much a customer can transact.</li><li><strong>Geolocation:</strong> confirming a player's physical location, required in some state-regulated markets.</li></ul><p>Our <a href=\"/igaming-payment-solutions/\">iGaming payment solutions</a> page shows how these controls fit into a cashier build.</p>\n<h2 id=\"regulation\">Regulation and Testing Terms</h2>\n<ul><li><strong>UKGC:</strong> the United Kingdom Gambling Commission, regulator for gambling in Great Britain.</li><li><strong>MGA:</strong> the Malta Gaming Authority, a widely used EU licensing regulator.</li><li><strong>Kahnawake and Curacao:</strong> licensing regimes used by many international operators. Curacao's framework has been reforming, so check current rules.</li><li><strong>New Jersey DGE and Nevada Gaming Control Board:</strong> US regulators for their states, each with its own licensing and technical rules.</li><li><strong>GLI-11, GLI-19 and GLI-33:</strong> Gaming Laboratories International standards covering gaming devices, interactive gaming systems and event wagering systems respectively.</li><li><strong>iTech Labs, eCOGRA and BMM Testlabs:</strong> independent laboratories that test and certify games and systems.</li><li><strong>RTS (remote technical standards):</strong> technical requirements for remote gambling in Great Britain.</li><li><strong>Self-exclusion:</strong> a player's request to be blocked from gambling, sometimes through a national scheme such as GamStop in the UK.</li><li><strong>Responsible gambling:</strong> the tools and policies that help players stay in control, such as limits and time-outs.</li></ul><p>For the licensing side in depth, start with <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a>.</p>\n<h2 id=\"sportsbook\">Sportsbook and Exchange Terms</h2>\n<p>Odds can be written in three common formats, and the same price looks different in each.</p><table><thead><tr><th>Format</th><th>Example</th><th>Meaning of the example</th></tr></thead><tbody><tr><td>Decimal</td><td>2.50</td><td>Returns 2.50 for each 1 staked, including the stake</td></tr><tr><td>Fractional</td><td>3/2</td><td>Profit of 3 for each 2 staked</td></tr><tr><td>American</td><td>+150</td><td>Profit of 150 on a 100 stake</td></tr></tbody></table><ul><li><strong>Overround (margin):</strong> the amount by which implied probabilities exceed 100 percent, which is the bookmaker's built-in edge.</li><li><strong>Liability:</strong> the maximum an operator would pay out on a given outcome.</li><li><strong>Back and lay:</strong> on an exchange, to back is to bet that an outcome happens and to lay is to bet that it does not.</li><li><strong>In-play:</strong> betting while an event is under way.</li><li><strong>Cash-out:</strong> settling a bet early for a price offered by the operator.</li><li><strong>Bet builder:</strong> combining several selections from one event into a single bet.</li><li><strong>Void and dead heat:</strong> a void cancels a bet and returns the stake; a dead heat splits returns when contestants tie.</li><li><strong>Liquidity:</strong> the volume of matchable money available at a price.</li><li><strong>Price per head:</strong> a model where agents pay a fixed fee per active player instead of building their own platform.</li></ul><p>Read more in our <a href=\"/sportsbook-software/\">sportsbook software</a> overview and our explainer on <a href=\"/resources/how-betting-exchanges-work/\">how betting exchanges work</a>.</p>\n<h2 id=\"marketing\">Marketing, Retention and Affiliate Terms</h2>\n<p>Growth teams use a dense set of shorthand, and the final block of this iGaming glossary covers the terms you will meet in affiliate and CRM discussions.</p><ul><li><strong>CPA (cost per acquisition):</strong> a fixed payment to an affiliate for each qualifying new player.</li><li><strong>Revenue share:</strong> an affiliate or partner earns a percentage of the revenue a player generates.</li><li><strong>Wagering requirement:</strong> how many times bonus funds must be staked before related winnings can be withdrawn.</li><li><strong>CRM:</strong> the tools that segment players and send messages, offers and journeys.</li><li><strong>VIP programme:</strong> tiered rewards and personal service for high-value players.</li><li><strong>Cashback and rakeback:</strong> a share of losses, wagers or fees returned to the player on a schedule.</li><li><strong>Reactivation:</strong> campaigns that bring lapsed players back, within responsible gambling rules.</li><li><strong>Bonus abuse:</strong> exploiting promotions, often with multiple accounts, to extract value unfairly.</li></ul>\n<h2 id=\"next\">Using This iGaming Glossary and Where to Go Next</h2>\n<p>Bookmark this page and use it as a shared vocabulary when briefing developers, reviewing contracts or reading regulator guidance. The terms are deliberately short; each one hides real engineering and legal detail, and that detail is covered in the wider <a href=\"/resources/\">Sudonex resource library</a>, organised by casino, slots, sportsbook, integration and planning topics.</p><p>Operators and startups should remember that gambling is for adults only and that licensing and compliance obligations vary by market. Sudonex builds the software, not the legal advice, so confirm regulatory terms with qualified advisers.</p><p>If a term here sparks a build question, or you want a plain-English walkthrough of how these concepts shape a platform plan, <a href=\"/contact/\">talk to Sudonex</a> and we will help you scope it.</p>",
+    "toc": [
+      {
+        "text": "iGaming Glossary: Business and Revenue Terms",
+        "href": "#business"
+      },
+      {
+        "text": "Game and Math Terms in the iGaming Glossary",
+        "href": "#games"
+      },
+      {
+        "text": "Platform and Technology Terms",
+        "href": "#platform"
+      },
+      {
+        "text": "Payments, Risk and Compliance Terms",
+        "href": "#payments"
+      },
+      {
+        "text": "Regulation and Testing Terms",
+        "href": "#regulation"
+      },
+      {
+        "text": "Sportsbook and Exchange Terms",
+        "href": "#sportsbook"
+      },
+      {
+        "text": "Marketing, Retention and Affiliate Terms",
+        "href": "#marketing"
+      },
+      {
+        "text": "Using This iGaming Glossary and Where to Go Next",
+        "href": "#next"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What does GGR mean in iGaming?",
+        "a": "GGR stands for gross gaming revenue: total stakes minus winnings paid to players, before bonuses, taxes and fees. NGR, or net gaming revenue, then deducts items such as bonuses, taxes and provider or payment costs, though exact definitions vary by operator and regulator."
+      },
+      {
+        "q": "What is RTP in online gambling?",
+        "a": "RTP means return to player, the percentage of wagers a game is designed to pay back over a very long run. It is a statistical average across millions of rounds, so it does not predict the result of any single session."
+      },
+      {
+        "q": "What is the difference between white-label and turnkey?",
+        "a": "White-label means launching under a provider's platform and typically its licence, with your branding. Turnkey means a ready platform that you configure and operate, usually under your own licence. Exact terms vary by provider and contract."
+      },
+      {
+        "q": "What is a PAM in iGaming?",
+        "a": "A player account management system holds player profiles, balances, permissions, limits and account status. It connects to wallet, KYC, bonus, game and reporting services, and is the central record of who a player is and what they may do."
+      },
+      {
+        "q": "Where can I learn more about iGaming terms?",
+        "a": "Start with this glossary, then read our guides on the iGaming tech stack, slot game math and RTP, and licensing and compliance. Regulator websites and test laboratory standards are the authoritative sources for jurisdiction-specific definitions."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "name": "iGaming Glossary: Plain-English Definitions for Operators and Developers",
+        "headline": "iGaming Glossary: Plain-English Definitions for Operators and Developers",
+        "description": "An iGaming glossary of business, game math, platform, payment, regulation and sportsbook terms in plain English. Questions? Talk to Sudonex.",
+        "url": "https://www.sudonex.com/resources/igaming-glossary/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "iGaming Glossary: Plain-English Definitions for Operators and Developers",
+            "item": "https://www.sudonex.com/resources/igaming-glossary/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does GGR mean in iGaming?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GGR stands for gross gaming revenue: total stakes minus winnings paid to players, before bonuses, taxes and fees. NGR, or net gaming revenue, then deducts items such as bonuses, taxes and provider or payment costs, though exact definitions vary by operator and regulator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is RTP in online gambling?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "RTP means return to player, the percentage of wagers a game is designed to pay back over a very long run. It is a statistical average across millions of rounds, so it does not predict the result of any single session."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between white-label and turnkey?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "White-label means launching under a provider's platform and typically its licence, with your branding. Turnkey means a ready platform that you configure and operate, usually under your own licence. Exact terms vary by provider and contract."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a PAM in iGaming?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A player account management system holds player profiles, balances, permissions, limits and account status. It connects to wallet, KYC, bonus, game and reporting services, and is the central record of who a player is and what they may do."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I learn more about iGaming terms?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start with this glossary, then read our guides on the iGaming tech stack, slot game math and RTP, and licensing and compliance. Regulator websites and test laboratory standards are the authoritative sources for jurisdiction-specific definitions."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "informational",
+    "funnel": "TOFU",
+    "cluster": "igaming-software",
+    "primary_kw": "igaming glossary",
+    "secondary_kws": [
+      "igaming terms",
+      "casino software terminology",
+      "igaming definitions",
+      "what does ggr mean",
+      "online gambling terms explained",
+      "sportsbook terminology",
+      "igaming acronyms",
+      "casino platform glossary"
+    ],
+    "outbound_links": [
+      {
+        "to": "/igaming-software-development/",
+        "anchor": "iGaming software development",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/resources/igaming-tech-stack/",
+        "anchor": "iGaming tech stack",
+        "reason": "sibling"
+      },
+      {
+        "to": "/resources/",
+        "anchor": "Sudonex resource library",
+        "reason": "sibling"
+      },
+      {
+        "to": "/resources/slot-game-math-rtp/",
+        "anchor": "slot game math and RTP guide",
+        "reason": "related-resource"
+      },
+      {
+        "to": "/casino-licensing-compliance/",
+        "anchor": "casino licensing and compliance",
+        "reason": "related-hub"
+      },
+      {
+        "to": "/igaming-payment-solutions/",
+        "anchor": "iGaming payment solutions",
+        "reason": "related-hub"
+      }
+    ],
+    "inbound_from": [
+      "/igaming-software-development/",
+      "/resources/igaming-tech-stack/",
+      "/resources/"
     ],
     "audit_missing": []
   }
