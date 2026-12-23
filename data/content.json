@@ -12380,6 +12380,11 @@
         "to": "/gambling-age-verification-integration/",
         "anchor": "age verification API for casinos",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/igaming-kyc-providers-compared/",
+        "anchor": "KYC providers for gambling",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -14116,6 +14121,11 @@
       {
         "to": "/sports-odds-feed-integration/",
         "anchor": "odds feed provider integration",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/live-betting-software/",
+        "anchor": "in-play betting platform",
         "reason": "hub-spoke"
       }
     ],
@@ -23902,6 +23912,11 @@
         "to": "/gambling-age-verification-integration/",
         "anchor": "gambling age verification integration",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/igaming-kyc-providers-compared/",
+        "anchor": "gambling KYC vendor comparison",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -24245,6 +24260,11 @@
         "to": "/bet-builder-software/",
         "anchor": "bet builder software",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/live-betting-software/",
+        "anchor": "live betting software",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -24517,6 +24537,11 @@
         "to": "/turnkey-sportsbook-software/",
         "anchor": "turnkey sportsbook software",
         "reason": "sibling-spoke"
+      },
+      {
+        "to": "/live-betting-software/",
+        "anchor": "live betting software development",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -45597,6 +45622,417 @@
     "inbound_from": [
       "/online-casino-software/",
       "/casino-backend-development/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/igaming-kyc-providers-compared/": {
+    "path": "/resources/igaming-kyc-providers-compared/",
+    "layer": "resource",
+    "seo_title": "KYC Providers for Gambling: Comparison Guide | Sudonex",
+    "meta_description": "KYC providers for gambling compared: selection criteria, Sumsub vs Onfido vs Veriff, pricing models and integration tips. Plan your KYC stack with Sudonex.",
+    "h1": "KYC Providers for Gambling: How to Compare and Choose a Vendor",
+    "canonical": "https://www.sudonex.com/resources/igaming-kyc-providers-compared/",
+    "body_html": "<p>KYC providers for gambling are identity verification vendors that confirm a player is a real adult, screen them against sanctions and politically exposed person (PEP) lists, and keep that picture current over time. The right choice depends on your licensed markets, player mix, expected volumes and how much of the compliance workflow you want to run in-house. This guide compares the criteria that matter, explains how to evaluate names such as Sumsub, Onfido and Veriff fairly, and shows how to integrate any vendor without being locked in. It supports our technical guide to <a href=\"/kyc-aml-api-integration/\">KYC and AML API integration</a>.</p>\n<h2 id=\"why\">Why Gambling KYC Is Different From Generic Identity Checks</h2>\n<p>Many verification vendors started in fintech or marketplaces, so not all kyc providers for gambling are equally tuned to the sector, and their default settings may not match gambling obligations. Operators must verify age before play or withdrawal depending on the regime, apply risk-based due diligence, screen for sanctions and PEPs, and monitor behaviour for suspicious patterns. Regulators such as the UKGC and MGA, and US state authorities, expect documented policies and evidence that checks were performed.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-igaming-kyc-providers-compared.webp\" alt=\"Assorted identity and travel documents checked during KYC vendor verification\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Gambling also has unusual commercial pressure. Friction at registration costs conversions, but weak checks cost licences. Players frequently want to deposit within minutes, so the ideal flow lets them play with limited access while verification completes, if the regime permits, and blocks withdrawals until it passes. A vendor therefore has to support flexible, staged verification rather than a single pass-or-fail gate, and it has to connect to the cashier so that <a href=\"/casino-payment-integration/\">withdrawal rules in casino payment integration</a> can wait for a verified status. Requirements differ by jurisdiction, so confirm current rules with your regulator and counsel.</p>\n<h2 id=\"stack\">What KYC Providers for Gambling Must Cover</h2>\n<p>Few vendors cover every need equally, so it helps to list the capabilities before comparing kyc providers for gambling:</p>\n<ul>\n<li><strong>Document verification:</strong> reading and authenticating passports, driving licences and ID cards across the countries you serve.</li>\n<li><strong>Liveness and face match:</strong> confirming the person submitting is present and matches the document.</li>\n<li><strong>Database and electronic checks:</strong> verifying identity against independent data sources where law and coverage allow.</li>\n<li><strong>Age verification:</strong> a lightweight check for minimum age, sometimes separate from full KYC.</li>\n<li><strong>Sanctions, PEP and adverse media screening:</strong> at onboarding and on an ongoing basis.</li>\n<li><strong>Source-of-funds and source-of-wealth workflows:</strong> document collection and case management for higher-risk players.</li>\n<li><strong>Geolocation and device checks:</strong> required in some US states, usually via specialist providers.</li>\n</ul>\n<p>Our <a href=\"/igaming-kyc-solutions/\">iGaming KYC solutions</a> page describes how these layers combine in a licensed platform.</p>\n<h2 id=\"compare\">Sumsub vs Onfido vs Veriff for Gambling: Comparing Fairly</h2>\n<p>Searches for sumsub vs onfido vs veriff gambling usually seek a winner, but there is no universal one. Vendors change products, coverage and pricing frequently, so published rankings age quickly. A fairer approach to comparing kyc providers for gambling is to score each candidate against the same criteria using a trial on your own traffic.</p>\n<table>\n<thead><tr><th>Criterion</th><th>Why it matters in gambling</th><th>How to test it</th></tr></thead>\n<tbody>\n<tr><td>Document coverage</td><td>Players come from many countries and document types</td><td>Request supported-document lists for your top markets</td></tr>\n<tr><td>Pass rate and retries</td><td>Directly affects conversion and support load</td><td>Pilot with real submissions, compare first-attempt success</td></tr>\n<tr><td>Fraud detection</td><td>Forged documents and synthetic identities target operators</td><td>Ask about tamper checks, liveness methods and review options</td></tr>\n<tr><td>AML screening</td><td>Sanctions and PEP duties continue after onboarding</td><td>Check list sources, update frequency and ongoing monitoring</td></tr>\n<tr><td>Workflow tooling</td><td>Compliance teams need queues, notes and audit trails</td><td>Demo the reviewer dashboard with your analysts</td></tr>\n<tr><td>Data location and privacy</td><td>GDPR and local data rules apply to biometric data</td><td>Review hosting regions, retention settings and contracts</td></tr>\n<tr><td>Pricing model</td><td>Affects cost per verified player at your volumes</td><td>Model costs at low, expected and peak volumes</td></tr>\n</tbody>\n</table>\n<p>All three names are commonly shortlisted and offer document and liveness verification, but strengths in specific countries, AML modules and gambling experience differ. Treat that as a hypothesis to test, not a verdict.</p>\n<h2 id=\"numbers\">Coverage, Pass Rate and Cost: The Numbers to Test</h2>\n<p>Marketing pages list impressive coverage, yet the figures that decide your choice are specific to your players. Three measurements are worth collecting in any pilot. <strong>Coverage</strong> is the share of your real applicants whose document type and country the vendor supports. <strong>First-attempt pass rate</strong> is the proportion of genuine players verified without retries or manual review. <strong>Cost per verified player</strong> includes failed attempts, manual review fees and screening charges, not only the headline per-check price.</p>\n<p>Ask each vendor to run the same anonymised sample or test accounts so results are comparable, and include awkward cases such as older documents, poor lighting and non-Latin scripts. A provider that looks cheaper per check can cost more overall if a lower pass rate drives retries and support tickets. When you search for the best kyc vendor igaming teams should remember that the answer depends on the markets, devices and risk appetite of one operator, rather than any ranking.</p>\n<h2 id=\"aml\">AML Screening, PEPs and Ongoing Monitoring: Bundled or Separate?</h2>\n<p>Among kyc providers for gambling, some vendors bundle identity verification with AML screening, others partner or expect you to add a specialist screening provider. Bundling simplifies integration and billing. Separate providers can offer deeper data, more granular tuning of match thresholds and flexibility to switch one layer without disturbing the other.</p>\n<p>Whichever route you choose, ask how the vendor handles ongoing screening: when lists change, does the system re-check existing players and alert you, and how are false positives managed? Excessive false positives swamp analysts, while overly loose thresholds miss risk. Document your approach as part of your risk assessment, because regulators will ask how thresholds were set. Transaction monitoring and suspicious activity reporting are usually handled separately from identity vendors and need their own design, which our <a href=\"/igaming-api-integration/\">iGaming API integration</a> work addresses.</p>\n<h2 id=\"pricing\">Pricing Models and Hidden Costs</h2>\n<p>Vendors price in different ways, and comparing like with like needs a model. Typical structures include a fee per verification, tiered volume bands, monthly minimum commitments, separate charges for AML screening and ongoing monitoring, and extras for manual review or premium support. Some charge for failed attempts; others only for completed checks.</p>\n<p>Build a spreadsheet with three scenarios: a quiet launch month, your expected steady state and a promotion-driven peak. Include retries, screening of new and existing players, reviewer time and integration effort. Do not forget indirect costs when comparing kyc providers for gambling: a more demanding flow reduces registrations, which has a revenue effect larger than small differences in per-check fees. We deliberately avoid quoting prices here, since they are negotiated and change often; ask each vendor for written quotes against your scenarios.</p>\n<h2 id=\"integration\">Vendor-Agnostic Integration: Avoiding Lock-In</h2>\n<p>The most useful architectural decision is to hide the vendor behind your own interface. A thin adapter layer translates your internal verification request into the provider's API and maps webhook results into standard statuses such as pending, approved, rejected and needs review. Your player account, cashier and back office react to those statuses, not to vendor-specific payloads.</p>\n<p>This design lets you run two vendors by region or fall back if one has an outage, and it makes switching a configuration exercise instead of a rebuild. Practical points include idempotent webhook handling, retry queues, secure storage of verification evidence according to your retention policy, and clear mapping of vendor reason codes to reviewer actions. Because the integration handles identity documents and biometric data, a <a href=\"/security-audit-penetration-testing/\">security audit and penetration test</a> is a sensible pre-launch step. For general patterns see our <a href=\"/resources/igaming-api-integration-guide/\">iGaming API integration guide</a>, and for licensing context read about <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a>.</p>\n<h2 id=\"pilot\">Running a Pilot and Making the Call</h2>\n<ol>\n<li><strong>Define requirements</strong> by market: documents, age rules, screening duties and timing of checks.</li>\n<li><strong>Shortlist two or three vendors</strong> and request sandbox access and security documentation.</li>\n<li><strong>Integrate through the adapter</strong> so each vendor is tested through the same flow.</li>\n<li><strong>Run the pilot</strong> with internal testers and, if permitted, a small share of live traffic.</li>\n<li><strong>Score results</strong> on pass rate, review burden, fraud catches, cost per verified player and analyst feedback.</li>\n<li><strong>Negotiate terms</strong> including data processing agreements, uptime commitments and exit provisions.</li>\n</ol>\n<p>Keep the pilot report; it doubles as evidence of due diligence if a regulator asks why a provider was chosen.</p>\n<h2 id=\"sudonex\">How Sudonex Helps With KYC Vendor Selection and Integration</h2>\n<p>Sudonex is a software developer, not a KYC vendor, so we have no incentive to favour one provider. We build the verification layer, staged onboarding rules, reviewer queues and audit trails inside your platform, integrate the vendors you select, and keep the design swappable so you can change providers as your markets evolve. We also connect results to limits, withdrawals and the back office so a verification decision actually changes what the player can do.</p>\n<p>If you are choosing among kyc providers for gambling or replacing a vendor that no longer fits, <a href=\"/contact/\">talk to our team</a> about your markets and volumes, and we will outline an integration plan and the pilot needed to decide.</p>",
+    "toc": [
+      {
+        "text": "Why Gambling KYC Is Different From Generic Identity Checks",
+        "href": "#why"
+      },
+      {
+        "text": "What KYC Providers for Gambling Must Cover",
+        "href": "#stack"
+      },
+      {
+        "text": "Sumsub vs Onfido vs Veriff for Gambling: Comparing Fairly",
+        "href": "#compare"
+      },
+      {
+        "text": "Coverage, Pass Rate and Cost: The Numbers to Test",
+        "href": "#numbers"
+      },
+      {
+        "text": "AML Screening, PEPs and Ongoing Monitoring: Bundled or Separate?",
+        "href": "#aml"
+      },
+      {
+        "text": "Pricing Models and Hidden Costs",
+        "href": "#pricing"
+      },
+      {
+        "text": "Vendor-Agnostic Integration: Avoiding Lock-In",
+        "href": "#integration"
+      },
+      {
+        "text": "Running a Pilot and Making the Call",
+        "href": "#pilot"
+      },
+      {
+        "text": "How Sudonex Helps With KYC Vendor Selection and Integration",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What should I look for in KYC providers for gambling?",
+        "a": "Check document coverage for your markets, first-attempt pass rate, fraud detection, AML and PEP screening, reviewer tooling, data hosting and privacy terms, and pricing against your expected volumes. Test candidates on real traffic rather than relying on marketing claims."
+      },
+      {
+        "q": "Is Sumsub, Onfido or Veriff best for iGaming?",
+        "a": "There is no universal winner. Each offers document and liveness verification, but coverage, AML modules, pricing and gambling experience vary and change over time. Run a pilot using the same criteria and your own player data before deciding."
+      },
+      {
+        "q": "Do I need a separate AML screening provider?",
+        "a": "Not always. Some identity vendors bundle sanctions and PEP screening, while specialist providers can offer deeper data and tuning. Choose based on your risk assessment, false-positive tolerance and need to switch layers independently."
+      },
+      {
+        "q": "How can I avoid vendor lock-in with KYC?",
+        "a": "Place your own adapter layer between the platform and the vendor, map responses to standard internal statuses and keep verification evidence in a format you control. That makes adding a second vendor or switching a configuration task."
+      },
+      {
+        "q": "Can players play before KYC is complete?",
+        "a": "Some regulators allow limited play or deposits before full verification, but require checks before withdrawal or after thresholds. Rules vary by jurisdiction, so confirm what your license permits and configure staged verification accordingly."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "name": "KYC Providers for Gambling: Comparison Guide | Sudonex",
+        "headline": "KYC Providers for Gambling: How to Compare and Choose a Vendor",
+        "description": "KYC providers for gambling compared: selection criteria, Sumsub vs Onfido vs Veriff, pricing models and integration tips. Plan your KYC stack with Sudonex.",
+        "url": "https://www.sudonex.com/resources/igaming-kyc-providers-compared/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "KYC Providers for Gambling",
+            "item": "https://www.sudonex.com/resources/igaming-kyc-providers-compared/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What should I look for in KYC providers for gambling?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check document coverage for your markets, first-attempt pass rate, fraud detection, AML and PEP screening, reviewer tooling, data hosting and privacy terms, and pricing against your expected volumes. Test candidates on real traffic rather than relying on marketing claims."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Sumsub, Onfido or Veriff best for iGaming?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no universal winner. Each offers document and liveness verification, but coverage, AML modules, pricing and gambling experience vary and change over time. Run a pilot using the same criteria and your own player data before deciding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a separate AML screening provider?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not always. Some identity vendors bundle sanctions and PEP screening, while specialist providers can offer deeper data and tuning. Choose based on your risk assessment, false-positive tolerance and need to switch layers independently."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I avoid vendor lock-in with KYC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Place your own adapter layer between the platform and the vendor, map responses to standard internal statuses and keep verification evidence in a format you control. That makes adding a second vendor or switching a configuration task."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can players play before KYC is complete?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some regulators allow limited play or deposits before full verification, but require checks before withdrawal or after thresholds. Rules vary by jurisdiction, so confirm what your license permits and configure staged verification accordingly."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "comparison",
+    "funnel": "MOFU",
+    "cluster": "igaming-api",
+    "primary_kw": "kyc providers for gambling",
+    "secondary_kws": [
+      "sumsub vs onfido vs veriff gambling",
+      "best kyc vendor igaming",
+      "igaming identity verification vendors",
+      "gambling kyc vendor comparison",
+      "kyc provider selection criteria casino",
+      "age verification gambling providers",
+      "aml screening vendors gambling",
+      "vendor agnostic kyc integration"
+    ],
+    "outbound_links": [
+      {
+        "to": "/kyc-aml-api-integration/",
+        "anchor": "KYC and AML API integration",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/casino-payment-integration/",
+        "anchor": "withdrawal rules in casino payment integration",
+        "reason": "related"
+      },
+      {
+        "to": "/igaming-kyc-solutions/",
+        "anchor": "iGaming KYC solutions",
+        "reason": "sibling"
+      },
+      {
+        "to": "/igaming-api-integration/",
+        "anchor": "iGaming API integration",
+        "reason": "related"
+      },
+      {
+        "to": "/security-audit-penetration-testing/",
+        "anchor": "security audit and penetration test",
+        "reason": "related"
+      },
+      {
+        "to": "/resources/igaming-api-integration-guide/",
+        "anchor": "iGaming API integration guide",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/kyc-aml-api-integration/",
+      "/igaming-kyc-solutions/"
+    ],
+    "audit_missing": []
+  },
+  "/live-betting-software/": {
+    "path": "/live-betting-software/",
+    "layer": "subservice",
+    "seo_title": "Live Betting Software: In-Play Platform Development | Sudonex",
+    "meta_description": "Live betting software for in-play sportsbooks: acceptance delay, market suspension, cash out, risk limits and scale. See how Sudonex builds it. Book a call.",
+    "h1": "Live Betting Software: Building a Reliable In-Play Betting Platform",
+    "canonical": "https://www.sudonex.com/live-betting-software/",
+    "body_html": "<p>Live betting software is the part of a sportsbook that lets players place bets while an event is under way, which means it must accept, price, validate and settle wagers in fractions of a second. The hard problems are not the odds themselves but the bet lifecycle around them: acceptance delays, market suspension, cash out, risk limits and a front end that keeps up with the action. This page walks through those building blocks and how they fit into a wider <a href=\"/sportsbook-software/\">sportsbook software</a> programme.</p>\n<h2 id=\"what\">What Makes In-Play Different From Pre-Match</h2>\n<p>Pre-match betting is forgiving. Prices move slowly, bets arrive at a steady pace and a few seconds of delay rarely matter. In-play betting compresses everything. Prices change after every point, goal or possession, markets open and close within moments, and players expect instant feedback. A slow response costs money in two directions: stale prices invite sharp bettors, and sluggish acceptance frustrates genuine customers.</p>\n<figure class=\"post-image\"><img src=\"/images/live-betting-software.webp\" alt=\"Soccer match in a packed stadium, the live in-play events that live betting software prices in real time\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>As a result, an in-play betting platform is designed around the bet lifecycle and the integrity of each price at the moment a bet is placed, not just around generating odds.</p>\n<h2 id=\"lifecycle\">The Live Bet Lifecycle</h2>\n<p>Good live betting software treats the bet lifecycle as its central design object. Every in-play wager passes through a sequence of checks that must complete quickly and in a strict order. Understanding that sequence helps you judge any vendor's design.</p>\n<ol>\n<li><strong>Request:</strong> the bet slip sends the selection, stake and the price the player saw.</li>\n<li><strong>Validation:</strong> the system checks the account, balance, limits, market status and price version.</li>\n<li><strong>Acceptance delay:</strong> a short, configurable pause lets the trading system react to late events before confirming.</li>\n<li><strong>Risk check:</strong> exposure limits for the market, event and player are evaluated.</li>\n<li><strong>Reservation:</strong> the wallet reserves the stake atomically.</li>\n<li><strong>Confirmation:</strong> the player receives the accepted, rejected or re-priced result.</li>\n</ol>\n<p>Each step needs idempotent handling, because mobile networks retry requests and a duplicate must never create a second bet.</p>\n<p>Two details separate robust implementations from fragile ones. First, every price carries a version, so the server can tell whether the player accepted the current number or an outdated one. Second, the wallet reservation and the bet record are written together, so a crash between steps can never leave a stake debited without a bet or a bet without a stake.</p>\n<h2 id=\"delay\">Bet Acceptance Delay and Market Suspension</h2>\n<p>Live betting software protects the book from latency arbitrage with two mechanisms. The first is a short acceptance delay that holds each bet briefly while the system checks for new events. The second is automatic market suspension, which closes a market the instant a significant event such as a goal, red card or break point is detected.</p>\n<p>Both depend on fast, trustworthy data. Delay lengths are tuned per sport and sometimes per market type, and suspension rules need clear conditions for reopening, including a trader override. The data side is explored in our write-up of the <a href=\"/real-time-odds-engine/\">real-time odds engine</a>, which feeds these mechanisms.</p>\n<p>One further point is worth planning from the start. Players who see a bet rejected during a busy moment want to know why, so the interface should state the reason plainly, for example that the market was suspended or the price changed, and support staff should see the same reason code in their tools. Clear messaging cuts contact volume and builds trust in the book.</p>\n<p>Make sure every suspension and re-opening event is logged with timestamps, because disputes about accepted bets nearly always come down to what the system knew at a given millisecond.</p>\n<h2 id=\"odds\">Pricing, Trading Tools and Risk Controls</h2>\n<p>A trader cannot supervise thousands of live markets by hand, which is why live betting software applies automation by default and a <a href=\"/sports-trading-platform/\">sports trading platform</a> gives people the controls for exceptions. Humans then manage the exceptions. Useful tools include margin templates per sport, stake and liability limits per market, player segmentation that flags sharp behaviour and dashboards showing exposure in real time.</p>\n<table>\n<thead><tr><th>Control</th><th>Purpose</th></tr></thead>\n<tbody>\n<tr><td>Acceptance delay</td><td>Reduces exposure to latency-based abuse</td></tr>\n<tr><td>Auto-suspension</td><td>Closes markets on key events</td></tr>\n<tr><td>Per-market liability caps</td><td>Limits worst-case loss on any outcome</td></tr>\n<tr><td>Player risk profiles</td><td>Adjusts limits for high-risk accounts</td></tr>\n<tr><td>Manual override</td><td>Lets traders pause, reprice or void quickly</td></tr>\n</tbody>\n</table>\n<p>These controls sit alongside the wider <a href=\"/sportsbook-software-features/\">sportsbook software features</a> that operators typically expect, and they work best when the trading team can adjust them without a release.</p>\n<h2 id=\"cashout\">Cash Out and Other Player Features</h2>\n<p>A cash out feature in a sportsbook lets a player settle a bet before the event ends for a price calculated from the current probability of winning, less the operator's margin. It is popular with players and useful for operators, but it adds engineering complexity. The system must price each open bet continuously, handle partial cash out, suspend the option when markets close and apply rules fairly across single and combination bets.</p>\n<p>Other in-play features include bet builders, live scoreboards and statistics, multi-view screens and optional streaming. Each should degrade gracefully, so that if a data stream fails, the player still sees a coherent state and no bet can be accepted on a stale price. Where regulators limit certain features, they should be configurable per market. Niche categories such as <a href=\"/esports-betting-software/\">esports betting software</a> bring their own timing and data quirks, which is another reason to keep sport-specific rules in configuration rather than hard-coded logic.</p>\n<h2 id=\"frontend\">Real-Time Front End and Mobile Experience</h2>\n<p>Most in-play volume arrives on phones, so the client must update prices without flicker, keep the bet slip responsive and survive weak connections. Delivery typically relies on WebSocket connections with fallbacks, and the client must handle price changes while a slip is open, offering a clear accept-new-price option rather than rejecting silently.</p>\n<p>Design choices that matter include compact markets menus, a persistent bet slip, clear suspended-state indicators and low data usage. Many operators wrap this in a native shell, an approach discussed under <a href=\"/sports-betting-app-development/\">sports betting app development</a>. Test across devices and throttled networks, since a design that works on office broadband can fail in a crowded stadium.</p>\n<h2 id=\"scale\">Architecture for Peak Load</h2>\n<p>Capacity planning for live betting software starts from the fact that traffic is spiky. A major match, a late goal or a final set can multiply requests within seconds. The architecture should therefore separate concerns and scale each independently. A typical design uses a streaming backbone such as Kafka for events, Redis for hot market state, microservices for bet placement and risk, and PostgreSQL for durable ledgers, all deployed on Kubernetes with autoscaling.</p>\n<p>Use <a href=\"/performance-optimization/\">performance optimization</a> work early rather than after launch. Measure what matters: end-to-end bet placement time, price update fan-out delay and error rates under load. Run load tests that replay real event patterns and rehearse failure scenarios, including a feed outage and a database failover. Our <a href=\"/sportsbook-software-platform/\">sportsbook software platform</a> page covers the broader architecture, and the <a href=\"/resources/igaming-platform-sla-uptime-guide/\">iGaming platform SLA and uptime guide</a> explains how to set realistic availability targets.</p>\n<h2 id=\"compliance\">Compliance, Integrity and Responsible Betting</h2>\n<p>Live markets attract particular scrutiny. Regulators and integrity bodies pay attention to suspicious in-play patterns, so operators commonly need monitoring and reporting hooks. Responsible gambling tools such as deposit limits, session reminders and self-exclusion should work in real time, and live bets need clear audit trails.</p>\n<p>Rules about which in-play markets may be offered, how data must be sourced and how bets are settled differ by jurisdiction and change over time, so confirm current requirements for each target market. Operators must be licensed where they take bets, and betting is for adults only.</p>\n<h2 id=\"how\">How Sudonex Builds Live Betting Software</h2>\n<p>To deliver live betting software that holds up under pressure, Sudonex builds the bet lifecycle as a set of small services with clear contracts: validation, risk, wallet reservation and confirmation. Acceptance delay, suspension rules and limits are configuration rather than code, so traders can change them quickly. We integrate data providers through an adapter layer, keep an immutable log of every decision and provide dashboards for trading and operations teams. Delivery runs through discovery, architecture, integration, load testing, certification support and staged launch, with timelines that depend on scope.</p>\n<p>If you are planning an in-play launch or replacing a platform that struggles at peak, <a href=\"/contact/\">speak to Sudonex</a> about your sports mix, markets and target volumes.</p>",
+    "toc": [
+      {
+        "text": "What Makes In-Play Different From Pre-Match",
+        "href": "#what"
+      },
+      {
+        "text": "The Live Bet Lifecycle",
+        "href": "#lifecycle"
+      },
+      {
+        "text": "Bet Acceptance Delay and Market Suspension",
+        "href": "#delay"
+      },
+      {
+        "text": "Pricing, Trading Tools and Risk Controls",
+        "href": "#odds"
+      },
+      {
+        "text": "Cash Out and Other Player Features",
+        "href": "#cashout"
+      },
+      {
+        "text": "Real-Time Front End and Mobile Experience",
+        "href": "#frontend"
+      },
+      {
+        "text": "Architecture for Peak Load",
+        "href": "#scale"
+      },
+      {
+        "text": "Compliance, Integrity and Responsible Betting",
+        "href": "#compliance"
+      },
+      {
+        "text": "How Sudonex Builds Live Betting Software",
+        "href": "#how"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is live betting software?",
+        "a": "It is the part of a sportsbook that handles bets placed during an event, covering price updates, bet validation, acceptance delay, market suspension, risk limits, cash out and settlement, all within fractions of a second."
+      },
+      {
+        "q": "What is bet acceptance delay in live betting?",
+        "a": "It is a short, configurable pause between a bet request and confirmation, giving the trading system time to react to late events. It protects the book from players exploiting latency, and its length is usually tuned per sport."
+      },
+      {
+        "q": "How does cash out work in a sportsbook?",
+        "a": "The system continuously prices each open bet from the current probability of winning, less the operator's margin, and offers the player a settlement amount. It must suspend the offer when markets close and handle partial cash out correctly."
+      },
+      {
+        "q": "What technology stack suits an in-play betting platform?",
+        "a": "Common choices include WebSocket delivery, Kafka for event streams, Redis for hot state, microservices for placement and risk, PostgreSQL for ledgers and Kubernetes for scaling, with an adapter layer for data feeds."
+      },
+      {
+        "q": "How do you test live betting software before launch?",
+        "a": "Replay recorded event streams under load, rehearse feed outages and database failovers, test suspension and reopening logic, and verify idempotent bet handling on unreliable mobile networks. Independent certification follows where regulators require it."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Live Betting Software",
+        "provider": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://www.sudonex.com"
+        },
+        "name": "Live Betting Software: In-Play Platform Development | Sudonex",
+        "description": "Live betting software for in-play sportsbooks: acceptance delay, market suspension, cash out, risk limits and scale. See how Sudonex builds it. Book a call.",
+        "url": "https://www.sudonex.com/live-betting-software/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://www.sudonex.com/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Live Betting Software",
+            "item": "https://www.sudonex.com/live-betting-software/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is live betting software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is the part of a sportsbook that handles bets placed during an event, covering price updates, bet validation, acceptance delay, market suspension, risk limits, cash out and settlement, all within fractions of a second."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is bet acceptance delay in live betting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is a short, configurable pause between a bet request and confirmation, giving the trading system time to react to late events. It protects the book from players exploiting latency, and its length is usually tuned per sport."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does cash out work in a sportsbook?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The system continuously prices each open bet from the current probability of winning, less the operator's margin, and offers the player a settlement amount. It must suspend the offer when markets close and handle partial cash out correctly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What technology stack suits an in-play betting platform?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Common choices include WebSocket delivery, Kafka for event streams, Redis for hot state, microservices for placement and risk, PostgreSQL for ledgers and Kubernetes for scaling, with an adapter layer for data feeds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you test live betting software before launch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Replay recorded event streams under load, rehearse feed outages and database failovers, test suspension and reopening logic, and verify idempotent bet handling on unreliable mobile networks. Independent certification follows where regulators require it."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "commercial",
+    "funnel": "BOFU",
+    "cluster": "sportsbook",
+    "primary_kw": "live betting software",
+    "secondary_kws": [
+      "in-play betting platform",
+      "cash out feature sportsbook",
+      "in-play bet acceptance delay",
+      "live odds suspension logic",
+      "live betting app development",
+      "in-play trading tools",
+      "real-time bet slip",
+      "live betting risk management"
+    ],
+    "outbound_links": [
+      {
+        "to": "/sportsbook-software/",
+        "anchor": "sportsbook software",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/real-time-odds-engine/",
+        "anchor": "real-time odds engine",
+        "reason": "sibling"
+      },
+      {
+        "to": "/sportsbook-software-platform/",
+        "anchor": "sportsbook software platform",
+        "reason": "sibling"
+      },
+      {
+        "to": "/sports-trading-platform/",
+        "anchor": "sports trading platform",
+        "reason": "related"
+      },
+      {
+        "to": "/sportsbook-software-features/",
+        "anchor": "sportsbook software features",
+        "reason": "related"
+      },
+      {
+        "to": "/esports-betting-software/",
+        "anchor": "esports betting software",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/sportsbook-software/",
+      "/real-time-odds-engine/",
+      "/sportsbook-software-platform/"
     ],
     "audit_missing": []
   }
