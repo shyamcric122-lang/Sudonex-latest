@@ -2471,6 +2471,11 @@
         "to": "/fish-table-game-development/",
         "anchor": "fish table software for US operators",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/us-igaming-states-guide/",
+        "anchor": "state-by-state online casino regulation in the US",
+        "reason": "sibling"
       }
     ],
     "inbound_from": [
@@ -3265,6 +3270,11 @@
       {
         "to": "/resources/online-casino-license-cost/",
         "anchor": "online casino license cost",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/us-igaming-states-guide/",
+        "anchor": "legal online casino states guide",
         "reason": "hub-spoke"
       }
     ],
@@ -9487,6 +9497,11 @@
         "to": "/resources/sports-betting-license/",
         "anchor": "how to get a sports betting license",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/us-igaming-states-guide/",
+        "anchor": "US iGaming states guide",
+        "reason": "sibling"
       }
     ],
     "inbound_from": [
@@ -27305,6 +27320,11 @@
         "to": "/casino-back-office-software/",
         "anchor": "casino back office software",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/multi-brand-casino-platform/",
+        "anchor": "multi brand casino platform",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -28439,6 +28459,11 @@
         "to": "/resources/b2b-vs-b2c-igaming/",
         "anchor": "B2B iGaming",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/multi-brand-casino-platform/",
+        "anchor": "multi-brand iGaming platform",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -28701,6 +28726,11 @@
         "to": "/crypto-casino-software/",
         "anchor": "crypto casino software",
         "reason": "sibling-spoke"
+      },
+      {
+        "to": "/multi-brand-casino-platform/",
+        "anchor": "multi-tenant casino software",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -46033,6 +46063,418 @@
       "/sportsbook-software/",
       "/real-time-odds-engine/",
       "/sportsbook-software-platform/"
+    ],
+    "audit_missing": []
+  },
+  "/multi-brand-casino-platform/": {
+    "path": "/multi-brand-casino-platform/",
+    "layer": "subservice",
+    "seo_title": "Multi Brand Casino Platform: Multi-Tenant iGaming | Sudonex",
+    "meta_description": "A multi brand casino platform runs several casino brands on one core, with shared wallet, per-brand games, bonuses and licences. See the architecture.",
+    "h1": "Multi Brand Casino Platform: One Core, Many Casino Brands",
+    "canonical": "https://www.sudonex.com/multi-brand-casino-platform/",
+    "body_html": "<p>A multi brand casino platform is a single technology core that runs several casino brands, each with its own domain, design, game lobby, bonuses, currencies and licence rules, while sharing infrastructure, wallet services and reporting. It lets a group launch new brands in weeks instead of rebuilding a stack each time, and it keeps control of data and compliance in one place. This page explains the architecture choices, the traps to avoid and how Sudonex approaches multi-tenant work within our <a href=\"/online-casino-software/\">online casino software</a> practice.</p>\n<h2 id=\"why\">Why Operators Move to a Multi Brand Casino Platform</h2>\n<p>Running several brands is a common growth strategy. A group may want separate brands for different countries, languages or player segments, a premium and a budget offering, or distinct affiliate-driven sites that target different audiences. Separate brands let marketing speak directly to each audience and can reduce the damage if one brand has a problem with a payment provider or regulator.</p>\n<figure class=\"post-image\"><img src=\"/images/multi-brand-casino-platform.webp\" alt=\"Table with several smartphones and tablets showing separate screens, one core serving many casino brands\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>The challenge is operational. If every brand runs on a separate stack, the group pays for duplicated engineering, duplicated integrations and fragmented reporting. A shared core avoids that duplication while preserving each brand's identity, and that is the promise of a multi brand casino platform when it is built properly.</p>\n<p>It also changes how a group plans growth. Entering a new market becomes a question of licences, content and marketing rather than a fresh engineering project, and acquisitions become easier to absorb because the acquired brand can be migrated onto the shared core step by step.</p>\n<h2 id=\"tenancy\">Multi-Tenant Architecture Options</h2>\n<p>The central design decision in any multi brand casino platform is how brands are separated inside the platform. There are three common patterns, and each suits a different risk profile.</p>\n<table>\n<thead><tr><th>Model</th><th>How it works</th><th>Best for</th></tr></thead>\n<tbody>\n<tr><td>Shared database, tenant key</td><td>All brands share tables, rows carry a brand ID</td><td>Many small brands, lowest cost</td></tr>\n<tr><td>Schema per brand</td><td>One database server, separate schemas</td><td>Balanced isolation and efficiency</td></tr>\n<tr><td>Database per brand</td><td>Each brand has its own database</td><td>Strict isolation or separate licences</td></tr>\n</tbody>\n</table>\n<p>Stronger isolation means higher cost and more operational effort, while weaker isolation increases the risk of one brand's load or bug affecting another. Many groups mix models, placing regulated or high-volume brands in dedicated databases and small brands in shared ones.</p>\n<h2 id=\"brand\">Brand Configuration: What Differs Per Brand</h2>\n<p>A well-designed multi brand casino platform treats brand settings as data, not code. The core reads configuration at runtime, so launching a new brand becomes an administrative task rather than a development project.</p>\n<p>Teams that also need a player-facing app can see how we approach <a href=\"/casino-app-development/\">custom casino app development</a> from design to certification.</p>\n<ul>\n<li><strong>Identity:</strong> domains, themes, logos, languages, legal text and cookie banners.</li>\n<li><strong>Commercial rules:</strong> currencies, bonus structures, loyalty tiers and affiliate tracking.</li>\n<li><strong>Game catalogue:</strong> which providers and titles each brand lists, with per-brand ordering and promotion.</li>\n<li><strong>Payments:</strong> methods and limits by country and brand, with routing rules.</li>\n<li><strong>Compliance:</strong> licence identifiers, age rules, responsible gambling settings and reporting formats.</li>\n</ul>\n<p>Keep a clear hierarchy of defaults at group, brand and market level, so each setting can be inherited or overridden without ambiguity. Every change should be versioned and attributable, because an unexplained edit to a bonus rule or a limit can become a regulatory question later.</p>\n<h2 id=\"wallet\">Wallets, Accounts and Shared Players</h2>\n<p>Whether players can move between brands is a business and legal question. Some groups give each brand an entirely separate player account and wallet. Others offer a shared account across sister brands, which can simplify cross-selling but complicates licensing, responsible gambling limits and data protection. Under GDPR and similar rules, you must also be clear about which entity controls each player's data.</p>\n<p>Whatever you choose, the ledger must be the single source of truth, with brand and licence identifiers on every transaction. Self-exclusion and limits should be enforceable across brands where regulation expects it, and fraud detection benefits from seeing behaviour across the group. Our <a href=\"/casino-backend-development/\">casino backend development</a> page describes how wallet and ledger services are built.</p>\n<p>Reporting deserves the same discipline as the ledger. Finance, compliance and marketing each need a different view, and a good platform provides a group dashboard for management alongside brand-level reports that can be exported for auditors without exposing other brands' data. Role-based access control keeps support agents, marketers and finance staff inside their own brand boundaries.</p>\n<h2 id=\"games\">Game Content and Aggregation Per Brand</h2>\n<p>Content is the largest recurring integration cost in a casino, so a multi brand casino platform should integrate each game provider once and expose the catalogue to every brand through configuration. A central catalogue service tracks which titles are enabled for which brand and which jurisdiction, applying restrictions automatically.</p>\n<p>Aggregators simplify this further by offering many studios through a single connection, as described in our <a href=\"/casino-game-aggregator-api/\">casino game aggregator API</a> overview. Per-brand lobbies then let you merchandise differently, showing local favourites, new releases or branded collections. If you also plan to build your own titles, the same catalogue accepts them as another provider.</p>\n<h2 id=\"payments\">Payments, Bonuses and CRM Across Brands</h2>\n<p>Payments need routing intelligence. Different brands, countries and risk profiles use different payment service providers, and a multi-tenant cashier must choose the right one based on rules. Keep reconciliation separate per brand and licence, so finance teams can close the books for each legal entity. Our <a href=\"/casino-payment-integration/\">casino payment integration</a> guidance outlines typical connectors and controls.</p>\n<p>Bonus and CRM engines should respect brand boundaries. A promotion built for one brand must not leak to another, and communication preferences must follow each brand's consent records. Shared tooling, however, such as the engine behind <a href=\"/igaming-crm-solutions/\">iGaming CRM solutions</a>, lets one marketing team operate several brands efficiently with templates, segmentation and automation that adapt per brand.</p>\n<h2 id=\"compliance\">Licensing, Jurisdiction Rules and Reporting</h2>\n<p>Each brand may operate under a different licence, and regulators expect clear separation where the rules require it. The platform must therefore tag every action by licence, apply the correct age checks, limits and reporting format and prevent a player from reaching a brand that is not authorised for their location. Regulators such as the UK Gambling Commission and the Malta Gaming Authority set their own technical requirements, and those change, so confirm current licence conditions for every brand and market.</p>\n<p>Group reporting should roll up results for management while keeping brand-level and licence-level reports available for auditors. Our <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a> page lists the typical workstreams. Operators must be licensed in each market they serve, and play is restricted to adults.</p>\n<h2 id=\"ops\">Operations, Releases and Performance Isolation</h2>\n<p>A shared core means one defect can reach every brand, so release discipline matters. Feature flags let you roll out a change to one brand first, then the rest. Canary deployments, automated tests per brand configuration and rollback plans reduce risk. Observability should show metrics per brand, so that a spike on one site does not hide inside group averages.</p>\n<p>Performance isolation is just as important. A marketing campaign on one brand should not starve another of capacity, so use rate limits, resource quotas and autoscaling per service. Microservices on Kubernetes, with Redis caching and a message bus such as Kafka, are a common foundation. Teams comparing infrastructure partners can consult our <a href=\"/igaming-platform-provider/\">iGaming platform provider</a> overview, and groups choosing between suppliers can read about a <a href=\"/casino-platform-provider/\">casino platform provider</a> for the wider landscape.</p>\n<p>Disaster recovery needs the same per-brand thinking. Define recovery targets for each brand according to its revenue and regulatory duties, rehearse restores regularly and confirm that backups respect data residency rules in every market you serve.</p>\n<h2 id=\"how\">How Sudonex Builds Multi-Brand Platforms</h2>\n<p>For a multi brand casino platform, Sudonex designs multi-tenant behaviour into the core from the first sprint. Brand configuration, licence tagging and per-brand reporting are first-class features, not later patches. We choose a tenancy model with you based on the number of brands, the licences involved and the isolation your regulators expect, then build the wallet, catalogue, bonus and back-office modules around it. Delivery covers discovery, architecture, core build, brand onboarding tooling, certification support and staged launches, with timelines that depend on scope.</p>\n<p>If you already operate one brand and want to scale to several, or you are planning a group launch, <a href=\"/contact/\">contact Sudonex</a> and we will outline a practical route.</p>",
+    "toc": [
+      {
+        "text": "Why Operators Move to a Multi Brand Casino Platform",
+        "href": "#why"
+      },
+      {
+        "text": "Multi-Tenant Architecture Options",
+        "href": "#tenancy"
+      },
+      {
+        "text": "Brand Configuration: What Differs Per Brand",
+        "href": "#brand"
+      },
+      {
+        "text": "Wallets, Accounts and Shared Players",
+        "href": "#wallet"
+      },
+      {
+        "text": "Game Content and Aggregation Per Brand",
+        "href": "#games"
+      },
+      {
+        "text": "Payments, Bonuses and CRM Across Brands",
+        "href": "#payments"
+      },
+      {
+        "text": "Licensing, Jurisdiction Rules and Reporting",
+        "href": "#compliance"
+      },
+      {
+        "text": "Operations, Releases and Performance Isolation",
+        "href": "#ops"
+      },
+      {
+        "text": "How Sudonex Builds Multi-Brand Platforms",
+        "href": "#how"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is a multi brand casino platform?",
+        "a": "It is one technology core that runs several casino brands, each with its own domain, design, games, bonuses, currencies and licence rules, while sharing infrastructure, wallet services, integrations and reporting."
+      },
+      {
+        "q": "What is the difference between multi-tenant and multi-brand casino software?",
+        "a": "Multi-tenant describes the architecture that keeps customers or brands separated inside shared software. Multi-brand describes the business use, running several brands on one core. A multi-brand platform is normally built on multi-tenant principles."
+      },
+      {
+        "q": "Can players share one wallet across casino brands?",
+        "a": "It can be done, but it depends on licensing, responsible gambling rules and data protection. Many groups keep separate accounts per brand, while others offer a shared account with strict ledger tagging and cross-brand limits."
+      },
+      {
+        "q": "How is data kept separate between brands?",
+        "a": "Through a tenancy model: a brand key on shared tables, separate schemas or separate databases. Stronger isolation costs more but suits regulated brands or distinct licences, and access controls apply on top."
+      },
+      {
+        "q": "How long does it take to add a new brand to a shared platform?",
+        "a": "When brand settings are configuration, a new brand can be onboarded far faster than a new build. Licensing, payments and content agreements usually take longer than the technical set-up, so start them early."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Multi Brand Casino Platform",
+        "provider": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://www.sudonex.com"
+        },
+        "name": "Multi Brand Casino Platform: Multi-Tenant iGaming | Sudonex",
+        "description": "A multi brand casino platform runs several casino brands on one core, with shared wallet, per-brand games, bonuses and licences. See the architecture.",
+        "url": "https://www.sudonex.com/multi-brand-casino-platform/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://www.sudonex.com/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Multi Brand Casino Platform",
+            "item": "https://www.sudonex.com/multi-brand-casino-platform/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a multi brand casino platform?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is one technology core that runs several casino brands, each with its own domain, design, games, bonuses, currencies and licence rules, while sharing infrastructure, wallet services, integrations and reporting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between multi-tenant and multi-brand casino software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Multi-tenant describes the architecture that keeps customers or brands separated inside shared software. Multi-brand describes the business use, running several brands on one core. A multi-brand platform is normally built on multi-tenant principles."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can players share one wallet across casino brands?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It can be done, but it depends on licensing, responsible gambling rules and data protection. Many groups keep separate accounts per brand, while others offer a shared account with strict ledger tagging and cross-brand limits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is data kept separate between brands?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Through a tenancy model: a brand key on shared tables, separate schemas or separate databases. Stronger isolation costs more but suits regulated brands or distinct licences, and access controls apply on top."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to add a new brand to a shared platform?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When brand settings are configuration, a new brand can be onboarded far faster than a new build. Licensing, payments and content agreements usually take longer than the technical set-up, so start them early."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "commercial",
+    "funnel": "BOFU",
+    "cluster": "online-casino",
+    "primary_kw": "multi brand casino platform",
+    "secondary_kws": [
+      "multi-brand igaming platform",
+      "multi-tenant casino software",
+      "multi-tenant casino architecture",
+      "casino brand management",
+      "shared wallet multiple brands",
+      "per-brand game catalogue",
+      "multi-jurisdiction casino platform",
+      "operate several casino brands"
+    ],
+    "outbound_links": [
+      {
+        "to": "/online-casino-software/",
+        "anchor": "online casino software",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/igaming-platform-provider/",
+        "anchor": "iGaming platform provider",
+        "reason": "sibling"
+      },
+      {
+        "to": "/casino-platform-provider/",
+        "anchor": "casino platform provider",
+        "reason": "sibling"
+      },
+      {
+        "to": "/casino-backend-development/",
+        "anchor": "casino backend development",
+        "reason": "related"
+      },
+      {
+        "to": "/casino-game-aggregator-api/",
+        "anchor": "casino game aggregator API",
+        "reason": "related"
+      },
+      {
+        "to": "/casino-payment-integration/",
+        "anchor": "casino payment integration",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/online-casino-software/",
+      "/igaming-platform-provider/",
+      "/casino-platform-provider/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/us-igaming-states-guide/": {
+    "path": "/resources/us-igaming-states-guide/",
+    "layer": "resource",
+    "seo_title": "Legal Online Casino States in the US: 2026 Guide | Sudonex",
+    "meta_description": "Legal online casino states in the US: which states license iGaming, how the state model works and what the software must do. Talk to Sudonex.",
+    "h1": "Legal Online Casino States in the US: What Operators Should Know",
+    "canonical": "https://www.sudonex.com/resources/us-igaming-states-guide/",
+    "body_html": "<p>Legal online casino states in the US are the small group of states whose laws allow licensed operators to offer real-money casino games over the internet, and the list is much shorter than the list of states that allow sports betting. Each state regulates independently, so there is no single national license, and the picture changes as legislatures act. This guide gives an orientation to the landscape, explains how the state licensing model usually works and outlines what that means for software, so you can ask better questions of your lawyer and technology partner. It is general information, not legal advice, and it complements our <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a> resources.</p>\n<h2 id=\"landscape\">Legal Online Casino States: The Current Landscape</h2>\n<p>As of this writing, a handful of states permit regulated online casino gaming, commonly cited as New Jersey, Pennsylvania, Michigan, West Virginia, Connecticut, Delaware and Rhode Island. Other states permit related products such as online poker or sports betting, and several have considered iGaming bills without passing them.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-us-igaming-states-guide.webp\" alt=\"Flags pinned on a map representing state-by-state US regulation\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Treat any list, including this one, as a snapshot. New laws, effective dates and launch timelines move quickly, and a state can authorise iGaming long before the first licensed site goes live. Before you plan market entry, confirm the current position on the relevant regulator's website or with a gaming lawyer who tracks US legislation.</p>\n<p>Commonly cited reasons for the short list include policy concerns about problem gambling, effects on existing land-based casinos and debates over tax revenue. Those questions are harder for legislators with online casino games than with sports betting, which is one reason iGaming bills have often moved more slowly, and why outcomes can depend on local politics and tribal agreements.</p>\n<h2 id=\"table\">State-by-State Snapshot</h2>\n<p>The table lists regulators and the broad licensing model typically associated with each of the legal online casino states. It avoids tax rates, fees and launch dates because those change.</p>\n<table><thead><tr><th>State</th><th>Regulator</th><th>Typical model</th></tr></thead><tbody>\n<tr><td>New Jersey</td><td>Division of Gaming Enforcement</td><td>Licensed through land-based casino partners</td></tr>\n<tr><td>Pennsylvania</td><td>Pennsylvania Gaming Control Board</td><td>Certificates held by land-based casino operators</td></tr>\n<tr><td>Michigan</td><td>Michigan Gaming Control Board</td><td>Detroit casinos and tribal operators with platform partners</td></tr>\n<tr><td>West Virginia</td><td>West Virginia Lottery</td><td>Licensed land-based casinos with platform partners</td></tr>\n<tr><td>Connecticut</td><td>Department of Consumer Protection</td><td>Tribal operators and lottery arrangements</td></tr>\n<tr><td>Delaware</td><td>Delaware Lottery</td><td>State-run framework with existing gaming venues</td></tr>\n<tr><td>Rhode Island</td><td>Rhode Island Lottery</td><td>State-run framework</td></tr>\n</tbody></table>\n<p>Details such as which operator holds the permission and which suppliers need separate registration differ from state to state. Always check current regulator pages.</p>\n<h2 id=\"others\">States With Poker, Sports Betting or Proposals Only</h2>\n<p>Many people assume that sports betting states are online casino states. They are not. A large number of states permit online sports betting but not online slots or table games. Nevada is the usual example of a major gaming state that allows online poker but not online casino games. Other states have only retail or tribal casinos.</p>\n<p>For software providers this distinction decides the roadmap. A sportsbook build and an iGaming casino build use different certification paths, different game content and different regulator relationships, even where the same operator brand is involved. Keep a clear list of which products each state allows and revisit it as laws change.</p>\n<p>Tribal gaming adds another layer. Federal law gives tribes a role in gaming on tribal lands, and in some states tribal operators are part of the online framework through compacts or partnerships. Terms are specific to each state and tribe, so check them individually.</p>\n<h2 id=\"model\">How the State Licensing Model Usually Works</h2>\n<p>Most US iGaming markets are built around an existing gaming ecosystem rather than open licensing. A typical structure has three layers.</p>\n<ul>\n<li><strong>Operator license:</strong> usually held by a licensed land-based casino, racino or tribal operator, which may offer one or more online brands.</li>\n<li><strong>Platform and supplier licenses:</strong> technology vendors that provide the gaming platform, games or services must register with the regulator, often with separate background checks.</li>\n<li><strong>Brand and marketing partners:</strong> online brands often partner with a licensed operator, subject to approval and advertising rules.</li>\n</ul>\n<p>This means a new entrant often needs a partner. For software companies, that means being able to pass supplier due diligence and integrate cleanly into the operator's environment. Our pages on <a href=\"/igaming-development-company-usa/\">iGaming development in the USA</a> and <a href=\"/casino-app-development-company-usa/\">casino app development for US operators</a> describe how we work within that model.</p>\n<h2 id=\"tech\">Technical Requirements Common to US iGaming Markets</h2>\n<p>Rules vary, but legal online casino states tend to expect several shared technical capabilities. Specific obligations come from each state's regulations and approved test standards.</p>\n<h3>Geolocation and age</h3>\n<p>Players must be physically inside the state when they bet, so platforms integrate geolocation services such as GeoComply-style solutions on web and mobile. Age requirements are typically 21 for casino play, and identity verification must happen before real-money activity.</p>\n<h3>Testing and certification</h3>\n<p>Games, RNG and platforms are generally tested by approved laboratories against standards such as GLI-19 for interactive gaming systems and GLI-11 for gaming devices. Our <a href=\"/resources/igaming-certification-testing-guide/\">certification and testing guide</a> covers the process.</p>\n<h3>Security and records</h3>\n<p>Expect requirements around data protection, penetration testing, logging and audit access, plus PCI DSS where cards are handled. Some states set rules on where servers or data must reside, so confirm hosting constraints early.</p>\n<h3>Payments</h3>\n<p>Payment flows run through approved processors, with rules on deposit methods, withdrawals and fund segregation. Banks and card issuers may treat gambling transactions differently by state, so the cashier needs flexible routing. See our notes on <a href=\"/casino-payment-integration/\">casino payment integration</a>.</p>\n<h3>Player protection and reporting</h3>\n<p>Self-exclusion programmes, deposit limits, responsible gambling messaging and regulatory reporting feeds are standard. Identity checks tie in with <a href=\"/igaming-kyc-solutions/\">iGaming KYC solutions</a>.</p>\n<h2 id=\"sweeps\">Sweepstakes and Social Casinos in Other States</h2>\n<p>In states outside the list of legal online casino states, you will see social casinos and sweepstakes-style products. These operate under different legal theories and are not licensed iGaming. Some states and regulators have taken action or introduced legislation about sweepstakes casinos, and the position keeps changing.</p>\n<p>If you are considering that route, take specific legal advice for each state, and design the product so it can adapt if rules tighten. Do not describe a sweepstakes product as a licensed casino, and keep marketing and age controls strict.</p>\n<h2 id=\"entry\">Planning a State-by-State Market Entry</h2>\n<p>Most operators expand one state at a time. A practical sequence across the legal online casino states looks like this.</p>\n<ol>\n<li><strong>Pick the state:</strong> consider market size, partner availability and how mature the regulator's process is.</li>\n<li><strong>Secure the partner:</strong> find a licensed operator or confirm your own eligibility.</li>\n<li><strong>Register suppliers:</strong> ensure your technology vendors can obtain the required registrations.</li>\n<li><strong>Adapt the platform:</strong> configure rules, geolocation, reporting and payments for that state.</li>\n<li><strong>Certify and test:</strong> complete lab and regulator testing before launch.</li>\n<li><strong>Launch and report:</strong> go live with monitoring and ongoing compliance reporting.</li>\n</ol>\n<p>Allow for lead times that you do not control, such as regulator review cycles, lab queues and partner onboarding. Build a schedule with buffers rather than promising a launch date before approvals are in hand.</p>\n<p>Building the platform with state rules held as configuration rather than code makes each additional state quicker and cheaper to launch.</p>\n<h2 id=\"mistakes\">Common Mistakes When Entering US Markets</h2>\n<ul>\n<li>Treating the US as one market rather than a set of separate regulated states.</li>\n<li>Relying on an outdated list of legal online casino states.</li>\n<li>Assuming a sports betting license covers casino games.</li>\n<li>Leaving geolocation and testing to the end of the schedule.</li>\n<li>Underestimating supplier registration lead times.</li>\n<li>Signing partner agreements without clear exit and data terms.</li>\n</ul>\n<p>Each is avoidable with early planning and professional advice. Our <a href=\"/real-money-casino-app-development/\">real money casino app development</a> guide covers the product side.</p>\n<h2 id=\"sudonex\">How Sudonex Helps US-Facing Operators</h2>\n<p>Sudonex builds the software that regulated operators and their partners need: platforms, games, wallets, KYC and reporting integrations, designed so state-specific rules can be configured and evidenced for testing labs. We do not provide legal advice or licenses, so we work alongside your counsel and partners. Explore our wider <a href=\"/igaming-software-development/\">iGaming software development</a> services, or <a href=\"/contact/\">contact Sudonex</a> to talk through your target states. Check the law in every state you plan to serve; online casino play is restricted to adults and licensed operators.</p>",
+    "toc": [
+      {
+        "text": "Legal Online Casino States: The Current Landscape",
+        "href": "#landscape"
+      },
+      {
+        "text": "State-by-State Snapshot",
+        "href": "#table"
+      },
+      {
+        "text": "States With Poker, Sports Betting or Proposals Only",
+        "href": "#others"
+      },
+      {
+        "text": "How the State Licensing Model Usually Works",
+        "href": "#model"
+      },
+      {
+        "text": "Technical Requirements Common to US iGaming Markets",
+        "href": "#tech"
+      },
+      {
+        "text": "Sweepstakes and Social Casinos in Other States",
+        "href": "#sweeps"
+      },
+      {
+        "text": "Planning a State-by-State Market Entry",
+        "href": "#entry"
+      },
+      {
+        "text": "Common Mistakes When Entering US Markets",
+        "href": "#mistakes"
+      },
+      {
+        "text": "How Sudonex Helps US-Facing Operators",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which states have legal online casinos?",
+        "a": "As of this writing, commonly cited states are New Jersey, Pennsylvania, Michigan, West Virginia, Connecticut, Delaware and Rhode Island. Laws change, so verify the current list with each state regulator or a gaming lawyer before planning."
+      },
+      {
+        "q": "Is online sports betting the same as online casino legality?",
+        "a": "No. Many states allow online sports betting without allowing online slots or table games. Each product has its own legislation, licensing and testing path, so check which products a state actually permits."
+      },
+      {
+        "q": "Do I need a local partner to operate in a US state?",
+        "a": "Often yes. Many iGaming markets are built around existing licensed land-based, racino or tribal operators, with technology providers registered as suppliers. Eligibility rules differ by state, so confirm the requirements with the relevant regulator."
+      },
+      {
+        "q": "What technology do US online casino states require?",
+        "a": "Typically geolocation to confirm the player is in-state, age and identity checks, lab-tested games and RNG, secure data handling, self-exclusion tools and regulatory reporting. Exact rules and test standards vary by state."
+      },
+      {
+        "q": "Are sweepstakes casinos legal online casinos?",
+        "a": "They are not licensed iGaming. They operate under different legal theories, and some states have acted against them or considered new laws. Anyone building such a product should get state-specific legal advice and avoid presenting it as a licensed casino."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "name": "Legal Online Casino States in the US: What Operators Should Know",
+        "headline": "Legal Online Casino States in the US: What Operators Should Know",
+        "description": "Legal online casino states in the US: which states license iGaming, how the state model works and what the software must do. Talk to Sudonex.",
+        "url": "https://www.sudonex.com/resources/us-igaming-states-guide/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Legal Online Casino States in the US: What Operators Should Know",
+            "item": "https://www.sudonex.com/resources/us-igaming-states-guide/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which states have legal online casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As of this writing, commonly cited states are New Jersey, Pennsylvania, Michigan, West Virginia, Connecticut, Delaware and Rhode Island. Laws change, so verify the current list with each state regulator or a gaming lawyer before planning."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is online sports betting the same as online casino legality?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Many states allow online sports betting without allowing online slots or table games. Each product has its own legislation, licensing and testing path, so check which products a state actually permits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a local partner to operate in a US state?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often yes. Many iGaming markets are built around existing licensed land-based, racino or tribal operators, with technology providers registered as suppliers. Eligibility rules differ by state, so confirm the requirements with the relevant regulator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What technology do US online casino states require?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Typically geolocation to confirm the player is in-state, age and identity checks, lab-tested games and RNG, secure data handling, self-exclusion tools and regulatory reporting. Exact rules and test standards vary by state."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are sweepstakes casinos legal online casinos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They are not licensed iGaming. They operate under different legal theories, and some states have acted against them or considered new laws. Anyone building such a product should get state-specific legal advice and avoid presenting it as a licensed casino."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "informational",
+    "funnel": "TOFU",
+    "cluster": "compliance",
+    "primary_kw": "legal online casino states",
+    "secondary_kws": [
+      "states with legal online casinos",
+      "us igaming regulation by state",
+      "us online casino licensing",
+      "state-by-state igaming rules",
+      "online casino regulators us",
+      "geolocation compliance igaming",
+      "us igaming market entry",
+      "state igaming expansion"
+    ],
+    "outbound_links": [
+      {
+        "to": "/casino-licensing-compliance/",
+        "anchor": "casino licensing and compliance",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/igaming-development-company-usa/",
+        "anchor": "iGaming development in the USA",
+        "reason": "sibling-spoke"
+      },
+      {
+        "to": "/casino-app-development-company-usa/",
+        "anchor": "casino app development for US operators",
+        "reason": "sibling-spoke"
+      },
+      {
+        "to": "/resources/igaming-certification-testing-guide/",
+        "anchor": "certification and testing guide",
+        "reason": "content-to-service"
+      },
+      {
+        "to": "/casino-payment-integration/",
+        "anchor": "casino payment integration",
+        "reason": "content-to-service"
+      },
+      {
+        "to": "/igaming-kyc-solutions/",
+        "anchor": "iGaming KYC solutions",
+        "reason": "content-to-service"
+      }
+    ],
+    "inbound_from": [
+      "/casino-licensing-compliance/",
+      "/igaming-development-company-usa/",
+      "/casino-app-development-company-usa/"
     ],
     "audit_missing": []
   }
