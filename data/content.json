@@ -555,6 +555,11 @@
         "to": "/prediction-market-platform-development/",
         "anchor": "event contract trading on an exchange",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/betting-exchange-commission/",
+        "anchor": "how betting exchange commission is charged",
+        "reason": "sibling"
       }
     ],
     "inbound_from": [
@@ -16415,6 +16420,11 @@
         "to": "/rng-integration-testing/",
         "anchor": "RNG integration testing",
         "reason": "sibling"
+      },
+      {
+        "to": "/resources/slot-game-features/",
+        "anchor": "slot game features",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -16584,6 +16594,11 @@
         "to": "/html5-slot-game-development/",
         "anchor": "HTML5 slot game development",
         "reason": "content-to-service"
+      },
+      {
+        "to": "/resources/slot-game-features/",
+        "anchor": "slot bonus round types",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -16875,6 +16890,11 @@
         "to": "/liquidity-management-system/",
         "anchor": "sports betting liquidity management software",
         "reason": "content-to-service"
+      },
+      {
+        "to": "/resources/betting-exchange-commission/",
+        "anchor": "betting exchange commission model",
+        "reason": "sibling"
       }
     ],
     "inbound_from": [],
@@ -17644,6 +17664,11 @@
       {
         "to": "/megaways-slot-development/",
         "anchor": "Megaways slot development",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/slot-game-features/",
+        "anchor": "slot game features",
         "reason": "hub-spoke"
       }
     ],
@@ -19705,6 +19730,11 @@
       {
         "to": "/betfair-api-integration/",
         "anchor": "Betfair API integration",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/betting-exchange-commission/",
+        "anchor": "betting exchange commission",
         "reason": "hub-spoke"
       }
     ],
@@ -46475,6 +46505,419 @@
       "/casino-licensing-compliance/",
       "/igaming-development-company-usa/",
       "/casino-app-development-company-usa/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/betting-exchange-commission/": {
+    "path": "/resources/betting-exchange-commission/",
+    "layer": "resource",
+    "seo_title": "Betting Exchange Commission: How It Works | Sudonex",
+    "meta_description": "Betting exchange commission explained: how it is charged on net winnings, rate tiers, revenue modelling and how to build it into software. Talk to Sudonex.",
+    "h1": "Betting Exchange Commission: How the Revenue Model Works",
+    "canonical": "https://www.sudonex.com/resources/betting-exchange-commission/",
+    "body_html": "<p>Betting exchange commission is the fee an exchange charges on a customer's net winnings in a market, and it is the main way the platform earns money because it does not set odds or take the other side of the bet. Instead of building a margin into prices like a sportsbook, the exchange matches back and lay bets between users and takes a percentage of the profit once the market settles. This guide explains how commission is calculated, how rates and discounts are usually structured, how to model exchange revenue, and what the software must do to charge it correctly. It extends the platform view in our <a href=\"/sports-exchange-development/\">sports exchange development</a> hub.</p>\n<h2 id=\"what\">What Betting Exchange Commission Is</h2>\n<p>On an exchange, players bet against each other. One user backs an outcome at a price, another lays it, and the platform matches them. Because the operator is not the counterparty, it needs a different revenue mechanism from a bookmaker's built-in margin. Commission is that mechanism.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-betting-exchange-commission.webp\" alt=\"Digital exchange board of changing numbers, representing betting exchange markets and commission on net winnings\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Two features define it. First, it is charged only on winnings, so losing customers pay nothing. Second, it is usually calculated on net profit per market, not on each individual bet, which keeps the charge predictable and avoids penalising users who place several offsetting bets. If you are new to the mechanics of back and lay trading, start with our guide on <a href=\"/resources/how-betting-exchanges-work/\">how betting exchanges work</a>.</p>\n<h2 id=\"calc\">How Betting Exchange Commission Is Calculated</h2>\n<p>The calculation follows a simple sequence once a market is settled.</p>\n<ol>\n<li>Sum the user's profits and losses across every matched bet in the market to get the net market result.</li>\n<li>If the result is a loss or break-even, no commission is due.</li>\n<li>If the result is a profit, apply the user's commission rate to that net profit.</li>\n<li>Credit the remaining winnings to the wallet and record the commission as platform revenue.</li>\n</ol>\n<h3>Illustrative example</h3>\n<p>The figures below are hypothetical and chosen only to show the arithmetic; real rates vary by exchange and market. Suppose a user backs a selection with 10 units at decimal odds of 3.0 and wins, giving a gross profit of 20 units. If the applicable rate were 5 percent, commission would be 1 unit, and the user would receive 19 units of net profit plus the returned stake. If the same user had also laid an opposing selection in that market and the combined net profit were only 8 units, commission would apply to 8 units, not to the 20.</p>\n<p>That netting step is why commission is described as market-level. It also means the settlement engine needs reliable per-user, per-market aggregation.</p>\n<p>Currency and rounding deserve a policy too. Decide whether commission is rounded per market or per bet, which direction rounding goes and how sub-unit amounts accumulate, then document the rule so statements and ledgers always agree.</p>\n<h2 id=\"rates\">Betting Exchange Commission Rates, Tiers and Discounts</h2>\n<p>Operators rarely use one flat rate. Typical levers include the following.</p>\n<ul>\n<li><strong>Base rate:</strong> a default percentage set for the exchange, sometimes varied by sport or market type.</li>\n<li><strong>Volume discounts:</strong> lower rates for customers who generate more matched volume, rewarding activity and supporting liquidity.</li>\n<li><strong>Loyalty or points schemes:</strong> accumulated activity that earns reduced commission tiers.</li>\n<li><strong>Promotions:</strong> temporary commission-free periods or reduced rates to attract new users or promote a market.</li>\n<li><strong>Additional charges:</strong> some exchanges apply extra charges to consistently high-profit accounts to balance the economics, a policy each operator must define and disclose clearly.</li>\n</ul>\n<p>Whatever you choose, publish the rules plainly. Commission is a trust topic for exchange users, and unclear fee changes damage reputation quickly. Regulators in some markets also expect transparency about charges.</p>\n<p>Rate design also shapes who trades on your platform. Professional traders and market makers add depth but are sensitive to fees, so many exchanges consider tailored terms for liquidity providers, balanced against fairness to ordinary users.</p>\n<h2 id=\"compare\">Betting Exchange Commission vs Sportsbook Margin</h2>\n<p>It helps to compare the two revenue models directly, since many operators weigh both when planning products. Our deeper comparison lives in <a href=\"/resources/sports-exchange-vs-sportsbook/\">sports exchange vs sportsbook</a>; the table here focuses on revenue.</p>\n<table><thead><tr><th>Aspect</th><th>Exchange commission</th><th>Sportsbook margin</th></tr></thead><tbody>\n<tr><td>Where revenue comes from</td><td>Percentage of net winnings</td><td>Overround built into prices</td></tr>\n<tr><td>Operator risk</td><td>Low market risk, not the counterparty</td><td>Takes positions and manages liability</td></tr>\n<tr><td>Who is charged</td><td>Winners only</td><td>Effectively all bettors through prices</td></tr>\n<tr><td>Dependence on liquidity</td><td>High</td><td>Lower, operator sets prices</td></tr>\n<tr><td>Trading team needs</td><td>Smaller</td><td>Larger</td></tr>\n<tr><td>Price competitiveness</td><td>Often tighter prices</td><td>Margin visible in odds</td></tr>\n</tbody></table>\n<p>The exchange model scales well with matched volume but needs enough participants to produce it. The sportsbook model is easier to bootstrap but carries pricing risk.</p>\n<h2 id=\"revenue\">The Wider Betting Exchange Revenue Model</h2>\n<p>Betting exchange commission is the core, but a mature exchange rarely relies on it alone. Depending on strategy and license, additional streams can include a sportsbook or casino vertical for cross-sell, white-label deals where partners run their own branded exchange on your engine, data and API access for professional users and software licensing.</p>\n<p>Partner models need a clear commission-sharing design. In a white-label arrangement the platform owner and the brand operator usually split commission by agreed terms, so the ledger must record both the gross commission and each party's share. Keep these records separate from player balances to avoid confusion at reconciliation.</p>\n<p>Marketing and acquisition costs, data feed costs, payment processing, compliance and technology all come out of this revenue, so model contribution after those costs, not commission alone.</p>\n<h2 id=\"model\">Modelling Revenue: Volume, Liquidity and Yield</h2>\n<p>A simple first-pass model multiplies matched volume by an average commission yield. Yield is lower than the headline rate because many bets are losing, offsetting or discounted. Build the model in layers and replace assumptions with real data as soon as you have it.</p>\n<h3>Inputs to track</h3>\n<ul>\n<li>Active users and activity per user by sport and market type.</li>\n<li>Matched volume as a share of offered liquidity.</li>\n<li>Average effective commission after discounts and promotions.</li>\n<li>Share of volume from market makers or professional traders.</li>\n<li>Seasonality across major tournaments and quiet periods.</li>\n</ul>\n<p>Liquidity is the lever behind all of these. Thin markets produce wide spreads, fewer matches and less commission, which pushes users away. Tools such as a <a href=\"/liquidity-management-system/\">liquidity management system</a> and well-designed incentives help build depth in priority markets. Treat any model as a planning aid, not a forecast or guarantee.</p>\n<h2 id=\"build\">Building Commission Logic in Software</h2>\n<p>Betting exchange commission looks simple on paper but is demanding in code because it touches money, fairness and reporting. These are the points we design for.</p>\n<h3>Rate cards and configuration</h3>\n<p>Store rates as versioned configuration by market type, user tier and promotion, with effective dates and audit logs. Changing a rate should never require a code release.</p>\n<h3>Settlement engine</h3>\n<p>At settlement, aggregate matched positions per user and market, handle voids, dead heats, partial matches and corrected results, then compute commission in integer minor units with a documented rounding rule. Settlement must be idempotent so a retry cannot charge twice.</p>\n<h3>Ledger and reporting</h3>\n<p>Record winnings, commission and any partner share as separate double-entry transactions. Provide statements that show customers exactly how the figure was derived, and reports for finance and regulators.</p>\n<h3>Testing before launch</h3>\n<p>Test commission with realistic scenarios: hedged positions, partially matched orders, voided selections, corrected results, multi-currency users and high-volume settlement bursts. Reconcile every commission figure against an independent calculation before real money flows.</p>\n<h3>Performance and integrity</h3>\n<p>A high-throughput matching engine feeds settlement, so design both for peak events. Our <a href=\"/betting-exchange-software/\">betting exchange software</a> page describes the engine architecture, and <a href=\"/real-time-odds-engine/\">real-time odds engine</a> covers the data side. The <a href=\"/peer-to-peer-betting-system/\">peer-to-peer betting system</a> page explains the underlying model.</p>\n<h2 id=\"mistakes\">Common Commission Design Mistakes</h2>\n<ul>\n<li>Calculating commission per bet instead of per market, which overcharges users who hedge.</li>\n<li>Hard-coding rates, so promotions need engineering time.</li>\n<li>Ignoring voids and corrections, which creates mismatched statements.</li>\n<li>Launching tiers or extra charges without clear public rules.</li>\n<li>Modelling revenue on headline rates instead of effective yield.</li>\n<li>Leaving partner commission splits outside the ledger.</li>\n</ul>\n<p>These are inexpensive to prevent in design and painful to correct after customers have noticed.</p>\n<h2 id=\"next\">Plan Your Exchange Revenue Model With Sudonex</h2>\n<p>If you are planning an exchange, white-label partner programme or a migration from a sportsbook model, we can help turn a commission policy into a working, auditable settlement and reporting system as part of our wider <a href=\"/igaming-software-development/\">iGaming software development</a> work. <a href=\"/contact/\">Contact Sudonex</a> to discuss your commission structure and platform requirements. Exchange operators must hold the appropriate license in each market, and betting is for adults only.</p>",
+    "toc": [
+      {
+        "text": "What Betting Exchange Commission Is",
+        "href": "#what"
+      },
+      {
+        "text": "How Betting Exchange Commission Is Calculated",
+        "href": "#calc"
+      },
+      {
+        "text": "Betting Exchange Commission Rates, Tiers and Discounts",
+        "href": "#rates"
+      },
+      {
+        "text": "Betting Exchange Commission vs Sportsbook Margin",
+        "href": "#compare"
+      },
+      {
+        "text": "The Wider Betting Exchange Revenue Model",
+        "href": "#revenue"
+      },
+      {
+        "text": "Modelling Revenue: Volume, Liquidity and Yield",
+        "href": "#model"
+      },
+      {
+        "text": "Building Commission Logic in Software",
+        "href": "#build"
+      },
+      {
+        "text": "Common Commission Design Mistakes",
+        "href": "#mistakes"
+      },
+      {
+        "text": "Plan Your Exchange Revenue Model With Sudonex",
+        "href": "#next"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is betting exchange commission?",
+        "a": "It is the fee an exchange charges on a customer's net winnings in a market. Because the exchange matches users against each other rather than setting odds, commission replaces the built-in margin that sportsbooks use to earn revenue."
+      },
+      {
+        "q": "Is commission charged on losing bets?",
+        "a": "No. Commission is normally charged only when a user finishes a market with a net profit. A net loss or break-even result produces no commission, and the calculation is typically made across all matched bets in that market."
+      },
+      {
+        "q": "Why is commission calculated per market?",
+        "a": "Netting profits and losses across a market avoids charging users twice when they hedge or place offsetting back and lay bets. It also makes fees easier to explain and keeps the settlement logic consistent and auditable."
+      },
+      {
+        "q": "Do all exchanges charge the same rate?",
+        "a": "No. Rates vary by operator, and many use base rates by market type plus volume discounts, loyalty tiers or promotions. Publishing the rules clearly matters, because commission changes directly affect user trust."
+      },
+      {
+        "q": "How should I model exchange revenue?",
+        "a": "Multiply matched volume by an average effective commission yield, then adjust for discounts, promotions and professional trading share. Track liquidity closely, replace assumptions with real data quickly and treat the model as a planning aid rather than a forecast."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "name": "Betting Exchange Commission: How the Revenue Model Works",
+        "headline": "Betting Exchange Commission: How the Revenue Model Works",
+        "description": "Betting exchange commission explained: how it is charged on net winnings, rate tiers, revenue modelling and how to build it into software. Talk to Sudonex.",
+        "url": "https://www.sudonex.com/resources/betting-exchange-commission/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Betting Exchange Commission: How the Revenue Model Works",
+            "item": "https://www.sudonex.com/resources/betting-exchange-commission/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is betting exchange commission?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is the fee an exchange charges on a customer's net winnings in a market. Because the exchange matches users against each other rather than setting odds, commission replaces the built-in margin that sportsbooks use to earn revenue."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is commission charged on losing bets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Commission is normally charged only when a user finishes a market with a net profit. A net loss or break-even result produces no commission, and the calculation is typically made across all matched bets in that market."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is commission calculated per market?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Netting profits and losses across a market avoids charging users twice when they hedge or place offsetting back and lay bets. It also makes fees easier to explain and keeps the settlement logic consistent and auditable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do all exchanges charge the same rate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Rates vary by operator, and many use base rates by market type plus volume discounts, loyalty tiers or promotions. Publishing the rules clearly matters, because commission changes directly affect user trust."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How should I model exchange revenue?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Multiply matched volume by an average effective commission yield, then adjust for discounts, promotions and professional trading share. Track liquidity closely, replace assumptions with real data quickly and treat the model as a planning aid rather than a forecast."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "informational",
+    "funnel": "TOFU",
+    "cluster": "sports-exchange",
+    "primary_kw": "betting exchange commission",
+    "secondary_kws": [
+      "exchange commission model",
+      "betting exchange revenue model",
+      "back and lay commission",
+      "net market profit commission",
+      "exchange commission discount tiers",
+      "betting exchange fees",
+      "exchange revenue per matched volume",
+      "commission settlement engine"
+    ],
+    "outbound_links": [
+      {
+        "to": "/sports-exchange-development/",
+        "anchor": "sports exchange development",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/resources/sports-exchange-vs-sportsbook/",
+        "anchor": "sports exchange vs sportsbook",
+        "reason": "sibling-spoke"
+      },
+      {
+        "to": "/betting-exchange-software/",
+        "anchor": "betting exchange software",
+        "reason": "sibling-spoke"
+      },
+      {
+        "to": "/resources/how-betting-exchanges-work/",
+        "anchor": "how betting exchanges work",
+        "reason": "content-to-service"
+      },
+      {
+        "to": "/liquidity-management-system/",
+        "anchor": "liquidity management system",
+        "reason": "content-to-service"
+      },
+      {
+        "to": "/real-time-odds-engine/",
+        "anchor": "real-time odds engine",
+        "reason": "content-to-service"
+      }
+    ],
+    "inbound_from": [
+      "/sports-exchange-development/",
+      "/resources/sports-exchange-vs-sportsbook/",
+      "/betting-exchange-software/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/slot-game-features/": {
+    "path": "/resources/slot-game-features/",
+    "layer": "resource",
+    "seo_title": "Slot Game Features: Wilds, Free Spins, Bonuses | Sudonex",
+    "meta_description": "Slot game features explained: wilds, scatters, free spins, bonus rounds, cascades, hold and win and jackpots, and how each shapes math and player experience.",
+    "h1": "Slot Game Features Explained: Wilds, Scatters, Free Spins and Bonus Rounds",
+    "canonical": "https://www.sudonex.com/resources/slot-game-features/",
+    "body_html": "<p>Slot game features are the mechanics layered on top of reels and paylines: wilds, scatters, free spins, bonus rounds, multipliers, cascades, respins and jackpots. Each one changes how often a player wins, how big the wins are and how long a session feels engaging, which is why feature design sits so close to the maths model. This guide explains the main slot game features, what each does for the player, how it affects volatility and return, and what developers must consider when building and certifying them. For the full production picture, see our <a href=\"/slot-game-development/\">slot game development service</a>, which covers design through launch.</p>\n<h2 id=\"base\">The Base Game: Reels, Paylines and Ways</h2>\n<p>Every one of the slot game features below sits on a base game, so start there. A grid of reels and rows shows symbols after each spin. Classic slots use fixed paylines, lines across the grid that pay when matching symbols line up. Many video slots use ways-to-win, where adjacent reels with matching symbols pay regardless of line, creating hundreds or thousands of combinations. Cluster-pay games drop the reel idea and pay for connected groups.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-slot-game-features.webp\" alt=\"Hand pressing a casino slot machine to trigger features like wilds, scatters and bonus rounds\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>The base game defines hit frequency and pacing, and it feeds the features. A good design makes the base game pleasant on its own and uses features to create peaks, instead of making the base game a waiting room for the bonus.</p>\n<h3>Volatility, Hit Frequency and Pacing</h3>\n<p>Features cannot be chosen in isolation, because together they decide how a game feels. Hit frequency describes how often a spin returns anything; volatility describes how widely results swing. A low-volatility game pays small amounts often, while a high-volatility game pays rarely but can pay large.</p>\n<p>Designers choose a feature mix to land the target. Frequent wilds and small respins smooth a game, while rare multipliers and capped mega wins stretch the top end. Pacing matters too: animation length, win celebration and the time to resolve a feature all shape the session. A feature that looks great in a mock-up but takes twenty seconds to resolve can frustrate players and lower the number of spins per session.</p>\n<h2 id=\"symbols\">Wilds, Scatters and Special Symbols</h2>\n<p>Special symbols are the simplest of all slot game features and the most familiar. A wild substitutes for regular symbols to complete wins. A scatter pays or triggers a feature wherever it lands, independent of paylines. Variants add depth: expanding wilds cover a full reel, sticky wilds stay in place across spins, and walking wilds move each spin.</p>\n<ul>\n<li><strong>Wild:</strong> completes combinations, often with a multiplier attached.</li>\n<li><strong>Scatter:</strong> usually the main trigger for free spins or a bonus.</li>\n<li><strong>Collector or mystery symbols:</strong> gather values or transform into a matching symbol after the spin.</li>\n<li><strong>Bonus symbols:</strong> trigger a dedicated mini game when enough appear.</li>\n</ul>\n<p>Each addition affects the maths. A frequent wild raises hit frequency; a rare expanding wild raises peak wins but also variance.</p>\n<h2 id=\"freespins\">Free Spins and Retriggers</h2>\n<p>Free spins are the best-known bonus. Landing a set number of scatters awards a block of spins, usually with an enhancement such as multipliers, extra wilds or a modified reel set. Retriggers extend the round when more scatters land, and progressive multipliers rise with each win.</p>\n<p>From a design view, free spins create a clear peak and a reason to anticipate. For developers, the work is in making the round feel different from the base game, tuning how often it triggers, and ensuring the state survives a disconnect so a player returns to the same spin. Resilient session recovery is essential, because a lost bonus is the fastest way to lose a player's trust.</p>\n<h2 id=\"bonus\">Bonus Round Types</h2>\n<p>Beyond free spins, slots use a range of bonus structures. Pick-and-click games reveal prizes behind objects. Wheel bonuses spin to award prizes or multipliers. Hold and win, also called respin or lock-and-spin, locks special symbols in place while a few respins remain. Ladder and trail games advance a character along a path for increasing awards.</p>\n<p>Choice depends on audience and theme. Hold and win delivers tension through a countdown, while a wheel offers a quick payoff with simple rules. Whatever the design, every bonus outcome must come from the certified random number generator and be reproducible in testing, as covered in our <a href=\"/resources/slot-game-rng-explained/\">slot game RNG explained</a> guide.</p>\n<h2 id=\"cascades\">Cascades, Multipliers and Megaways-Style Mechanics</h2>\n<p>Cascading reels remove winning symbols and drop new ones in, so a single spin can produce several wins in a chain. Multipliers often grow with each cascade, rewarding streaks. Dynamic reel systems vary the number of symbols per reel each spin, producing a changing number of ways to win.</p>\n<p>These mechanics produce a lively visual rhythm, but they add engineering complexity. Animations need to match server results exactly, spin outcomes must resolve fully before display, and testing must cover very long chains. A cap on the maximum win per round is a common design and certification consideration. The HTML5 build approach described on our <a href=\"/html5-slot-game-development/\">HTML5 slot game development</a> page suits these animation-heavy games across devices.</p>\n<h2 id=\"jackpots\">Jackpots and Progressive Features</h2>\n<p>Jackpot slot game features link a slot to a prize that grows or is fixed. Fixed jackpots are set tiers, often awarded through a bonus wheel or hold and win. Progressive jackpots grow as players stake, either within one game, across a network or across an operator's site. Triggers can be random, symbol-based or tied to a bonus.</p>\n<p>Progressives need a jackpot service that tracks contributions, handles simultaneous wins and reports precisely. Operators and regulators will want clear rules and audit trails. Our <a href=\"/progressive-jackpot-slot-games/\">progressive jackpot slot games</a> page covers the architecture in more depth.</p>\n<h2 id=\"compare\">Slot Game Features Compared: Player Appeal and Maths Impact</h2>\n<p>The table shows how common slot game features affect the player experience and the maths model. Treat the effects as general tendencies, since actual results depend on the full design.</p>\n<table>\n<thead><tr><th>Feature</th><th>Player appeal</th><th>Typical maths effect</th></tr></thead>\n<tbody>\n<tr><td>Wilds</td><td>Frequent small lifts to wins</td><td>Raise hit frequency</td></tr>\n<tr><td>Scatter-triggered free spins</td><td>Anticipation and a clear peak</td><td>Hold a large share of return</td></tr>\n<tr><td>Hold and win</td><td>Tension from the respin counter</td><td>Raises variance, drives top wins</td></tr>\n<tr><td>Cascades with multipliers</td><td>Chain wins and streak excitement</td><td>Can raise variance and win caps</td></tr>\n<tr><td>Pick-and-click bonus</td><td>Interactivity and choice</td><td>Fixed or weighted prize table</td></tr>\n<tr><td>Progressive jackpot</td><td>Life-changing prize appeal</td><td>Part of the return goes to the pool</td></tr>\n</tbody>\n</table>\n<p>For the underlying calculations, see our guides on <a href=\"/resources/slot-game-math-rtp/\">slot game math and RTP</a> and the <a href=\"/resources/slot-game-development-guide/\">slot game development guide</a>.</p>\n<h3>Mobile, Performance and Player Experience</h3>\n<p>Most slot play happens on phones, so every feature must work on small screens and mid-range hardware. Keep touch targets generous, show feature progress clearly, and avoid effects that drop the frame rate. Heavy particle animation can look impressive on a desktop and stutter on a budget handset, so test on a range of devices early in production.</p>\n<p>Clarity also builds trust. Show the paytable, feature rules and return information inside the game in plain language, explain how a feature triggers, and keep buttons for autoplay and speed options visible and consistent. Players who understand a feature tend to enjoy it more, and clear rules reduce support contacts and disputes after a big win.</p>\n<h2 id=\"compliance\">Building, Testing and Certifying Features</h2>\n<p>Every one of the slot game features you add multiplies the test surface. A certified RNG must drive all outcomes, the maths model must be simulated across very large numbers of spins to confirm the intended return and variance, and the client must display exactly what the server decided. Labs such as GLI, iTech Labs, BMM Testlabs and eCOGRA examine this, and requirements vary by market.</p>\n<p>Some features are restricted in certain jurisdictions. Bonus buy, which lets players pay to trigger a feature directly, and autoplay or fast-spin options face rules in some regulated markets, so confirm the current position before building them for a specific launch. Operators must hold the right licences, and players must be of legal gambling age.</p>\n<h2 id=\"sudonex\">How Sudonex Approaches Slot Features</h2>\n<p>We design slot game features from the maths outwards. A feature list is only useful once it has a target return, volatility and hit frequency, so our team models the maths first, then builds a prototype to check the feel, then art, animation and certification. If you want a distinctive title, our <a href=\"/custom-slot-game-development/\">custom slot game development</a> service builds the mechanics around your theme and audience.</p>\n<p>To plan a title with the right feature set for your players and markets, <a href=\"/contact/\">contact Sudonex</a> and we will talk through the options.</p>",
+    "toc": [
+      {
+        "text": "The Base Game: Reels, Paylines and Ways",
+        "href": "#base"
+      },
+      {
+        "text": "Wilds, Scatters and Special Symbols",
+        "href": "#symbols"
+      },
+      {
+        "text": "Free Spins and Retriggers",
+        "href": "#freespins"
+      },
+      {
+        "text": "Bonus Round Types",
+        "href": "#bonus"
+      },
+      {
+        "text": "Cascades, Multipliers and Megaways-Style Mechanics",
+        "href": "#cascades"
+      },
+      {
+        "text": "Jackpots and Progressive Features",
+        "href": "#jackpots"
+      },
+      {
+        "text": "Slot Game Features Compared: Player Appeal and Maths Impact",
+        "href": "#compare"
+      },
+      {
+        "text": "Building, Testing and Certifying Features",
+        "href": "#compliance"
+      },
+      {
+        "text": "How Sudonex Approaches Slot Features",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What are slot game features?",
+        "a": "They are the mechanics added to the base game of reels and paylines, including wilds, scatters, free spins, bonus rounds, multipliers, cascades, respins and jackpots, which shape wins, variance and player engagement."
+      },
+      {
+        "q": "What is the difference between a wild and a scatter?",
+        "a": "A wild substitutes for other symbols to complete winning combinations. A scatter pays or triggers a feature wherever it lands on the reels, regardless of paylines, and is the usual trigger for free spins."
+      },
+      {
+        "q": "What are common slot bonus round types?",
+        "a": "Common types include free spins, pick-and-click games, wheel bonuses, hold and win respins and ladder or trail games. Each uses the certified RNG for outcomes and is tuned to the game's target return."
+      },
+      {
+        "q": "How do slot features affect volatility?",
+        "a": "Features that concentrate returns in rare, large outcomes, such as hold and win or growing multipliers, raise volatility. Frequent small boosts, such as common wilds, usually raise hit frequency and smooth results."
+      },
+      {
+        "q": "Do slot features need certification?",
+        "a": "Yes in regulated markets. The RNG, maths model and every feature must be tested by an accredited lab, and some features such as bonus buy or autoplay may be restricted, so check each market's current rules."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Slot Game Features Explained: Wilds, Scatters, Free Spins and Bonus Rounds",
+        "author": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://www.sudonex.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://www.sudonex.com/"
+        },
+        "description": "Slot game features explained: wilds, scatters, free spins, bonus rounds, cascades, hold and win and jackpots, and how each shapes math and player experience."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Slot Game Features Explained: Wilds, Scatters, Free Spins and Bonus Rounds",
+            "item": "https://www.sudonex.com/resources/slot-game-features/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What are slot game features?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They are the mechanics added to the base game of reels and paylines, including wilds, scatters, free spins, bonus rounds, multipliers, cascades, respins and jackpots, which shape wins, variance and player engagement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between a wild and a scatter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A wild substitutes for other symbols to complete winning combinations. A scatter pays or triggers a feature wherever it lands on the reels, regardless of paylines, and is the usual trigger for free spins."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are common slot bonus round types?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Common types include free spins, pick-and-click games, wheel bonuses, hold and win respins and ladder or trail games. Each uses the certified RNG for outcomes and is tuned to the game's target return."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do slot features affect volatility?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Features that concentrate returns in rare, large outcomes, such as hold and win or growing multipliers, raise volatility. Frequent small boosts, such as common wilds, usually raise hit frequency and smooth results."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do slot features need certification?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes in regulated markets. The RNG, maths model and every feature must be tested by an accredited lab, and some features such as bonus buy or autoplay may be restricted, so check each market's current rules."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "informational",
+    "funnel": "TOFU",
+    "cluster": "slot-games",
+    "primary_kw": "slot game features",
+    "secondary_kws": [
+      "slot bonus round types",
+      "free spins wilds scatters design",
+      "slot game mechanics",
+      "video slot features",
+      "slot feature design",
+      "cascading reels and hold and win"
+    ],
+    "outbound_links": [
+      {
+        "to": "/slot-game-development/",
+        "anchor": "slot game development",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/resources/slot-game-math-rtp/",
+        "anchor": "slot game math and RTP",
+        "reason": "sibling"
+      },
+      {
+        "to": "/resources/slot-game-development-guide/",
+        "anchor": "slot game development guide",
+        "reason": "sibling"
+      },
+      {
+        "to": "/html5-slot-game-development/",
+        "anchor": "HTML5 slot game development",
+        "reason": "related"
+      },
+      {
+        "to": "/progressive-jackpot-slot-games/",
+        "anchor": "progressive jackpot slot games",
+        "reason": "related"
+      },
+      {
+        "to": "/custom-slot-game-development/",
+        "anchor": "custom slot game development",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/slot-game-development/",
+      "/resources/slot-game-math-rtp/",
+      "/resources/slot-game-development-guide/"
     ],
     "audit_missing": []
   }
