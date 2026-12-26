@@ -9729,6 +9729,11 @@
         "to": "/resources/igaming-maintenance-best-practices/",
         "anchor": "iGaming maintenance best practices",
         "reason": "hub-to-spoke"
+      },
+      {
+        "to": "/igaming-devops-services/",
+        "anchor": "iGaming DevOps",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -13526,6 +13531,11 @@
         "to": "/security-audit-penetration-testing/",
         "anchor": "iGaming security audit services",
         "reason": "sibling-spoke"
+      },
+      {
+        "to": "/igaming-devops-services/",
+        "anchor": "casino platform DevOps",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -27355,6 +27365,11 @@
         "to": "/multi-brand-casino-platform/",
         "anchor": "multi brand casino platform",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/ggr-ngr-igaming/",
+        "anchor": "GGR and NGR in iGaming",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -29031,6 +29046,11 @@
         "to": "/resources/b2b-vs-b2c-igaming/",
         "anchor": "B2B iGaming companies",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/ggr-ngr-igaming/",
+        "anchor": "ggr gambling explained",
+        "reason": "sibling"
       }
     ],
     "inbound_from": [
@@ -29608,6 +29628,11 @@
         "to": "/igaming-retargeting-solutions/",
         "anchor": "igaming retargeting solutions",
         "reason": "sibling-spoke"
+      },
+      {
+        "to": "/igaming-devops-services/",
+        "anchor": "iGaming DevOps services",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -34195,6 +34220,11 @@
         "to": "/igaming-retargeting-solutions/",
         "anchor": "igaming retargeting solutions",
         "reason": "sibling-spoke"
+      },
+      {
+        "to": "/resources/ggr-ngr-igaming/",
+        "anchor": "GGR vs NGR",
+        "reason": "sibling"
       }
     ],
     "inbound_from": [
@@ -46918,6 +46948,416 @@
       "/slot-game-development/",
       "/resources/slot-game-math-rtp/",
       "/resources/slot-game-development-guide/"
+    ],
+    "audit_missing": []
+  },
+  "/igaming-devops-services/": {
+    "path": "/igaming-devops-services/",
+    "layer": "subservice",
+    "seo_title": "iGaming DevOps Services: CI/CD and Kubernetes | Sudonex",
+    "meta_description": "iGaming DevOps services for casino and sportsbook platforms: certification-aware CI/CD, Kubernetes, wallet-safe releases, monitoring and on-call. Ask Sudonex.",
+    "h1": "iGaming DevOps: Release, Run and Scale Regulated Platforms",
+    "canonical": "https://www.sudonex.com/igaming-devops-services/",
+    "body_html": "<p>iGaming DevOps is the practice of building, releasing and running a casino or sportsbook platform so changes ship often, safely and with evidence for the regulator. It differs from ordinary web DevOps in three ways: money moves through every release, certified code must be protected from unreviewed change, and peak events such as a major fixture produce sudden load. Sudonex provides this as a service alongside our <a href=\"/igaming-maintenance-debugging/\">iGaming maintenance and debugging</a> work, covering pipelines, Kubernetes, observability and on-call. The sections below describe how a well-run set-up looks and what to ask of any partner.</p>\n<h2 id=\"what\">What iGaming DevOps Covers</h2>\n<p>The scope of iGaming DevOps runs from a developer's commit to a stable production system. That includes source control and review practices, automated build and test pipelines, infrastructure as code, container orchestration, secrets management, monitoring, incident response and disaster recovery.</p>\n<figure class=\"post-image\"><img src=\"/images/igaming-devops-services.webp\" alt=\"Software engineer standing beside server racks running a regulated platform\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>What makes iGaming DevOps distinct is the accountability. A release that mishandles a wallet transaction creates a financial discrepancy, and a release that alters certified game logic can invalidate a certification. Process therefore needs to be fast but traceable. Every change should be linked to a ticket, a review, a test result and an approval, so that you can show who changed what and why.</p>\n<h2 id=\"pipeline\">Certification-Aware CI/CD</h2>\n<p>A good iGaming DevOps pipeline automates what is safe to automate and gates what is not. Unit and integration tests run on every commit. Static analysis, dependency and container scanning run in parallel. Contract tests confirm that APIs to game providers and payment services still behave as agreed.</p>\n<ul>\n<li><strong>Protected components:</strong> code covered by a certification, such as RNG and game maths, is tagged so changes need extra review and trigger a re-test path.</li>\n<li><strong>Signed artefacts:</strong> builds are hashed and signed so production can be shown to match what was approved.</li>\n<li><strong>Environment promotion:</strong> the same artefact moves from test to staging to production, never rebuilt along the way.</li>\n<li><strong>Approvals:</strong> production deployments require a recorded sign-off, with an emergency path that is logged.</li>\n</ul>\n<p>Test labs and regulators vary in what they expect, so we align the pipeline with your certification scope and licence conditions during set-up.</p>\n<h2 id=\"kubernetes\">Kubernetes and Environment Design</h2>\n<p>Kubernetes suits iGaming because services scale independently: the bet path, the wallet, the game gateway and reporting each have different load profiles. A typical layout uses separate clusters or namespaces for production and non-production, network policies that limit which services can talk to each other, and autoscaling tied to real signals such as request rate or queue depth.</p>\n<p>Infrastructure is defined as code, so environments can be rebuilt and reviewed. Stateful components such as PostgreSQL, Redis and Kafka are often run as managed services to cut operational risk. Capacity planning matters before known peaks, so we pre-scale for major sporting events or promotions instead of relying on reactive scaling alone. Our <a href=\"/igaming-server-solutions/\">iGaming server solutions</a> page covers hosting and capacity choices in more detail.</p>\n<h3>Cost Control and Cloud Spend</h3>\n<p>Autoscaling protects availability but can inflate bills if left unchecked. Tag resources by service and environment so costs can be traced, scale non-production clusters down outside working hours, and review idle capacity regularly. Reserved or committed capacity suits the steady baseline, while autoscaling covers peaks.</p>\n<p>Cost is also a design input. A noisy logging pipeline, an oversized database or a chatty service can cost more than the compute it runs on. We report spend alongside performance so trade-offs are visible, and we avoid cutting redundancy that protects uptime during major events.</p>\n<h2 id=\"releases\">Wallet-Safe Releases and Database Changes</h2>\n<p>In iGaming DevOps, the riskiest releases touch money. Safe patterns include canary and blue-green deployments, which route a small share of traffic to a new version and watch error rates and balance reconciliation before widening the rollout. Feature flags let you ship code switched off and enable it gradually, with an instant rollback that does not require a redeploy.</p>\n<p>Database changes follow an expand-and-contract approach: add new structures, deploy code that supports both, migrate data, then remove the old structure in a later release. This avoids locking tables during busy periods and keeps rollback possible. Idempotent wallet operations mean a retry during a deploy cannot double-credit a player. Releases are best scheduled away from peak events, with a freeze window around major fixtures.</p>\n<h2 id=\"observability\">Observability, SLOs and Alerting</h2>\n<p>You cannot run what you cannot see. Observability combines metrics, logs and traces, with dashboards that show business health as well as server health: bets per second, deposit success rate, withdrawal queue age, game launch errors and provider latency.</p>\n<p>Service level objectives turn this into targets, for example bet acceptance latency or deposit success, with alerts based on how fast the error budget is burning. This reduces noise because only issues that threaten the objective wake someone. Our <a href=\"/performance-optimization/\">performance optimization</a> work uses the same data to find bottlenecks before they reach players, and our <a href=\"/resources/igaming-platform-sla-uptime-guide/\">iGaming platform SLA and uptime guide</a> explains how to translate objectives into contract terms.</p>\n<h3>Working With Your Existing Team</h3>\n<p>DevOps is as much about habits as tools. We usually embed with your engineers, pair on the first pipelines and leave documented runbooks, architecture notes and dashboards your team owns. Ownership is explicit: who approves production changes, who is on call and who reviews incidents.</p>\n<p>Where a partner runs operations for you, agree the boundaries in writing, including access rights, escalation paths and reporting. Clear roles prevent gaps during incidents and make audits easier, because responsibilities are visible rather than assumed.</p>\n<h2 id=\"practices\">DevOps Practices and Why They Matter</h2>\n<p>The table links common practices to the problems they prevent in a regulated platform.</p>\n<table>\n<thead><tr><th>Practice</th><th>Why it matters in iGaming</th></tr></thead>\n<tbody>\n<tr><td>Infrastructure as code</td><td>Reproducible environments and reviewable changes for audits</td></tr>\n<tr><td>Signed, immutable artefacts</td><td>Proof that production matches approved, tested code</td></tr>\n<tr><td>Canary releases and flags</td><td>Limits blast radius when wallets or bets are involved</td></tr>\n<tr><td>Expand-and-contract migrations</td><td>Schema changes without downtime or lost rollback</td></tr>\n<tr><td>SLO-based alerting</td><td>Pages for real player impact, not noise</td></tr>\n<tr><td>Game-day and failover drills</td><td>Confidence that recovery plans actually work</td></tr>\n</tbody>\n</table>\n<p>None of these is exotic. The value comes from applying them consistently and documenting them so an auditor can follow the trail.</p>\n<h2 id=\"security\">Security, Secrets and Compliance in the Pipeline</h2>\n<p>Security work belongs inside the pipeline, not after it. Secrets live in a vault, never in source or images. Access to production is role-based, time-limited and logged. Dependency and container scans run on every build, and findings are triaged against agreed deadlines.</p>\n<p>Many operators work toward frameworks such as PCI DSS for card data and ISO 27001 for information security management, and regulators expect evidence of controls. We structure logs, access reviews and change records so that evidence is a by-product of normal work. Regular external testing complements this, and our <a href=\"/security-audit-penetration-testing/\">security audit and penetration testing</a> service provides it. Requirements differ by licence, so confirm which apply to you.</p>\n<h2 id=\"resilience\">Incident Response and Disaster Recovery</h2>\n<p>Incidents will happen even with mature iGaming DevOps, so the goal is fast detection, clear ownership and learning. A strong on-call set-up has defined severities, a rota, runbooks for known failure modes and a communication template for operators and players. After every significant incident a blameless review records causes and follow-up actions.</p>\n<p>Disaster recovery should be tested, not assumed. Backups need restore drills, and failover between zones or regions should be exercised on a schedule. Decide recovery time and recovery point targets with the business, since tighter targets cost more. For round-the-clock cover, see our <a href=\"/24-7-technical-support/\">24/7 technical support</a> offering, and for routine upkeep our <a href=\"/casino-app-maintenance/\">casino app maintenance</a> service.</p>\n<h2 id=\"sudonex\">How Sudonex Delivers iGaming DevOps</h2>\n<p>Our iGaming DevOps work starts with an assessment of your current release process, environments and incident history, then agree priorities. Typical early wins are a reliable pipeline, a reproducible staging environment and meaningful alerts. Longer-term work covers autoscaling, failover and compliance evidence. We work with existing clouds and tooling instead of imposing our own.</p>\n<p>Scope and cost depend on platform size, number of environments and the support hours you need, so we scope after the assessment. Operators remain responsible for licence conditions in their markets.</p>\n<p>If releases are slow, risky or hard to audit, <a href=\"/contact/\">talk to Sudonex</a> about a DevOps assessment for your platform.</p>",
+    "toc": [
+      {
+        "text": "What iGaming DevOps Covers",
+        "href": "#what"
+      },
+      {
+        "text": "Certification-Aware CI/CD",
+        "href": "#pipeline"
+      },
+      {
+        "text": "Kubernetes and Environment Design",
+        "href": "#kubernetes"
+      },
+      {
+        "text": "Wallet-Safe Releases and Database Changes",
+        "href": "#releases"
+      },
+      {
+        "text": "Observability, SLOs and Alerting",
+        "href": "#observability"
+      },
+      {
+        "text": "DevOps Practices and Why They Matter",
+        "href": "#practices"
+      },
+      {
+        "text": "Security, Secrets and Compliance in the Pipeline",
+        "href": "#security"
+      },
+      {
+        "text": "Incident Response and Disaster Recovery",
+        "href": "#resilience"
+      },
+      {
+        "text": "How Sudonex Delivers iGaming DevOps",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is iGaming DevOps?",
+        "a": "It is the discipline of building, releasing and operating casino and sportsbook platforms with automated pipelines, container orchestration, monitoring and incident response, while protecting wallets, certified game code and regulatory evidence."
+      },
+      {
+        "q": "Why is DevOps different for iGaming platforms?",
+        "a": "Releases touch real money, certified code must be protected from unreviewed change, and traffic spikes around events. Pipelines therefore need approvals, signed artefacts, safe rollout patterns and audit trails beyond a typical web application."
+      },
+      {
+        "q": "Does an iGaming platform need Kubernetes?",
+        "a": "Not always, but it suits platforms with several services that scale differently, such as bets, wallet and game gateways. Smaller systems can start simpler and move to Kubernetes as load and team size grow."
+      },
+      {
+        "q": "How do you deploy without disrupting live bets and wallets?",
+        "a": "Using canary or blue-green releases, feature flags, idempotent wallet operations and expand-and-contract database migrations, ideally outside peak events, with monitoring and a fast rollback path ready."
+      },
+      {
+        "q": "Can Sudonex take over DevOps for an existing platform?",
+        "a": "Yes. We assess your pipelines, infrastructure and incidents, then improve or run them on your current cloud and tooling, with documented runbooks and on-call cover agreed in a service scope."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "iGaming DevOps Services",
+        "provider": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        },
+        "name": "iGaming DevOps Services: CI/CD and Kubernetes | Sudonex",
+        "description": "iGaming DevOps services for casino and sportsbook platforms: certification-aware CI/CD, Kubernetes, wallet-safe releases, monitoring and on-call. Ask Sudonex.",
+        "url": "https://www.sudonex.com/igaming-devops-services/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://sudonex.com/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "iGaming DevOps: Release, Run and Scale Regulated Platforms",
+            "item": "https://www.sudonex.com/igaming-devops-services/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is iGaming DevOps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is the discipline of building, releasing and operating casino and sportsbook platforms with automated pipelines, container orchestration, monitoring and incident response, while protecting wallets, certified game code and regulatory evidence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is DevOps different for iGaming platforms?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Releases touch real money, certified code must be protected from unreviewed change, and traffic spikes around events. Pipelines therefore need approvals, signed artefacts, safe rollout patterns and audit trails beyond a typical web application."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does an iGaming platform need Kubernetes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not always, but it suits platforms with several services that scale differently, such as bets, wallet and game gateways. Smaller systems can start simpler and move to Kubernetes as load and team size grow."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you deploy without disrupting live bets and wallets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Using canary or blue-green releases, feature flags, idempotent wallet operations and expand-and-contract database migrations, ideally outside peak events, with monitoring and a fast rollback path ready."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Sudonex take over DevOps for an existing platform?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We assess your pipelines, infrastructure and incidents, then improve or run them on your current cloud and tooling, with documented runbooks and on-call cover agreed in a service scope."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "commercial",
+    "funnel": "BOFU",
+    "cluster": "igaming-maintenance",
+    "primary_kw": "igaming devops",
+    "secondary_kws": [
+      "casino platform devops",
+      "igaming ci/cd and kubernetes",
+      "igaming devops services",
+      "sportsbook devops",
+      "igaming release management",
+      "igaming observability"
+    ],
+    "outbound_links": [
+      {
+        "to": "/igaming-maintenance-debugging/",
+        "anchor": "iGaming maintenance and debugging",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/igaming-server-solutions/",
+        "anchor": "iGaming server solutions",
+        "reason": "sibling"
+      },
+      {
+        "to": "/performance-optimization/",
+        "anchor": "performance optimization",
+        "reason": "sibling"
+      },
+      {
+        "to": "/resources/igaming-platform-sla-uptime-guide/",
+        "anchor": "iGaming platform SLA and uptime guide",
+        "reason": "related"
+      },
+      {
+        "to": "/security-audit-penetration-testing/",
+        "anchor": "security audit and penetration testing",
+        "reason": "related"
+      },
+      {
+        "to": "/24-7-technical-support/",
+        "anchor": "24/7 technical support",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/igaming-maintenance-debugging/",
+      "/igaming-server-solutions/",
+      "/performance-optimization/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/ggr-ngr-igaming/": {
+    "path": "/resources/ggr-ngr-igaming/",
+    "layer": "resource",
+    "seo_title": "GGR Gambling Explained: GGR vs NGR in iGaming | Sudonex",
+    "meta_description": "GGR gambling explained: what gross gaming revenue means, how GGR differs from NGR, worked examples and reporting tips for operators. Talk to Sudonex.",
+    "h1": "GGR Gambling Explained: Gross Gaming Revenue, NGR and How Operators Report Them",
+    "canonical": "https://www.sudonex.com/resources/ggr-ngr-igaming/",
+    "body_html": "<p>GGR gambling figures measure gross gaming revenue: the amount players wagered minus the winnings paid back to them, before costs, bonuses or taxes. In casino terms, ggr gambling reports are the headline revenue line that operators, regulators, affiliates and investors all start from, and net gaming revenue (NGR) then adjusts that number for bonuses and other deductions. This guide explains the definitions, a worked example, how products differ, why contracts and tax rules depend on the exact wording, and how a platform should track it, supporting our <a href=\"/online-casino-software/\">online casino software</a> overview.</p>\n<h2 id=\"meaning\">What GGR Gambling Revenue Means</h2>\n<p>Gross gaming revenue is the casino's take before anything else is subtracted. For a slot or table game, it equals the total value of bets placed minus the total value of winnings returned to players over a period. If players stake a large sum and win most of it back, GGR is the small difference that stays with the house.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-ggr-ngr-igaming.webp\" alt=\"Laptop with cash and financial documents on a desk, representing gross gaming revenue reporting\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>GGR is not profit. It excludes marketing, bonuses, payment fees, platform and game provider costs, salaries and tax. It is also not cash deposited, since a deposit is only money moved into a player wallet; revenue appears when that money is staked and lost. Understanding that distinction is the first step in reading any operator report, and it explains why two businesses with the same GGR can have very different margins. The economics behind that gap are laid out in our <a href=\"/online-casino-business/\">online casino business</a> overview.</p>\n<h2 id=\"formula\">GGR Formula With a Worked Example</h2>\n<p>The basic formula is simple: GGR equals stakes minus winnings paid. The numbers below are hypothetical, chosen only to show the mechanics of a ggr gambling calculation and how NGR differs.</p>\n<table>\n<thead><tr><th>Line item</th><th>Illustrative amount</th></tr></thead>\n<tbody>\n<tr><td>Total stakes placed</td><td>1,000,000</td></tr>\n<tr><td>Winnings paid to players</td><td>960,000</td></tr>\n<tr><td><strong>GGR (stakes minus winnings)</strong></td><td><strong>40,000</strong></td></tr>\n<tr><td>Bonus cost</td><td>8,000</td></tr>\n<tr><td>Other deductions allowed by the definition in use</td><td>2,000</td></tr>\n<tr><td><strong>NGR</strong></td><td><strong>30,000</strong></td></tr>\n</tbody>\n</table>\n<p>The same data gives hold: GGR divided by stakes, here 4%. Over large volumes, hold on a casino game tends toward 100% minus its return to player, which is why our guide to <a href=\"/resources/slot-game-math-rtp/\">slot game math and RTP</a> matters for revenue forecasting. Over short periods, variance can move actual hold well above or below that long-run figure. Percentages also help when comparing periods of different size: a steady hold in a quiet month and a busy month suggests the game mix is stable, while absolute GGR mainly shows how much volume you handled.</p>\n<h2 id=\"ngr\">GGR vs NGR: What Changes Between Them</h2>\n<p>NGR starts from GGR and removes specified costs. There is no single global definition, so the deductions depend on the contract, licence or tax rule you are working under. Common candidates include:</p>\n<p>If you are planning the mobile side, our <a href=\"/casino-app-development/\">casino app development service</a> covers native, PWA and wrapper builds for licensed operators.</p>\n<ul>\n<li><strong>Bonus costs:</strong> sometimes the value of bonuses credited, sometimes the amount actually converted or wagered.</li>\n<li><strong>Jackpot contributions:</strong> amounts set aside for progressive prize pools.</li>\n<li><strong>Payment processing fees:</strong> occasionally included, often not.</li>\n<li><strong>Provider or platform fees:</strong> deducted in some revenue share agreements.</li>\n<li><strong>Taxes and levies:</strong> included in some definitions and excluded in others.</li>\n</ul>\n<p>Bonus treatment deserves extra care. Counting a bonus when it is credited recognises the cost even for offers nobody plays. Counting it when it converts to withdrawable cash recognises only what players actually received, and counting it as wagering occurs spreads the cost across play. Each method produces a different monthly NGR, so a contract should name the method it uses.</p>\n<p>Because the deductions vary, never compare NGR figures between companies without checking how each defines it. When in doubt, write the definition into the contract line by line.</p>\n<h2 id=\"products\">How GGR Is Measured by Product</h2>\n<p>The headline formula stays similar across verticals, but the details change with the product.</p>\n<table>\n<thead><tr><th>Product</th><th>Typical revenue basis</th><th>Point to watch</th></tr></thead>\n<tbody>\n<tr><td>Slots and table games</td><td>Stakes minus winnings per round</td><td>Separate bonus-funded from cash-funded bets</td></tr>\n<tr><td>Live casino</td><td>Stakes minus winnings per round</td><td>Provider reports may differ by cut-off time</td></tr>\n<tr><td>Sportsbook</td><td>Settled stakes minus payouts</td><td>Cash-out and voids change settled amounts</td></tr>\n<tr><td>Poker</td><td>Rake and fees rather than stakes</td><td>Player-versus-player pots are not operator revenue</td></tr>\n<tr><td>Betting exchange</td><td>Commission on net winnings</td><td>Matched volume is not revenue</td></tr>\n</tbody>\n</table>\n<p>Cash-out shows why the sportsbook line needs care. When a player cashes out early, both the settled stake and the payout change, and the margin on that bet is recognised only once the cash-out is booked. Casino rounds interrupted by a connection failure need equally clear completion rules, so they are neither lost nor counted twice.</p>\n<p>If you are comparing sportsbook reporting with casino reporting, our <a href=\"/sportsbook-software/\">sportsbook software</a> page shows how settlement feeds into margin figures.</p>\n<h2 id=\"tax\">GGR Gambling and Taxes: Why Definitions Matter</h2>\n<p>Many jurisdictions tax operators on gaming revenue, but the base differs. Some tax GGR, some tax a net figure after bonuses, and some tax turnover or apply different rules by product. Rates and bases change over time, so check the current position with a qualified tax adviser rather than relying on a general article. What does not change is the principle: the exact wording of ggr gambling in the relevant law decides what you owe.</p>\n<p>Licence conditions often require periodic revenue reports in a prescribed format, and some regulators ask for player-level or product-level breakdowns. Platforms should therefore be able to produce revenue by product, market, currency and period, with bonus-funded activity separated. Our <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a> service covers the wider reporting picture that sits alongside tax filings.</p>\n<h2 id=\"contracts\">GGR and NGR in Provider and Affiliate Contracts</h2>\n<p>Revenue definitions sit at the heart of commercial deals. Game studios and platform vendors often take a share of GGR or of a defined net figure, so the definition determines their invoice. Affiliates commonly earn a percentage of NGR from the players they refer, usually after deducting bonuses and sometimes fees, and many deals carry forward negative balances so one month of player winnings is offset in the next. Our <a href=\"/igaming-affiliate-software/\">iGaming affiliate software</a> tracks these calculations for partner programmes.</p>\n<p>Before signing, check four points: which figure the share is calculated on, which deductions apply, how negative balances are treated and which time zone and cut-off define a reporting day. Disputes almost always trace back to a clause that one side read differently from the other.</p>\n<h2 id=\"tracking\">How a Platform Should Track GGR</h2>\n<p>Reliable GGR gambling reporting depends on how the platform records data. The backend should store every round with stake, win, game, currency and timestamp, and keep bonus-funded and cash-funded amounts in separate balances so each can be reported independently. Reversals, cancellations and manual adjustments need their own transaction types instead of silent edits.</p>\n<ul>\n<li>Define one reporting-day cut-off and apply it everywhere.</li>\n<li>Store amounts in minor currency units and record the conversion rate used.</li>\n<li>Reconcile platform totals daily against each game provider's own report.</li>\n<li>Keep a metric dictionary that states each definition in plain language.</li>\n<li>Make reports reproducible, so rerunning a closed day gives the same answer.</li>\n</ul>\n<p>These practices belong in the foundation of <a href=\"/casino-backend-development/\">casino backend development</a>, since fixing them after launch means restating historical data.</p>\n<h2 id=\"mistakes\">Common GGR Reporting Mistakes</h2>\n<p>The same errors appear across operators of every size.</p>\n<ul>\n<li>Counting deposits or turnover as revenue.</li>\n<li>Mixing bonus and cash wagers in one GGR gambling figure, which overstates real income.</li>\n<li>Comparing NGR from different sources without checking their definitions.</li>\n<li>Ignoring jackpot contributions or provider fees in net calculations.</li>\n<li>Using different time zones for platform and provider reports, creating phantom discrepancies.</li>\n<li>Reading short-term hold as if it were the game's true return, forgetting variance.</li>\n</ul>\n<p>Most of these are definition problems rather than arithmetic problems, which is why agreeing on terms early saves more time than any later spreadsheet clean-up.</p>\n<h2 id=\"sudonex\">How Sudonex Builds Revenue Reporting</h2>\n<p>Sudonex designs ledgers, bonus engines and back-office reporting so that GGR, NGR and hold come from the same transactional source and reconcile to provider statements. We document the metric definitions with your finance team, build the cut-off and currency rules into the platform and expose reports for operations, compliance and partners. This work is part of our wider <a href=\"/igaming-platform-development/\">iGaming platform development</a> practice.</p>\n<p>Real-money gambling is for adults and must be offered only by licensed operators in each market. If you need a platform whose revenue numbers stand up to audits and partner reviews, <a href=\"/contact/\">contact Sudonex</a> and tell us which products and jurisdictions you plan to serve.</p>",
+    "toc": [
+      {
+        "text": "What GGR Gambling Revenue Means",
+        "href": "#meaning"
+      },
+      {
+        "text": "GGR Formula With a Worked Example",
+        "href": "#formula"
+      },
+      {
+        "text": "GGR vs NGR: What Changes Between Them",
+        "href": "#ngr"
+      },
+      {
+        "text": "How GGR Is Measured by Product",
+        "href": "#products"
+      },
+      {
+        "text": "GGR Gambling and Taxes: Why Definitions Matter",
+        "href": "#tax"
+      },
+      {
+        "text": "GGR and NGR in Provider and Affiliate Contracts",
+        "href": "#contracts"
+      },
+      {
+        "text": "How a Platform Should Track GGR",
+        "href": "#tracking"
+      },
+      {
+        "text": "Common GGR Reporting Mistakes",
+        "href": "#mistakes"
+      },
+      {
+        "text": "How Sudonex Builds Revenue Reporting",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What does GGR mean in gambling?",
+        "a": "GGR stands for gross gaming revenue, the total value of bets placed minus the winnings paid back to players over a period. It is measured before bonuses, fees, costs and taxes, so it describes the house take, not profit."
+      },
+      {
+        "q": "What is the difference between GGR and NGR?",
+        "a": "NGR starts from GGR and subtracts specified items such as bonus costs, jackpot contributions and sometimes fees or taxes. Because definitions vary by contract and jurisdiction, always check which deductions apply before comparing figures."
+      },
+      {
+        "q": "How do you calculate GGR for a casino?",
+        "a": "Subtract total winnings paid to players from total stakes placed in the same period. If players stake 1,000,000 and win 960,000, GGR is 40,000, a 4% hold. These numbers are illustrative only."
+      },
+      {
+        "q": "Is GGR the same as profit?",
+        "a": "No. GGR ignores marketing, bonuses, payment and platform fees, salaries and taxes. An operator can post strong GGR and still lose money if acquisition and operating costs exceed the revenue that remains."
+      },
+      {
+        "q": "Why do affiliates and providers care about the GGR definition?",
+        "a": "Their payments are often a share of GGR or a defined net figure, so deductions, negative balance rules and cut-off times change what they earn. Clear written definitions prevent most commercial disputes."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "name": "GGR Gambling Explained: Gross Gaming Revenue, NGR and How Operators Report Them",
+        "headline": "GGR Gambling Explained: Gross Gaming Revenue, NGR and How Operators Report Them",
+        "description": "GGR gambling explained: what gross gaming revenue means, how GGR differs from NGR, worked examples and reporting tips for operators. Talk to Sudonex.",
+        "url": "https://www.sudonex.com/resources/ggr-ngr-igaming/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "GGR Gambling Explained: Gross Gaming Revenue, NGR and How Operators Report Them",
+            "item": "https://www.sudonex.com/resources/ggr-ngr-igaming/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does GGR mean in gambling?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GGR stands for gross gaming revenue, the total value of bets placed minus the winnings paid back to players over a period. It is measured before bonuses, fees, costs and taxes, so it describes the house take, not profit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between GGR and NGR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "NGR starts from GGR and subtracts specified items such as bonus costs, jackpot contributions and sometimes fees or taxes. Because definitions vary by contract and jurisdiction, always check which deductions apply before comparing figures."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you calculate GGR for a casino?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Subtract total winnings paid to players from total stakes placed in the same period. If players stake 1,000,000 and win 960,000, GGR is 40,000, a 4% hold. These numbers are illustrative only."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is GGR the same as profit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. GGR ignores marketing, bonuses, payment and platform fees, salaries and taxes. An operator can post strong GGR and still lose money if acquisition and operating costs exceed the revenue that remains."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do affiliates and providers care about the GGR definition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Their payments are often a share of GGR or a defined net figure, so deductions, negative balance rules and cut-off times change what they earn. Clear written definitions prevent most commercial disputes."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "informational",
+    "funnel": "TOFU",
+    "cluster": "online-casino",
+    "primary_kw": "ggr gambling",
+    "secondary_kws": [
+      "ggr vs ngr",
+      "gross gaming revenue meaning",
+      "net gaming revenue formula",
+      "ggr calculation casino",
+      "hold percentage casino",
+      "ggr in sportsbook",
+      "ngr affiliate commission",
+      "gaming revenue tax basis"
+    ],
+    "outbound_links": [
+      {
+        "to": "/online-casino-software/",
+        "anchor": "online casino software",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/online-casino-business/",
+        "anchor": "online casino business",
+        "reason": "sibling"
+      },
+      {
+        "to": "/igaming-affiliate-software/",
+        "anchor": "iGaming affiliate software",
+        "reason": "sibling"
+      },
+      {
+        "to": "/resources/slot-game-math-rtp/",
+        "anchor": "slot game math and RTP",
+        "reason": "related"
+      },
+      {
+        "to": "/casino-backend-development/",
+        "anchor": "casino backend development",
+        "reason": "related"
+      },
+      {
+        "to": "/casino-licensing-compliance/",
+        "anchor": "casino licensing and compliance",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/online-casino-software/",
+      "/online-casino-business/",
+      "/igaming-affiliate-software/"
     ],
     "audit_missing": []
   }
