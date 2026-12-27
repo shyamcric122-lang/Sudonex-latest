@@ -890,5 +890,13 @@
  "/resources/ggr-ngr-igaming/": {
   "h": "41ac25a0a525",
   "d": "2026-12-26"
+ },
+ "/ddos-protection-igaming/": {
+  "h": "60a78b90d890",
+  "d": "2026-12-27"
+ },
+ "/igaming-chargeback-management/": {
+  "h": "09030991216b",
+  "d": "2026-12-27"
  }
 }
