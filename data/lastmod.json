@@ -898,5 +898,13 @@
  "/igaming-chargeback-management/": {
   "h": "09030991216b",
   "d": "2026-12-27"
+ },
+ "/open-banking-casino-payments/": {
+  "h": "3d40f2b513a7",
+  "d": "2026-12-28"
+ },
+ "/resources/sportsbook-hold-and-margin/": {
+  "h": "f9750c5c943d",
+  "d": "2026-12-28"
  }
 }

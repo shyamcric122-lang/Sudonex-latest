@@ -3820,6 +3820,11 @@
         "to": "/igaming-chargeback-management/",
         "anchor": "casino chargeback management",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/open-banking-casino-payments/",
+        "anchor": "open banking casino payments",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -9280,6 +9285,11 @@
         "to": "/gamstop-integration/",
         "anchor": "GAMSTOP integration for UK-facing platforms",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/open-banking-casino-payments/",
+        "anchor": "pay by bank for UK-facing operators",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -14161,6 +14171,11 @@
       {
         "to": "/live-betting-software/",
         "anchor": "in-play betting platform",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/sportsbook-hold-and-margin/",
+        "anchor": "overround calculation",
         "reason": "hub-spoke"
       }
     ],
@@ -23241,6 +23256,11 @@
         "to": "/igaming-chargeback-management/",
         "anchor": "chargeback prevention gambling",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/open-banking-casino-payments/",
+        "anchor": "open banking and pay by bank for casinos",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [],
@@ -24344,6 +24364,11 @@
       {
         "to": "/live-betting-software/",
         "anchor": "live betting software",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/sportsbook-hold-and-margin/",
+        "anchor": "sportsbook hold percentage",
         "reason": "hub-spoke"
       }
     ],
@@ -25458,6 +25483,11 @@
       {
         "to": "/bet-builder-software/",
         "anchor": "bet builder feature development",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/sportsbook-hold-and-margin/",
+        "anchor": "sportsbook margin explained",
         "reason": "hub-spoke"
       }
     ],
@@ -47800,6 +47830,421 @@
       "/igaming-payment-solutions/",
       "/casino-payment-integration/",
       "/psp-integration-casino/"
+    ],
+    "audit_missing": []
+  },
+  "/open-banking-casino-payments/": {
+    "path": "/open-banking-casino-payments/",
+    "layer": "subservice",
+    "seo_title": "Open Banking Gambling Payments | Pay by Bank | Sudonex",
+    "meta_description": "Open banking gambling payments for casinos and sportsbooks: pay by bank deposits, payouts, account checks and reconciliation. Talk to Sudonex about adding it.",
+    "h1": "Open Banking Gambling Payments: Pay by Bank for Casinos and Sportsbooks",
+    "canonical": "https://www.sudonex.com/open-banking-casino-payments/",
+    "body_html": "<p>Open banking gambling payments let a player fund an account by authorising a transfer directly from their bank app, with no card details entered at checkout. For operators, pay by bank can mean lower friction, fewer card declines and a cleaner audit trail, but provider support for gambling merchants varies and the integration has real design choices. This guide explains how it works, where it fits beside <a href=\"/igaming-payment-solutions/\">iGaming payment solutions</a> and what to plan for.</p>\n<h2 id=\"what\">What Open Banking Gambling Payments Are</h2>\n<p>Open banking is a set of regulated standards that let customers authorise licensed third parties to initiate payments or read account data from their bank. In the UK it grew from a regulatory initiative, and in the EU it rests on the revised Payment Services Directive. Other regions have their own schemes and market-led alternatives.</p>\n<figure class=\"post-image\"><img src=\"/images/open-banking-casino-payments.webp\" alt=\"Person paying with a smartphone and bank card, representing open banking pay-by-bank casino payments\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>In an open banking gambling flow, the operator works with a payment initiation service provider, often shortened to PISP, or with an acquirer that offers pay by bank. The player picks their bank, is sent to their banking app or website to approve the transfer and returns to the casino once the payment is confirmed. The operator never sees the player's banking credentials.</p>\n<p>Two services are involved. Payment initiation moves money, and account information shares data with consent. Most operators begin with payment initiation for deposits, then consider account information for checks and payouts. Both need careful handling of consent and personal data, and both depend on provider and bank support that differs by country.</p>\n<h2 id=\"how\">How a Pay by Bank Deposit Works</h2>\n<p>A typical deposit follows a short sequence.</p>\n<ol>\n<li>The player chooses pay by bank in the cashier and enters an amount.</li>\n<li>The platform creates a payment request with the provider, including a unique reference.</li>\n<li>The player selects their bank and is redirected, or deep-linked on mobile, to authorise the payment.</li>\n<li>The bank processes the transfer over its instant or near-instant rails where available.</li>\n<li>The provider sends a status update, and the platform credits the wallet only after a confirmed status.</li>\n</ol>\n<p>Two engineering details deserve emphasis. The wallet credit should depend on a verified server-to-server notification, never on the browser returning to the success page, because players close tabs and redirects fail. And the request needs an idempotency key so a retry does not create a second payment. These are the same disciplines described in our <a href=\"/casino-payment-integration/\">casino payment integration</a> work.</p>\n<h2 id=\"benefits\">Benefits and Limits Compared With Cards and E-Wallets</h2>\n<p>Pay by bank is not a replacement for every method. It is another option with its own profile.</p>\n<table>\n<thead><tr><th>Factor</th><th>Cards</th><th>E-wallets</th><th>Pay by bank</th></tr></thead>\n<tbody>\n<tr><td>Checkout friction</td><td>Card entry or saved token</td><td>Login to wallet</td><td>Bank app approval</td></tr>\n<tr><td>Payer authentication</td><td>3-D Secure challenge</td><td>Wallet login</td><td>Bank-grade strong authentication</td></tr>\n<tr><td>Dispute route</td><td>Card scheme chargebacks</td><td>Wallet policy</td><td>Bank and scheme rules, which differ from cards</td></tr>\n<tr><td>Coverage</td><td>Very wide</td><td>Varies by market</td><td>Strongest where open banking is established</td></tr>\n<tr><td>Gambling acceptance</td><td>Issuer-dependent</td><td>Provider-dependent</td><td>Provider and bank-dependent</td></tr>\n</tbody>\n</table>\n<p>The practical advantages are fewer card declines, faster funding in markets with instant bank rails and a payment that is already strongly authenticated. The limits are uneven coverage, banks or providers that restrict gambling transactions and a different dispute model, so confirm current terms with each provider before you design the flow around it.</p>\n<h2 id=\"providers\">Choosing Providers and Checking Coverage</h2>\n<p>Most operators do not connect to banks one by one. They connect to a provider that has bank connections and a regulatory licence. When comparing options, ask about the following.</p>\n<ul>\n<li><strong>Gambling merchant acceptance:</strong> whether your licence and markets are supported, and under what conditions.</li>\n<li><strong>Bank coverage:</strong> which banks are connected in each country, and how reliable those connections are.</li>\n<li><strong>Settlement:</strong> how funds reach you, in which currencies and on what schedule.</li>\n<li><strong>Reporting and reconciliation:</strong> the data files and APIs available to match payments.</li>\n<li><strong>Payouts:</strong> whether the provider supports sending money back, and how it verifies the destination.</li>\n<li><strong>Fees and contract terms:</strong> structure, minimums and exit rights.</li>\n</ul>\n<p>Treat one provider as a starting point rather than a permanent choice. A routing layer lets you add more over time, and our <a href=\"/psp-integration-casino/\">PSP integration for casinos</a> and <a href=\"/payment-gateway-integration/\">payment gateway integration</a> pages describe how to connect several without rewriting the cashier.</p>\n<h2 id=\"payouts\">Payouts, Account Ownership and Name Matching</h2>\n<p>Deposits get the attention, but payouts determine whether players trust the method. Operators generally want withdrawals to return to a verified account belonging to the same person who deposited, and open banking can help prove that.</p>\n<p>Some providers return the account holder name and masked account details with a payment, which lets the platform compare them with the verified player profile. A mismatch can trigger manual review rather than automatic approval. Where providers support it, name-checking services at the destination bank add another layer, though availability depends on country and bank.</p>\n<p>For payouts, the platform needs the same safeguards as deposits: idempotent requests, status tracking, retries that never double-pay and a clear audit record. Provider connections of this kind follow the patterns in our <a href=\"/igaming-api-integration/\">iGaming API integration</a> work. Pending, failed and returned payouts must update the player's view and the finance team's reports consistently. Where a method does not support payouts in a market, the cashier should say so before the deposit, not after.</p>\n<h2 id=\"data\">Account Data, Affordability and Source of Funds</h2>\n<p>Account information services let a player share bank data with the operator for a limited time, with explicit consent. In open banking gambling programmes this can support checks on affordability and source of funds, which some regulators expect operators to carry out when risk indicators appear.</p>\n<p>Handle this carefully. Consent must be specific, easy to understand and easy to withdraw. Data collected should be limited to what the check needs, stored securely and deleted according to a published retention rule. Under GDPR and UK data protection law, operators need a lawful basis and often a data protection impact assessment. Players should never be pushed into sharing data as the only way to keep playing, unless a specific regulatory requirement says otherwise and counsel has confirmed it.</p>\n<p>Identity checks still matter. Open banking can corroborate who owns an account, but it does not replace KYC. Our <a href=\"/igaming-kyc-solutions/\">iGaming KYC solutions</a> show how bank-verified data can complement document and database checks.</p>\n<h2 id=\"ux\">Checkout Experience and Failure States</h2>\n<p>The bank journey happens outside your control, so the cashier has to handle many outcomes gracefully. Players may abandon at the bank, take a long time to approve, have a different bank app installed than expected or return to the site before the payment is confirmed.</p>\n<p>Good practice includes a searchable bank list with logos, deep links on mobile, a clear holding screen that polls for status, sensible timeouts and plain-language messages for declined, expired or cancelled payments. Offer an alternative method when a payment fails instead of leaving the player at a dead end. Measure the funnel at each step, from method selection to bank approval to wallet credit, because drop-off locations tell you where to improve.</p>\n<h2 id=\"risk\">Fraud, AML and Reconciliation</h2>\n<p>Pay by bank changes the risk profile rather than removing it. Strong authentication reduces some forms of card fraud, but operators still need controls against account takeover, money mule activity, third-party funding and rapid deposit-and-withdraw patterns. Name and account matching, velocity limits and behavioural monitoring all apply, alongside standard screening delivered through <a href=\"/kyc-aml-api-integration/\">KYC and AML API integration</a>.</p>\n<p>Reconciliation is a second concern. Payments carry references that must map to platform transactions, and provider reports, bank settlements and the internal ledger should be compared automatically. Differences in timing, fees and currency conversion are common, so exceptions need a queue and an owner. Operators must be licensed for the markets they serve, and players must meet the minimum age.</p>\n<h2 id=\"sudonex\">How Sudonex Builds Open Banking Gambling Payments</h2>\n<p>We add pay by bank as a connector inside the cashier and payments layer: provider integration, webhook handling, wallet crediting, payout support where available, account-ownership checks, reconciliation and reporting. The connector sits beside cards, e-wallets and crypto, with routing rules and fallbacks, and it follows UK-facing requirements discussed on our <a href=\"/igaming-development-company-uk/\">iGaming development company in the UK</a> page.</p>\n<p>Effort depends on the providers you choose, the markets covered, whether payouts and account data are in scope and how much of your current cashier needs to change. Timelines are indicative until a review of your platform. To discuss adding open banking gambling payments, contact us via our <a href=\"/contact/\">contact page</a> with your target markets and current payment stack.</p>",
+    "toc": [
+      {
+        "text": "What Open Banking Gambling Payments Are",
+        "href": "#what"
+      },
+      {
+        "text": "How a Pay by Bank Deposit Works",
+        "href": "#how"
+      },
+      {
+        "text": "Benefits and Limits Compared With Cards and E-Wallets",
+        "href": "#benefits"
+      },
+      {
+        "text": "Choosing Providers and Checking Coverage",
+        "href": "#providers"
+      },
+      {
+        "text": "Payouts, Account Ownership and Name Matching",
+        "href": "#payouts"
+      },
+      {
+        "text": "Account Data, Affordability and Source of Funds",
+        "href": "#data"
+      },
+      {
+        "text": "Checkout Experience and Failure States",
+        "href": "#ux"
+      },
+      {
+        "text": "Fraud, AML and Reconciliation",
+        "href": "#risk"
+      },
+      {
+        "text": "How Sudonex Builds Open Banking Gambling Payments",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is open banking in gambling?",
+        "a": "It lets a player pay an operator by approving a bank transfer in their own banking app, through a regulated provider, without entering card details. It can also share account data with consent for checks."
+      },
+      {
+        "q": "Do all providers accept gambling merchants?",
+        "a": "No. Acceptance varies by provider, bank, licence and country, and some restrict gambling transactions. Confirm current terms, supported markets and onboarding requirements with each provider before designing the flow."
+      },
+      {
+        "q": "Can open banking be used for casino withdrawals?",
+        "a": "Some providers support payouts, often with account-ownership checks, but availability depends on the country and bank. Where payouts are unsupported, the cashier should state that before the player deposits."
+      },
+      {
+        "q": "Does pay by bank replace KYC?",
+        "a": "No. Open banking can corroborate that an account belongs to the player, but KYC and AML checks are still required. Bank-verified data works best as one input alongside document and database verification."
+      },
+      {
+        "q": "How should the wallet be credited after a pay by bank deposit?",
+        "a": "Credit only after a verified server-to-server status confirmation from the provider, never on the browser returning to a success page. Use idempotency keys so a retried request cannot create a duplicate payment."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Open Banking Casino Payments Development",
+        "provider": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        },
+        "name": "Open Banking Gambling Payments | Pay by Bank | Sudonex",
+        "description": "Open banking gambling payments for casinos and sportsbooks: pay by bank deposits, payouts, account checks and reconciliation. Talk to Sudonex about adding it.",
+        "url": "https://www.sudonex.com/open-banking-casino-payments/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://sudonex.com/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Open Banking Gambling Payments: Pay by Bank for Casinos and Sportsbooks",
+            "item": "https://www.sudonex.com/open-banking-casino-payments/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is open banking in gambling?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It lets a player pay an operator by approving a bank transfer in their own banking app, through a regulated provider, without entering card details. It can also share account data with consent for checks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do all providers accept gambling merchants?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Acceptance varies by provider, bank, licence and country, and some restrict gambling transactions. Confirm current terms, supported markets and onboarding requirements with each provider before designing the flow."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can open banking be used for casino withdrawals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some providers support payouts, often with account-ownership checks, but availability depends on the country and bank. Where payouts are unsupported, the cashier should state that before the player deposits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does pay by bank replace KYC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Open banking can corroborate that an account belongs to the player, but KYC and AML checks are still required. Bank-verified data works best as one input alongside document and database verification."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How should the wallet be credited after a pay by bank deposit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Credit only after a verified server-to-server status confirmation from the provider, never on the browser returning to a success page. Use idempotency keys so a retried request cannot create a duplicate payment."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "commercial",
+    "funnel": "BOFU",
+    "cluster": "igaming-api",
+    "primary_kw": "open banking gambling",
+    "secondary_kws": [
+      "pay by bank casino",
+      "open banking deposits igaming",
+      "open banking casino payments",
+      "pay by bank for operators",
+      "payment initiation service provider gambling",
+      "instant bank payments casino",
+      "open banking affordability checks",
+      "open banking withdrawals gambling"
+    ],
+    "outbound_links": [
+      {
+        "to": "/igaming-payment-solutions/",
+        "anchor": "iGaming payment solutions",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/casino-payment-integration/",
+        "anchor": "casino payment integration",
+        "reason": "sibling"
+      },
+      {
+        "to": "/igaming-development-company-uk/",
+        "anchor": "iGaming development company in the UK",
+        "reason": "sibling"
+      },
+      {
+        "to": "/payment-gateway-integration/",
+        "anchor": "payment gateway integration",
+        "reason": "related"
+      },
+      {
+        "to": "/igaming-kyc-solutions/",
+        "anchor": "iGaming KYC solutions",
+        "reason": "related"
+      },
+      {
+        "to": "/psp-integration-casino/",
+        "anchor": "PSP integration for casinos",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/igaming-payment-solutions/",
+      "/casino-payment-integration/",
+      "/igaming-development-company-uk/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/sportsbook-hold-and-margin/": {
+    "path": "/resources/sportsbook-hold-and-margin/",
+    "layer": "resource",
+    "seo_title": "Sportsbook Hold Percentage vs Margin Explained | Sudonex",
+    "meta_description": "Sportsbook hold percentage and margin explained with worked overround maths, realised vs theoretical hold and software controls. Plan it with Sudonex.",
+    "h1": "Sportsbook Hold Percentage Explained: Margin, Overround and Real Hold",
+    "canonical": "https://www.sudonex.com/resources/sportsbook-hold-and-margin/",
+    "body_html": "<p>The sportsbook hold percentage is the share of total money wagered (the handle) that the book keeps as revenue after paying winners, while margin is the built-in edge priced into the odds before any bet is placed. The two are related but not identical: margin is a pricing choice, hold is what actually happens over real betting. This guide walks through the maths and shows how <a href=\"/sportsbook-software/\">sportsbook software</a> lets operators control both.</p>\n<h2 id=\"terms\">Key Terms: Handle, Hold, Margin, Vig and GGR</h2>\n<p>Betting finance uses overlapping vocabulary, so fix the terms before the numbers.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-sportsbook-hold-and-margin.webp\" alt=\"Coins and financial graphs on a red background illustrating sportsbook hold and margin\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<ul>\n<li><strong>Handle:</strong> the total amount staked over a period, before winnings are paid out.</li>\n<li><strong>Gross gaming revenue (GGR):</strong> stakes minus winnings paid to players, before bonuses, taxes and costs.</li>\n<li><strong>Hold:</strong> GGR divided by handle, shown as a percentage.</li>\n<li><strong>Margin (also called overround or vig):</strong> the edge built into the odds so that implied probabilities add up to more than 100 percent.</li>\n<li><strong>Net revenue:</strong> GGR after bonus costs, and often after jurisdiction-specific levies, depending on how the operator reports.</li>\n</ul>\n<p>Careful operators keep gross and net versions of hold side by side. A headline sportsbook hold percentage can look healthy while bonus spending quietly absorbs a large share of it.</p>\n<h2 id=\"overround\">Overround Calculation, Step by Step</h2>\n<p>Margin starts with implied probability. Convert each price to a probability, add them up, and the excess over 100 percent is the overround.</p>\n<p><strong>Worked example (illustrative):</strong> a two-way market priced at -110 on both sides in American odds. Each side implies 110 divided by 210, or about 52.38 percent. The two add up to about 104.76 percent, so the overround is roughly 4.76 percent.</p>\n<p>The same market in decimal odds is about 1.91 on each side. One divided by 1.91 is about 0.5236, and doubling it gives 1.047, the same result.</p>\n<p>For multi-outcome markets, such as a three-way football result, you sum all three implied probabilities. If they total 106 percent, the overround is 6 percent. The rule is simple: the higher the total, the more margin the book has priced in and the less attractive the prices are to players.</p>\n<h2 id=\"theory\">Margin vs Sportsbook Hold Percentage in Theory</h2>\n<p>Overround is not the same as hold even in theory. If bets were split evenly across both sides of that -110 market, the book would pay out on one side and keep the other. Revenue as a share of handle would be the overround divided by the total implied probability, which comes to roughly 4.55 percent, slightly less than 4.76 percent.</p>\n<p>That is why the difference between sportsbook margin and the theoretical hold matters when you set targets. A rule of thumb that treats them as equal overstates what a balanced book can earn.</p>\n<p>The calculation also assumes balanced action and no player edge, neither of which holds exactly in practice. It gives a ceiling for a single two-way market under ideal conditions, not a forecast. For the pricing mechanics behind this, see our <a href=\"/real-time-odds-engine/\">real-time odds engine</a> overview.</p>\n<h2 id=\"realised\">Why Realised Hold Differs From Theoretical Hold</h2>\n<p>Operators who compare actual revenue to the margin in their prices usually find a gap, and the causes are well known.</p>\n<table><thead><tr><th>Factor</th><th>Effect on realised hold</th></tr></thead><tbody>\n<tr><td>Unbalanced liability</td><td>Results swing revenue when more money sits on one side</td></tr>\n<tr><td>Variance in small samples</td><td>A few big events can dominate a week or month</td></tr>\n<tr><td>Sharp or informed bettors</td><td>Players beating the closing line reduce hold</td></tr>\n<tr><td>Bet mix</td><td>Parlays and props typically carry more margin than main lines</td></tr>\n<tr><td>Promotions and free bets</td><td>Reduce net hold even when gross hold looks stable</td></tr>\n<tr><td>Cash out</td><td>Changes the margin earned on each bet</td></tr>\n<tr><td>Trading errors and stale prices</td><td>Create openings that are costly when exploited</td></tr>\n</tbody></table>\n<p>Sample size deserves emphasis. Over a large number of bets, realised hold tends to move toward expectation, but weekly and event-level swings are normal. Managers who react to every swing end up cutting margins in the wrong places.</p>\n<h2 id=\"bettype\">How Hold Varies by Bet Type and Sport</h2>\n<p>Margin is not uniform across a sportsbook, and good operators set it deliberately. As a general pattern, popular main lines in major leagues carry thinner margins because competition is tight and customers compare prices. Props, futures, niche sports and multi-leg bets typically carry more margin, because pricing is harder and comparison is less common.</p>\n<p>Parlays and same-game combinations compound margin from each leg, which is part of why they are popular with operators. They also create liability concentrations that need limits. If you are planning a combination feature, our bet builder pricing work covers the pricing side, and the <a href=\"/sportsbook-software-features/\">sportsbook software features</a> guide lists related capabilities.</p>\n<p>The right sportsbook hold percentage target therefore depends on mix, market competitiveness and customer base. Targets copied from another operator or a generic benchmark can mislead, and published figures vary widely by region and regulation.</p>\n<h2 id=\"levers\">Levers Operators Use to Manage Hold</h2>\n<p>Several controls influence the sportsbook hold percentage without damaging customer trust.</p>\n<ul>\n<li><strong>Margin configuration:</strong> set by sport, league, market type and even time before kickoff.</li>\n<li><strong>Limits:</strong> maximum stake and liability per market, adjusted for customer risk profile.</li>\n<li><strong>Line management:</strong> shifting prices as money arrives and as information changes.</li>\n<li><strong>Product mix:</strong> promoting higher-margin, well-priced products where appropriate.</li>\n<li><strong>Promotion design:</strong> funding bonuses so net hold stays visible and controlled.</li>\n<li><strong>Fraud and abuse detection:</strong> spotting arbitrage, bonus abuse and syndicate behaviour.</li>\n</ul>\n<p>Many of these levers live inside <a href=\"/bookmaker-software/\">bookmaker software</a>, where trading, limits and customer profiling sit together.</p>\n<p>The aim is a healthy, repeatable margin, not the highest number on a report. Aggressive limits and heavy margins can drive customers elsewhere, and regulators in some markets scrutinise how operators treat winning players, so confirm local expectations.</p>\n<h2 id=\"reporting\">Reporting Hold Correctly in Your Software</h2>\n<p>Software determines whether sportsbook hold percentage is visible or guesswork. A reporting layer should capture handle, GGR and net revenue by sport, league, market type, bet type, channel and customer segment, with filters for time window and settled status. It should also record the theoretical margin priced at the time of each bet, so you can compare realised revenue to expected revenue properly.</p>\n<p>Useful dashboards include margin versus realised hold over rolling windows, closing line value for winning customers, liability by market, and bonus cost against GGR. Event-based data from the wallet and the bet engine feeds all of this, which is why architecture decisions early in a build matter. Related features sit under <a href=\"/sports-trading-platform/\">sports trading platform</a> tooling, and the overall platform view is in our <a href=\"/igaming-software-development/\">iGaming software development</a> service.</p>\n<p>Bookmaker business models differ as well. A pay-per-head or exchange model earns revenue differently, as explained in our <a href=\"/resources/sports-exchange-vs-sportsbook/\">sports exchange vs sportsbook</a> comparison.</p>\n<h2 id=\"mistakes\">Common Mistakes When Reading Hold</h2>\n<p>A few errors appear again and again in operator reviews. The first is judging a sportsbook hold percentage from a short window, such as a single weekend, then changing prices in response to noise. The second is comparing the number to a competitor's published figure without checking whether it is gross or net, whether it includes promotions, and which sports and bet types are in the mix.</p>\n<p>The third is ignoring product mix. A book that adds many parlays will see hold rise even if prices on single bets get sharper, so the headline hides what really changed. The fourth is leaving out bonus cost, which turns a comfortable-looking gross figure into a thin net one. Finally, some teams track margin at the time of reporting rather than at the time of the bet, which blurs the effect of repricing.</p>\n<p>The fix is routine: define each metric once, store the margin priced into every bet, review results over meaningful sample sizes and segment by sport and bet type before drawing conclusions.</p>\n<h2 id=\"how\">Next Steps and How Sudonex Helps</h2>\n<p>If you are building or upgrading a book, start by defining how you will measure hold, then make sure the platform records the data needed to do so. Sudonex designs sportsbook backends with configurable margins, clean event data, liability controls and reporting that separates gross from net. Operators must be licensed in the markets they serve, and betting is for adults of legal age only.</p>\n<p>Our <a href=\"/sportsbook-software-cost/\">sportsbook software cost</a> page explains the budget drivers behind a build. To talk through margin configuration, reporting or a full build, <a href=\"/contact/\">contact Sudonex</a>.</p>",
+    "toc": [
+      {
+        "text": "Key Terms: Handle, Hold, Margin, Vig and GGR",
+        "href": "#terms"
+      },
+      {
+        "text": "Overround Calculation, Step by Step",
+        "href": "#overround"
+      },
+      {
+        "text": "Margin vs Sportsbook Hold Percentage in Theory",
+        "href": "#theory"
+      },
+      {
+        "text": "Why Realised Hold Differs From Theoretical Hold",
+        "href": "#realised"
+      },
+      {
+        "text": "How Hold Varies by Bet Type and Sport",
+        "href": "#bettype"
+      },
+      {
+        "text": "Levers Operators Use to Manage Hold",
+        "href": "#levers"
+      },
+      {
+        "text": "Reporting Hold Correctly in Your Software",
+        "href": "#reporting"
+      },
+      {
+        "text": "Common Mistakes When Reading Hold",
+        "href": "#mistakes"
+      },
+      {
+        "text": "Next Steps and How Sudonex Helps",
+        "href": "#how"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is sportsbook hold percentage?",
+        "a": "Sportsbook hold percentage is gross gaming revenue divided by total handle, showing the share of money wagered that the book keeps after paying winners. It reflects real results, so it can differ from the margin built into the prices."
+      },
+      {
+        "q": "What is the difference between margin and hold?",
+        "a": "Margin, or overround, is the edge priced into the odds so implied probabilities exceed 100 percent. Hold is what the book actually keeps from money wagered. Variance, bet mix, sharp bettors and promotions make realised hold differ from priced margin."
+      },
+      {
+        "q": "How do you calculate overround?",
+        "a": "Convert each price to an implied probability, add all outcomes together and subtract 100 percent. For example, -110 on both sides implies about 52.38 percent each, a total near 104.76 percent, so the overround is roughly 4.76 percent."
+      },
+      {
+        "q": "Why is realised hold different from theoretical hold?",
+        "a": "Results vary, money is rarely balanced across outcomes, sharp customers beat some prices, and bonuses reduce net revenue. Over large samples realised hold tends to approach expectation, but short periods can swing widely in either direction."
+      },
+      {
+        "q": "Does a higher sportsbook hold always mean better business?",
+        "a": "Not necessarily. Very high margins can push customers to competitors, and aggressive limits may attract regulatory scrutiny. Operators usually aim for a sustainable, competitive margin by market, backed by clear reporting of gross and net hold."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Sportsbook Hold Percentage Explained: Margin, Overround and Real Hold",
+        "author": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://www.sudonex.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://www.sudonex.com/"
+        },
+        "description": "Sportsbook hold percentage and margin explained with worked overround maths, realised vs theoretical hold and software controls. Plan it with Sudonex."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sportsbook Hold Percentage Explained: Margin, Overround and Real Hold",
+            "item": "https://www.sudonex.com/resources/sportsbook-hold-and-margin/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is sportsbook hold percentage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sportsbook hold percentage is gross gaming revenue divided by total handle, showing the share of money wagered that the book keeps after paying winners. It reflects real results, so it can differ from the margin built into the prices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between margin and hold?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Margin, or overround, is the edge priced into the odds so implied probabilities exceed 100 percent. Hold is what the book actually keeps from money wagered. Variance, bet mix, sharp bettors and promotions make realised hold differ from priced margin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you calculate overround?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Convert each price to an implied probability, add all outcomes together and subtract 100 percent. For example, -110 on both sides implies about 52.38 percent each, a total near 104.76 percent, so the overround is roughly 4.76 percent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is realised hold different from theoretical hold?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Results vary, money is rarely balanced across outcomes, sharp customers beat some prices, and bonuses reduce net revenue. Over large samples realised hold tends to approach expectation, but short periods can swing widely in either direction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a higher sportsbook hold always mean better business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. Very high margins can push customers to competitors, and aggressive limits may attract regulatory scrutiny. Operators usually aim for a sustainable, competitive margin by market, backed by clear reporting of gross and net hold."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "informational",
+    "funnel": "TOFU",
+    "cluster": "sportsbook",
+    "primary_kw": "sportsbook hold percentage",
+    "secondary_kws": [
+      "sportsbook margin explained",
+      "overround calculation",
+      "sportsbook hold vs margin",
+      "theoretical hold sportsbook",
+      "bookmaker margin calculation",
+      "sportsbook vig explained",
+      "sportsbook handle and ggr",
+      "betting margin by bet type"
+    ],
+    "outbound_links": [
+      {
+        "to": "/sportsbook-software/",
+        "anchor": "sportsbook software",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/real-time-odds-engine/",
+        "anchor": "real-time odds engine",
+        "reason": "sibling"
+      },
+      {
+        "to": "/sportsbook-software-features/",
+        "anchor": "sportsbook software features",
+        "reason": "sibling"
+      },
+      {
+        "to": "/bookmaker-software/",
+        "anchor": "bookmaker software",
+        "reason": "related"
+      },
+      {
+        "to": "/sports-trading-platform/",
+        "anchor": "sports trading platform",
+        "reason": "related"
+      },
+      {
+        "to": "/igaming-software-development/",
+        "anchor": "iGaming software development",
+        "reason": "related"
+      }
+    ],
+    "inbound_from": [
+      "/sportsbook-software/",
+      "/sportsbook-software-features/",
+      "/real-time-odds-engine/"
     ],
     "audit_missing": []
   }
