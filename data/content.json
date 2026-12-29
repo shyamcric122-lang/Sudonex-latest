@@ -3281,6 +3281,11 @@
         "to": "/resources/us-igaming-states-guide/",
         "anchor": "legal online casino states guide",
         "reason": "hub-spoke"
+      },
+      {
+        "to": "/resources/malta-gaming-license/",
+        "anchor": "Malta gaming license",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -5096,6 +5101,11 @@
       {
         "to": "/megaways-slot-development/",
         "anchor": "dynamic reel slot development",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/hold-and-win-slot-development/",
+        "anchor": "custom hold and win slot",
         "reason": "hub-spoke"
       }
     ],
@@ -7450,6 +7460,11 @@
         "to": "/resources/curacao-gaming-license/",
         "anchor": "Curacao gaming license guide",
         "reason": "sibling"
+      },
+      {
+        "to": "/resources/malta-gaming-license/",
+        "anchor": "MGA license requirements guide",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -13749,6 +13764,11 @@
         "to": "/slot-game-development-cost/",
         "anchor": "slot game development cost",
         "reason": "sibling-spoke"
+      },
+      {
+        "to": "/hold-and-win-slot-development/",
+        "anchor": "hold and win slot jackpots",
+        "reason": "hub-spoke"
       }
     ],
     "inbound_from": [
@@ -17709,6 +17729,11 @@
       {
         "to": "/resources/slot-game-features/",
         "anchor": "slot game features",
+        "reason": "hub-spoke"
+      },
+      {
+        "to": "/hold-and-win-slot-development/",
+        "anchor": "hold and win slot development",
         "reason": "hub-spoke"
       }
     ],
@@ -48245,6 +48270,417 @@
       "/sportsbook-software/",
       "/sportsbook-software-features/",
       "/real-time-odds-engine/"
+    ],
+    "audit_missing": []
+  },
+  "/resources/malta-gaming-license/": {
+    "path": "/resources/malta-gaming-license/",
+    "layer": "resource",
+    "seo_title": "Malta Gaming License: MGA Requirements and Process | Sudonex",
+    "meta_description": "Malta gaming license guide: B2C vs B2B routes, MGA requirements, application steps, technical certification and ongoing duties. Plan your launch with Sudonex.",
+    "h1": "Malta Gaming License: MGA Routes, Requirements and Application Process",
+    "canonical": "https://www.sudonex.com/resources/malta-gaming-license/",
+    "body_html": "<p>A Malta gaming license is issued by the Malta Gaming Authority (MGA) and authorises either a B2C operator to offer games to players or a B2B supplier to provide critical gaming services to licensed operators. It is widely respected in Europe, but it is demanding: the MGA looks at your people, your corporate structure, your policies and your technology before it decides. This guide explains the routes, the practical requirements and the application sequence, and sits alongside our overview of <a href=\"/casino-licensing-compliance/\">casino licensing and compliance</a>. It is general information, not legal advice; confirm current rules with the MGA and a Maltese gaming lawyer.</p>\n<h2 id=\"basics\">Malta Gaming License Basics: What the MGA Actually Issues</h2>\n<p>The MGA regulates remote gaming under Malta's gaming legislation and issues licenses to businesses rather than to individual games. Its framework divides activity into operator-facing and supplier-facing roles, and it groups gaming into types such as casino-style games based on an RNG, fixed-odds betting, peer-to-peer games and controlled skill games. Which types you are authorised for determines the technical and operational scope the MGA assesses.</p>\n<figure class=\"post-image\"><img src=\"/images/resources-malta-gaming-license.webp\" alt=\"Grand Harbour in Valletta, Malta, home of the Malta Gaming Authority\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>One point surprises many first-time applicants: holding a Malta gaming license does not automatically let you accept players everywhere. Many countries, including the UK and most US states, require their own local authorisation or prohibit unlicensed operators. The Malta license is better understood as a regulatory foundation and credibility signal that you then extend with market-specific permissions where needed. Market access and advertising rules should be checked country by country before you finalise the business plan.</p>\n<h2 id=\"which\">Which Malta Gaming License Do You Need?</h2>\n<p>The route depends on what your business does. The table gives a general orientation and, as the framework evolves, details should be confirmed directly with the MGA.</p>\n<table>\n<thead><tr><th>Your business</th><th>Typical route</th><th>Notes</th></tr></thead>\n<tbody>\n<tr><td>Casino or sportsbook serving players (B2C)</td><td>Gaming service license for the relevant game types</td><td>Full operator obligations: player protection, AML, reporting</td></tr>\n<tr><td>Platform, RNG or game supplier whose product is critical to operators (B2B)</td><td>Critical gaming supply license</td><td>Supplier assessed on integrity, systems and testing</td></tr>\n<tr><td>Supplier with lower-risk, non-critical services</td><td>May fall under a lighter or different route</td><td>Check classification with the MGA or counsel</td></tr>\n<tr><td>Operator running a white-label brand</td><td>Often operates under the partner's license</td><td>Partner remains responsible; contract terms matter</td></tr>\n</tbody>\n</table>\n<p>If you are weighing whether to apply at all, a white-label deal can shorten the path to market, as discussed in our <a href=\"/white-label-casino-software/\">white label casino software</a> overview, though it trades control for speed.</p>\n<h2 id=\"requirements\">MGA License Requirements: People, Entity and Substance</h2>\n<p>The MGA's assessment is as much about who you are as what you build. Expect scrutiny of ultimate beneficial owners, directors and key officials, including their background, source of wealth and fitness and propriety. Applicants usually need a Maltese-registered entity and demonstrable substance, meaning real decision-making and operational presence rather than a mailbox, with the exact expectations depending on license type.</p>\n<ul>\n<li><strong>Ownership transparency:</strong> clear structure charts and documented sources of funds.</li>\n<li><strong>Key functions:</strong> roles such as management, compliance, money laundering reporting and technical oversight filled by suitable people.</li>\n<li><strong>Financial capacity:</strong> evidence that the business can fund operations and protect player money.</li>\n<li><strong>Business plan:</strong> products, target markets, technology and risk approach.</li>\n</ul>\n<p>Technology vendors and the shape of your platform feed directly into these requirements; our <a href=\"/igaming-development-company-malta/\">Malta iGaming development</a> page covers how build decisions map to MGA expectations. Anyone researching mga license requirements should expect them to be updated periodically.</p>\n<h2 id=\"process\">The Application Process Step by Step</h2>\n<p>Timelines vary with preparation quality and regulator workload, so treat the sequence below as a map rather than a schedule.</p>\n<ol>\n<li><strong>Scoping:</strong> decide B2C or B2B, game types, markets and corporate structure with legal counsel.</li>\n<li><strong>Entity set-up:</strong> establish the company, appoint officers and arrange local substance.</li>\n<li><strong>Documentation:</strong> prepare the business plan, policies, procedures, financial projections and personal declarations.</li>\n<li><strong>Technical preparation:</strong> document the platform architecture, game flows and controls, and select a testing lab.</li>\n<li><strong>Submission and due diligence:</strong> the MGA reviews the file and vets individuals, often raising clarification requests.</li>\n<li><strong>Conditional approval and audits:</strong> approved auditors typically review systems and compliance before final issue.</li>\n<li><strong>Issue and launch:</strong> license conditions are confirmed and operations can begin, subject to ongoing reporting.</li>\n</ol>\n<p>Our <a href=\"/resources/how-to-build-online-casino/\">guide to building an online casino</a> shows where licensing sits among the other launch workstreams so that platform development runs in parallel with the application.</p>\n<h2 id=\"policies\">Policies, AML and Player Protection Obligations</h2>\n<p>A Malta gaming license comes with detailed conduct duties. Operators must maintain documented policies for anti-money laundering and counter-terrorist financing, responsible gaming, complaints handling and data protection, and apply them in practice. Gaming operators are generally treated as subject persons under Maltese AML law, which implies a risk assessment, customer due diligence, ongoing monitoring and suspicious transaction reporting, with a named reporting officer.</p>\n<p>Player protection rules typically cover age checks, deposit and time limits, self-exclusion, reality checks, safe handling of player funds and transparent terms. These are implemented in software as well as policy, and the platform must evidence that they work. Our <a href=\"/kyc-aml-api-integration/\">KYC and AML API integration</a> guide describes the technical side of verification and monitoring. Exact obligations are set by the MGA and Malta's financial intelligence authority and change over time, so verify current directives.</p>\n<h2 id=\"technical\">Technical and Game Certification for an MGA License</h2>\n<p>Technology is assessed through documentation, independent testing and audit. RNGs and games are normally tested by an accredited laboratory against recognised standards such as GLI-19 for interactive gaming systems or GLI-11 for gaming devices, with labs including GLI, BMM Testlabs, iTech Labs and eCOGRA commonly used. Platform controls such as logging, data integrity, security and change management are reviewed as well.</p>\n<p>Preparation pays off. Clear separation of the RNG and game logic from marketing or CMS code, reproducible builds, tamper-evident logs and tested backup and recovery all reduce lab findings. Our <a href=\"/resources/igaming-certification-testing-guide/\">iGaming certification and testing guide</a> walks through what labs check, and <a href=\"/rng-integration-testing/\">RNG integration and testing</a> covers the engineering work. Because the MGA may accept or specify particular test houses and standards, confirm current technical requirements before choosing a lab.</p>\n<h2 id=\"after\">After the License: Ongoing Duties</h2>\n<p>Approval is the start of the compliance cycle, not the end. Licensed operators report regularly, pay applicable fees and taxes, keep records for the required period and notify the MGA of significant changes such as new owners, key personnel, games or platforms. Material changes to systems may require re-testing or approval before release.</p>\n<p>Expect periodic compliance reviews and audits, and prepare the organisation accordingly: a compliance calendar, named owners for each obligation, and automated reporting from the platform wherever possible. Operators that treat compliance as a continuous function usually find audits routine, while those that treat it as a one-off project tend to discover gaps at the worst moment.</p>\n<h2 id=\"mistakes\">Common Reasons Malta Applications Stall</h2>\n<p>Most delays come from avoidable gaps rather than from the regulator. Frequent causes include unclear ownership structures, incomplete source-of-funds evidence, policies copied from templates without being adapted to the business, thin substance in Malta, platform documentation that does not match what is actually built, and late engagement with a test lab. Another is underestimating how long personal due diligence takes for investors and directors in multiple countries.</p>\n<p>The remedy is early preparation: collect documents before filing, align the technical description with the real architecture, and run an internal readiness review that mimics an audit. Choosing a development partner who understands the evidence labs and regulators expect makes that review far easier.</p>\n<h2 id=\"sudonex\">How Sudonex Supports a Malta Launch</h2>\n<p>Sudonex is a software developer and does not provide legal advice or apply on your behalf. We build the platform that supports your Malta gaming license application: certified RNG integration, KYC and AML workflows, responsible-gambling controls, audit logging, reporting and the technical documentation your lab and auditors will ask for. We also work alongside your lawyers and compliance officers so the written application and the shipped system tell the same story.</p>\n<p>To plan the technical side of your Malta gaming license journey, <a href=\"/contact/\">contact the Sudonex team</a> with your game types, target markets and timeline, and we will outline the platform scope and certification preparation.</p>",
+    "toc": [
+      {
+        "text": "Malta Gaming License Basics: What the MGA Actually Issues",
+        "href": "#basics"
+      },
+      {
+        "text": "Which Malta Gaming License Do You Need?",
+        "href": "#which"
+      },
+      {
+        "text": "MGA License Requirements: People, Entity and Substance",
+        "href": "#requirements"
+      },
+      {
+        "text": "The Application Process Step by Step",
+        "href": "#process"
+      },
+      {
+        "text": "Policies, AML and Player Protection Obligations",
+        "href": "#policies"
+      },
+      {
+        "text": "Technical and Game Certification for an MGA License",
+        "href": "#technical"
+      },
+      {
+        "text": "After the License: Ongoing Duties",
+        "href": "#after"
+      },
+      {
+        "text": "Common Reasons Malta Applications Stall",
+        "href": "#mistakes"
+      },
+      {
+        "text": "How Sudonex Supports a Malta Launch",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is a Malta gaming license?",
+        "a": "It is a license issued by the Malta Gaming Authority allowing a B2C operator to offer games or a B2B supplier to provide critical gaming services. It is based on vetting of people, corporate substance, policies and technology, and carries ongoing compliance duties."
+      },
+      {
+        "q": "What is the difference between B2C and B2B MGA licenses?",
+        "a": "A B2C gaming service license covers operators serving players directly, while a critical gaming supply license covers suppliers whose products, such as platforms or RNGs, are critical to operators. Classification of lower-risk suppliers can differ, so confirm with the MGA."
+      },
+      {
+        "q": "Does a Malta license let me accept players in any country?",
+        "a": "No. Many jurisdictions, including the UK and most US states, require their own authorisation or restrict foreign operators. A Malta license is a regulatory foundation, and you must check market-specific permissions and advertising rules country by country."
+      },
+      {
+        "q": "How long does it take to get an MGA license?",
+        "a": "Timelines depend on how complete your application is, how quickly due diligence and audits proceed and regulator workload. Well-prepared applicants with clear structures and documentation generally move faster, but confirm current expectations with the MGA or counsel."
+      },
+      {
+        "q": "What technical certification does an MGA license need?",
+        "a": "Platforms and games are usually tested by accredited laboratories against standards such as GLI-19 and GLI-11, plus reviews of security, logging and change controls. The MGA can specify accepted labs and standards, so verify current requirements before testing."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "name": "Malta Gaming License: MGA Requirements and Process | Sudonex",
+        "headline": "Malta Gaming License: MGA Routes, Requirements and Application Process",
+        "description": "Malta gaming license guide: B2C vs B2B routes, MGA requirements, application steps, technical certification and ongoing duties. Plan your launch with Sudonex.",
+        "url": "https://www.sudonex.com/resources/malta-gaming-license/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sudonex.com/resources/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Malta Gaming License",
+            "item": "https://www.sudonex.com/resources/malta-gaming-license/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a Malta gaming license?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is a license issued by the Malta Gaming Authority allowing a B2C operator to offer games or a B2B supplier to provide critical gaming services. It is based on vetting of people, corporate substance, policies and technology, and carries ongoing compliance duties."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between B2C and B2B MGA licenses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A B2C gaming service license covers operators serving players directly, while a critical gaming supply license covers suppliers whose products, such as platforms or RNGs, are critical to operators. Classification of lower-risk suppliers can differ, so confirm with the MGA."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a Malta license let me accept players in any country?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Many jurisdictions, including the UK and most US states, require their own authorisation or restrict foreign operators. A Malta license is a regulatory foundation, and you must check market-specific permissions and advertising rules country by country."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to get an MGA license?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Timelines depend on how complete your application is, how quickly due diligence and audits proceed and regulator workload. Well-prepared applicants with clear structures and documentation generally move faster, but confirm current expectations with the MGA or counsel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What technical certification does an MGA license need?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Platforms and games are usually tested by accredited laboratories against standards such as GLI-19 and GLI-11, plus reviews of security, logging and change controls. The MGA can specify accepted labs and standards, so verify current requirements before testing."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "informational",
+    "funnel": "MOFU",
+    "cluster": "compliance",
+    "primary_kw": "malta gaming license",
+    "secondary_kws": [
+      "mga license requirements",
+      "mga b2b critical supply licence",
+      "malta igaming license process",
+      "mga gaming service license",
+      "how to get an mga license",
+      "malta b2c gaming license",
+      "malta gaming authority licensing",
+      "mga application steps"
+    ],
+    "outbound_links": [
+      {
+        "to": "/casino-licensing-compliance/",
+        "anchor": "casino licensing and compliance",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/white-label-casino-software/",
+        "anchor": "white label casino software",
+        "reason": "related"
+      },
+      {
+        "to": "/igaming-development-company-malta/",
+        "anchor": "Malta iGaming development",
+        "reason": "sibling"
+      },
+      {
+        "to": "/resources/how-to-build-online-casino/",
+        "anchor": "guide to building an online casino",
+        "reason": "related"
+      },
+      {
+        "to": "/kyc-aml-api-integration/",
+        "anchor": "KYC and AML API integration",
+        "reason": "related"
+      },
+      {
+        "to": "/resources/igaming-certification-testing-guide/",
+        "anchor": "iGaming certification and testing guide",
+        "reason": "sibling"
+      }
+    ],
+    "inbound_from": [
+      "/casino-licensing-compliance/",
+      "/igaming-development-company-malta/"
+    ],
+    "audit_missing": []
+  },
+  "/hold-and-win-slot-development/": {
+    "path": "/hold-and-win-slot-development/",
+    "layer": "subservice",
+    "seo_title": "Hold and Win Slot Development Company | Sudonex",
+    "meta_description": "Hold and win slot development: hold and spin mechanics, cash collect features, jackpot tiers, certified math and HTML5 or Unity clients. Brief Sudonex today.",
+    "h1": "Hold and Win Slot Development: Hold and Spin and Cash Collect Games",
+    "canonical": "https://www.sudonex.com/hold-and-win-slot-development/",
+    "body_html": "<p>A hold and win slot is a game whose signature feature locks special cash or jackpot symbols in place and gives the player a limited number of respins to land more, with each new symbol resetting the counter. The mechanic is popular because it creates visible tension and a clear route to a jackpot, yet it is demanding to build well: the math, RNG handling, state recovery and animation timing all need careful design. This page explains how the feature works and how Sudonex delivers it within our wider <a href=\"/slot-game-development/\">slot game development service</a>. Slots are for adults only, and operators must hold the appropriate license.</p>\n<h2 id=\"what\">What Is a Hold and Win Slot?</h2>\n<p>In a typical hold and win slot, the base game plays like any video slot until a trigger lands, usually a set number of cash, money or coin symbols appearing on the same spin. Those symbols lock, the remaining positions spin empty, and the player receives a small number of respins. Every time a new cash symbol lands, the respin counter resets, so the feature can end quickly or run for a long time. When the counter reaches zero, the values on the locked symbols are paid, and filling the whole grid often awards the top prize.</p>\n<figure class=\"post-image\"><img src=\"/images/hold-and-win-slot-development.webp\" alt=\"Brightly lit casino slot machines with coin-style bonus displays\" width=\"1120\" height=\"630\" loading=\"lazy\" decoding=\"async\"/></figure>\n\n<p>Studios use different names, including hold and spin, link and win, and cash collect, but the architecture is similar. What differs is the grid, the symbol values, the jackpot ladder and the extras layered on top. Getting those details right is what separates a memorable game from a clone that players abandon after a few sessions.</p>\n<h2 id=\"mechanic\">How the Hold and Spin Mechanic Works Step by Step</h2>\n<p>It helps to see the feature as a small state machine, because that is how it is implemented and certified.</p>\n<ol>\n<li><strong>Trigger:</strong> the base-game spin shows the required number of cash symbols, or a bonus symbol awards entry to the feature.</li>\n<li><strong>Lock:</strong> trigger symbols stay in place and each is assigned a value, either a multiple of the stake or a jackpot label.</li>\n<li><strong>Respins:</strong> the server draws each empty position independently, and any new cash symbol locks and resets the counter.</li>\n<li><strong>Special symbols:</strong> collectors, multipliers or upgraders may land and alter values already on the grid.</li>\n<li><strong>End:</strong> the feature finishes when respins run out or the grid is full.</li>\n<li><strong>Payout:</strong> locked values are summed, jackpot tiers are added and the win is credited to the wallet.</li>\n</ol>\n<p>Each of these states has defined inputs and outputs, which makes the feature testable by simulation and traceable in audit logs.</p>\n<h2 id=\"levers\">Design Levers: Grid, Respins, Symbols and Jackpots</h2>\n<p>A hold and win slot offers many tuning controls. The table shows the main ones and what they influence, which is useful when briefing a studio or comparing proposals.</p>\n<table>\n<thead><tr><th>Design lever</th><th>Player-facing effect</th><th>Math consideration</th></tr></thead>\n<tbody>\n<tr><td>Grid size</td><td>More positions create more drama and a harder full-grid prize</td><td>Changes fill probability and feature length</td></tr>\n<tr><td>Starting respins</td><td>More respins feel generous and extend sessions</td><td>Raises average symbols collected</td></tr>\n<tr><td>Trigger count</td><td>Lower counts trigger the feature more often</td><td>Sets feature frequency and base-game RTP share</td></tr>\n<tr><td>Cash value table</td><td>Defines typical and top wins</td><td>Weights decide volatility and max win</td></tr>\n<tr><td>Jackpot tiers</td><td>Mini, minor, major and grand add aspiration</td><td>Tier probabilities and fixed or progressive funding</td></tr>\n<tr><td>Special symbols</td><td>Collectors and multipliers create surprise</td><td>Adds variance and interaction rules to certify</td></tr>\n</tbody>\n</table>\n<p>Jackpots can be fixed multipliers or linked to a shared pool; the latter overlaps with the infrastructure described in our <a href=\"/progressive-jackpot-slot-games/\">progressive jackpot slot games</a> page.</p>\n<h2 id=\"math\">The Math Model: Feature Frequency, Cash Values and RTP Split</h2>\n<p>Most of a hold and win slot's personality comes from how RTP is divided. A common design splits return between the base game, small wins and the hold feature, and the larger the share carried by the feature, the more volatile the game feels. Designers tune feature frequency, the distribution of cash values and the chance of reaching each jackpot tier until the target RTP, hit rate and maximum win are met.</p>\n<p>The work is done with simulation. Large runs of virtual spins confirm the RTP, measure feature hit frequency, plot win distributions and check that no reachable outcome exceeds the intended maximum win. Edge cases need attention, such as the grid filling on the first respin or multiple collectors interacting. Reading material such as our guides on <a href=\"/slot-game-math-rng/\">slot game math and RNG</a> and <a href=\"/resources/slot-game-math-rtp/\">slot game math and RTP</a> explains the underlying concepts, while a specialist team converts them into a paytable and reel strips that survive lab testing. Final RTP options and caps are chosen with the operator and regulator rules in mind.</p>\n<h2 id=\"rng\">RNG, Server Authority and State Recovery</h2>\n<p>Every cash symbol landing is a result that must come from a certified random number generator, drawn on the server, not the player's device. The client displays what the server decides. This design prevents tampering and supports audit, and it is explained from the fairness side in our article on <a href=\"/resources/slot-game-rng-explained/\">slot game RNG</a>.</p>\n<p>Hold features add a practical challenge: a feature can last many respins, so it must survive disconnects. The server stores the full feature state, including locked positions, values, remaining respins and accumulated win, so a player who loses connection or refreshes the page resumes exactly where they left off, and an incomplete round is never lost or double-paid. Wallet debits and credits use idempotent calls so retries cannot cause duplicates. These details are invisible when done properly and costly when missed.</p>\n<h2 id=\"variants\">Cash Collect Slot Development: Variants and Extensions</h2>\n<p>Once the core feature is stable, cash collect slot development opens a range of extensions that keep a portfolio fresh. Popular options include collector symbols that sum the values on the grid, multiplier symbols that boost neighbours, upgrade symbols that raise lower values, persistent progression across sessions and linked jackpots that share a pool across games or operators. A bonus buy option can sell direct entry to the feature, but it is restricted or banned in some regulated markets, so we make it configurable per jurisdiction.</p>\n<p>Themes matter too: the same engine can power different art, sound and storylines without rewriting the math, which reduces cost for studios producing a series. Our <a href=\"/custom-slot-game-development/\">custom slot game development</a> service covers full bespoke titles, and the hold feature can also be delivered as a reusable module for studios that want faster releases.</p>\n<h2 id=\"client\">Client Engineering and Player Experience</h2>\n<p>Anticipation is part of the product. The client has to animate locking symbols, respin spins, counter resets and jackpot reveals smoothly on mid-range phones, while staying synchronised with server results. Most studios choose between <a href=\"/html5-slot-game-development/\">HTML5 slot game development</a>, often with Pixi.js, for wide reach and fast loading, and <a href=\"/unity-slot-game-development/\">Unity slot game development</a> for richer 3D or effects-heavy titles. Either path should include asset budgets, adaptive quality and careful memory use.</p>\n<p>Responsible design matters as well. Features should be clear about odds and values, avoid misleading displays and respect regulatory limits on speed, autoplay and celebratory effects where they apply. Spin sequences should be skippable only where local rules allow, and session tools such as reality checks must remain accessible from the game screen.</p>\n<h2 id=\"compliance\">Certification, Compliance and Responsible Design</h2>\n<p>Hold and win slots go through the same certification as other slot games, with extra scrutiny on the feature's interactions. Independent labs such as GLI, iTech Labs and BMM Testlabs examine the RNG, the math model and the implemented game against recognised standards such as GLI-11, and verify that RTP, rules and disclosed odds match the code. Each target jurisdiction may add requirements, including permitted RTP bands, maximum wins and feature restrictions, so confirm current rules with the relevant regulator, and note that a game approved in one market may need changes for another.</p>\n<p>Build the evidence trail from the start: version-controlled math, reproducible builds, simulation reports and clear game rules text. That documentation shortens test cycles and helps when distributing through aggregators, as described in our <a href=\"/casino-game-aggregator-api/\">casino game aggregator API</a> page.</p>\n<h2 id=\"sudonex\">How Sudonex Builds a Hold and Win Slot</h2>\n<p>Our process starts with a design brief covering theme, volatility target, grid and jackpot structure and target markets. Math designers model the feature and deliver simulation evidence; engineers build the server-authoritative game logic, wallet integration and client; artists and sound designers create the presentation; and QA runs functional, regression and load tests before lab submission. Timelines and cost depend on grid complexity, art scope and number of special symbols, so we quote after discovery rather than offer a generic price.</p>\n<p>If you want a hold and win slot for your studio or casino, or a reusable hold and spin engine for a series of titles, <a href=\"/contact/\">brief the Sudonex team</a> with your concept and target markets and we will outline math, technology and certification steps.</p>",
+    "toc": [
+      {
+        "text": "What Is a Hold and Win Slot?",
+        "href": "#what"
+      },
+      {
+        "text": "How the Hold and Spin Mechanic Works Step by Step",
+        "href": "#mechanic"
+      },
+      {
+        "text": "Design Levers: Grid, Respins, Symbols and Jackpots",
+        "href": "#levers"
+      },
+      {
+        "text": "The Math Model: Feature Frequency, Cash Values and RTP Split",
+        "href": "#math"
+      },
+      {
+        "text": "RNG, Server Authority and State Recovery",
+        "href": "#rng"
+      },
+      {
+        "text": "Cash Collect Slot Development: Variants and Extensions",
+        "href": "#variants"
+      },
+      {
+        "text": "Client Engineering and Player Experience",
+        "href": "#client"
+      },
+      {
+        "text": "Certification, Compliance and Responsible Design",
+        "href": "#compliance"
+      },
+      {
+        "text": "How Sudonex Builds a Hold and Win Slot",
+        "href": "#sudonex"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is a hold and win slot?",
+        "a": "A slot whose bonus locks cash or jackpot symbols on the grid and awards a few respins, resetting the count whenever a new symbol lands. When respins end, the locked values are paid, and filling the grid commonly awards the top jackpot."
+      },
+      {
+        "q": "How does the respin counter work in hold and spin games?",
+        "a": "Players usually start with a small number of respins. Each new cash symbol that locks resets the counter to its starting value, so the feature continues while symbols keep landing and ends when a full set of respins passes without one."
+      },
+      {
+        "q": "Can a hold and win slot include progressive jackpots?",
+        "a": "Yes. Jackpot tiers can be fixed multiples of the stake or linked to a shared pool across games or operators. Linked pools need controller infrastructure, audit trails and certification, so decide this before math design begins."
+      },
+      {
+        "q": "How is a hold and win slot kept fair?",
+        "a": "Each symbol outcome is drawn on the server by a certified RNG, the math is validated through large-scale simulation, and independent labs verify that RTP and rules match the code. The client only displays results the server has already decided."
+      },
+      {
+        "q": "What technology is used to build hold and spin slots?",
+        "a": "Most are built with server-side game logic in languages such as Node.js or Go and clients in HTML5 with Pixi.js or in Unity. The server stores feature state so players can resume after disconnects without losing wins."
+      }
+    ],
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Hold and Win Slot Development",
+        "provider": {
+          "@type": "Organization",
+          "name": "Sudonex",
+          "url": "https://sudonex.com"
+        },
+        "name": "Hold and Win Slot Development Company | Sudonex",
+        "description": "Hold and win slot development: hold and spin mechanics, cash collect features, jackpot tiers, certified math and HTML5 or Unity clients. Brief Sudonex today.",
+        "url": "https://www.sudonex.com/hold-and-win-slot-development/"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sudonex.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://sudonex.com/services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Hold and Win Slot Development",
+            "item": "https://www.sudonex.com/hold-and-win-slot-development/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a hold and win slot?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A slot whose bonus locks cash or jackpot symbols on the grid and awards a few respins, resetting the count whenever a new symbol lands. When respins end, the locked values are paid, and filling the grid commonly awards the top jackpot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the respin counter work in hold and spin games?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Players usually start with a small number of respins. Each new cash symbol that locks resets the counter to its starting value, so the feature continues while symbols keep landing and ends when a full set of respins passes without one."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a hold and win slot include progressive jackpots?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Jackpot tiers can be fixed multiples of the stake or linked to a shared pool across games or operators. Linked pools need controller infrastructure, audit trails and certification, so decide this before math design begins."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is a hold and win slot kept fair?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each symbol outcome is drawn on the server by a certified RNG, the math is validated through large-scale simulation, and independent labs verify that RTP and rules match the code. The client only displays results the server has already decided."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What technology is used to build hold and spin slots?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most are built with server-side game logic in languages such as Node.js or Go and clients in HTML5 with Pixi.js or in Unity. The server stores feature state so players can resume after disconnects without losing wins."
+            }
+          }
+        ]
+      }
+    ],
+    "intent": "commercial",
+    "funnel": "BOFU",
+    "cluster": "slot-games",
+    "primary_kw": "hold and win slot",
+    "secondary_kws": [
+      "hold and spin mechanic",
+      "cash collect slot development",
+      "link and win slot development",
+      "hold and spin slot math",
+      "respin feature slot design",
+      "money symbol slot jackpots",
+      "hold and win bonus design",
+      "custom hold and spin slot studio"
+    ],
+    "outbound_links": [
+      {
+        "to": "/slot-game-development/",
+        "anchor": "slot game development",
+        "reason": "spoke-to-hub"
+      },
+      {
+        "to": "/progressive-jackpot-slot-games/",
+        "anchor": "progressive jackpot slot games",
+        "reason": "sibling"
+      },
+      {
+        "to": "/slot-game-math-rng/",
+        "anchor": "slot game math and RNG",
+        "reason": "related"
+      },
+      {
+        "to": "/resources/slot-game-math-rtp/",
+        "anchor": "slot game math and RTP",
+        "reason": "related"
+      },
+      {
+        "to": "/resources/slot-game-rng-explained/",
+        "anchor": "slot game RNG",
+        "reason": "related"
+      },
+      {
+        "to": "/custom-slot-game-development/",
+        "anchor": "custom slot game development",
+        "reason": "sibling"
+      }
+    ],
+    "inbound_from": [
+      "/slot-game-development/",
+      "/progressive-jackpot-slot-games/",
+      "/custom-slot-game-development/"
     ],
     "audit_missing": []
   }
