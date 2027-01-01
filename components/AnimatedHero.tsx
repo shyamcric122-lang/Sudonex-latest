@@ -1,4 +1,5 @@
 'use client';
+import { Fragment } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { ArrowRight, Sparkles, ShieldCheck, Cpu } from 'lucide-react';
@@ -33,13 +34,17 @@ export default function AnimatedHero({
   const heading = (
     <h1 className="hero-rise font-display font-bold tracking-tight text-[2rem] leading-[1.12] sm:text-4xl md:text-5xl lg:text-[3.25rem] xl:text-[3.5rem] lg:leading-[1.08]">
       {words.map((w, i) => (
-        <span key={i} className="inline-block mr-[0.25em]">
-          {i >= highlightStart ? (
-            <span className={themed ? 'home-hero-gradient' : 'text-brand-500'}>{w}</span>
-          ) : (
-            <span className="text-white">{w}</span>
-          )}
-        </span>
+        // Real space between words: without it crawlers read the H1 as one joined string.
+        <Fragment key={i}>
+          {i > 0 && ' '}
+          <span className="inline-block">
+            {i >= highlightStart ? (
+              <span className={themed ? 'home-hero-gradient' : 'text-brand-500'}>{w}</span>
+            ) : (
+              <span className="text-white">{w}</span>
+            )}
+          </span>
+        </Fragment>
       ))}
     </h1>
   );

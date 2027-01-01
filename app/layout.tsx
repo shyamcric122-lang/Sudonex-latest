@@ -44,8 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema()) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
           '@context':'https://schema.org','@type':'WebSite',
-          name:'Sudonex', url:'https://www.sudonex.com',
-          potentialAction:{ '@type':'SearchAction', target:'https://www.sudonex.com/?q={query}', 'query-input':'required name=query' }
+          name:'Sudonex', url:'https://www.sudonex.com/'
         }) }} />
       </head>
       <body className="antialiased site-theme">

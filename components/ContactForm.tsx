@@ -344,7 +344,7 @@ export default function ContactForm() {
                   <div>
                     <p className="text-ink-dim text-xs mb-0.5">Website</p>
                     <a
-                      href="https://sudonex.com"
+                      href="https://www.sudonex.com/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-white hover:text-purple-300 transition-colors"

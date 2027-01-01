@@ -1,918 +1,1147 @@
 {
  "/24-7-technical-support/": {
   "h": "2dcfa6ef5057",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/about-us/": {
   "h": "ed14a7f942fc",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/betting-exchange-software/": {
-  "h": "cd29d0fb4be0",
-  "d": "2026-12-09"
+  "h": "f31f37c897c4",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/case-studies/casino-app-development/": {
   "h": "f285dedf8c57",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/case-studies/crypto-casino-platforms/": {
   "h": "2e90ec780b10",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/case-studies/enterprise-igaming-platforms/": {
   "h": "9891fa8405ed",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/case-studies/igaming-mvp-launches/": {
   "h": "fe0725bdda33",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/case-studies/": {
   "h": "60f2fec41b7a",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/case-studies/slot-game-development/": {
   "h": "48226ebb8185",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/case-studies/sports-exchange-development/": {
   "h": "396db9e95448",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/casino-app-development/": {
   "h": "344595f92aba",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/casino-app-development-company-usa/": {
   "h": "ea70147007f7",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/casino-app-maintenance/": {
   "h": "3f12079295ee",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/casino-backend-development/": {
-  "h": "4e56f1e4bd23",
-  "d": "2026-12-09"
+  "h": "acfa64e009a9",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/casino-game-aggregator-api/": {
   "h": "2edd2e4f98d6",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/casino-licensing-compliance/": {
-  "h": "9f7867591eb4",
-  "d": "2026-11-27"
+  "h": "5629382dab61",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/casino-lobby-design/": {
   "h": "ec03cc595cec",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/casino-mvp-development/": {
   "h": "09a8142c31b3",
-  "d": "2026-12-09"
+  "d": "2026-12-09",
+  "p": "2026-09-24"
  },
  "/casino-payment-integration/": {
-  "h": "05356e6d1dd1",
-  "d": "2026-12-09"
+  "h": "84d7c56843ac",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/contact/": {
   "h": "1337ff031ae8",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/conversion-rate-optimization/": {
   "h": "8ddeebfc061f",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/crypto-casino-development/": {
-  "h": "63e3dfde5bf2",
-  "d": "2026-11-27"
+  "h": "6596ca341c42",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/crypto-payment-integration/": {
   "h": "841ae2060c7e",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/custom-casino-software-development/": {
-  "h": "63bcc013119d",
-  "d": "2026-12-09"
+  "h": "2da43e1a66f4",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/custom-slot-game-development/": {
   "h": "d5c4a500b092",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/html5-slot-game-development/": {
   "h": "f9c82e16df7d",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-api-integration/": {
-  "h": "1e89d86d4044",
-  "d": "2026-12-10"
+  "h": "d3860c44b64d",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/igaming-bug-fixing/": {
-  "h": "936f028ca580",
-  "d": "2026-11-27"
+  "h": "5db7d09f4c1d",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-australia/": {
   "h": "f16babbcd4e7",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-canada/": {
   "h": "9e03c92ba1ed",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-denmark/": {
   "h": "2a808113c01e",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-dubai/": {
   "h": "5d30b739da50",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-germany/": {
   "h": "d39154242a93",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-india/": {
   "h": "74d40a838b49",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-ireland/": {
   "h": "484bcd23d33c",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-italy/": {
   "h": "c0daf1d52f46",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-malta/": {
   "h": "0878891bfae9",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-netherlands/": {
   "h": "2afccc3ed469",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-norway/": {
   "h": "8465a881c544",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-philippines/": {
   "h": "2cbd50ec8e78",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-singapore/": {
   "h": "0dde1ec2f81e",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-south-africa/": {
   "h": "3b97fee09848",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-spain/": {
   "h": "e4db9ee588db",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-sweden/": {
   "h": "88ec0f0257bf",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-uae/": {
   "h": "9fa13541631f",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-uk/": {
-  "h": "1260b03f290c",
-  "d": "2026-11-27"
+  "h": "5b9ce5e4bc03",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/igaming-development-company-usa/": {
   "h": "f7c00c31194e",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-maintenance-debugging/": {
-  "h": "1139ab978d75",
-  "d": "2026-11-27"
+  "h": "5e49cf80519f",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/igaming-mvp-consultancy/": {
-  "h": "8e3ef3a50c08",
-  "d": "2026-12-09"
+  "h": "ca3dd99f3ff5",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/igaming-mvp-development-company-usa/": {
   "h": "e78e2aba634e",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-startup-consulting/": {
   "h": "e741e97af057",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-ui-ux-design/": {
   "h": "ac28a2d0acd8",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/igaming-wireframe-design/": {
   "h": "195cbb5b6322",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/": {
   "h": "7ffc06d63814",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/industries/crypto-gambling-platforms/": {
-  "h": "e2950ddf6060",
-  "d": "2026-12-24"
+  "h": "309f5bfb5cba",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/industries/game-aggregators/": {
   "h": "56d5b0ad32eb",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/industries/igaming-startups/": {
   "h": "abaabe5e4c83",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/industries/": {
   "h": "748254985b66",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/industries/investors-enterprises/": {
   "h": "ed5784780878",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/industries/online-casino-operators/": {
   "h": "27c61419f3c1",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/industries/sports-betting-operators/": {
   "h": "dda45c7d311c",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/kyc-aml-api-integration/": {
   "h": "f1c554507d12",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/liquidity-management-system/": {
-  "h": "9e04eeee6afa",
-  "d": "2026-11-27"
+  "h": "790867c772ca",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/live-casino-app-development/": {
   "h": "60c9005def64",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/mvp-to-scale-roadmap/": {
   "h": "5d661b0cd208",
-  "d": "2026-12-09"
+  "d": "2026-12-09",
+  "p": "2026-09-24"
  },
  "/payment-gateway-integration/": {
   "h": "e832207000fd",
-  "d": "2026-12-09"
+  "d": "2026-12-09",
+  "p": "2026-09-24"
  },
  "/peer-to-peer-betting-system/": {
   "h": "b4ee9db3415f",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/performance-optimization/": {
   "h": "d0fb786cc03b",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/progressive-jackpot-slot-games/": {
-  "h": "f295ae7a79bf",
-  "d": "2026-12-10"
+  "h": "47b3a213df86",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/real-money-casino-app-development/": {
-  "h": "909d402958a5",
-  "d": "2026-11-27"
+  "h": "a8a115054e8d",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/real-time-odds-engine/": {
   "h": "0acc2fefd2bc",
-  "d": "2026-12-09"
+  "d": "2026-12-09",
+  "p": "2026-09-24"
  },
  "/resources/casino-app-development-guide/": {
-  "h": "c7fb32714e94",
-  "d": "2026-12-24"
+  "h": "76358cf3a7dd",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/casino-lobby-design-guide/": {
   "h": "1e76d870889e",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/resources/casino-security-guide/": {
-  "h": "d5ee372f4491",
-  "d": "2026-11-27"
+  "h": "2a91f0b7bd7d",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/casino-software-cost-guide/": {
   "h": "1d4aab0a547f",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/resources/how-betting-exchanges-work/": {
   "h": "7d41b4ba3adf",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/resources/how-to-build-online-casino/": {
-  "h": "68e90ae9ea45",
-  "d": "2026-12-24"
+  "h": "11a2391706d3",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/how-to-launch-igaming-startup/": {
   "h": "c973d6e806cf",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/resources/igaming-api-integration-guide/": {
   "h": "4acba9e3f216",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/resources/igaming-maintenance-best-practices/": {
-  "h": "2eb0c12ef4c6",
-  "d": "2026-11-27"
+  "h": "c176b7cc8143",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/igaming-mvp-guide/": {
-  "h": "caebbfae49d5",
-  "d": "2026-11-27"
+  "h": "ef40f01fb260",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/igaming-ui-ux-best-practices/": {
-  "h": "1f640255abe2",
-  "d": "2026-11-27"
+  "h": "3f6944fdc766",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/": {
   "h": "ed98c905f36f",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/resources/payment-gateway-for-casino/": {
   "h": "90e760af2b2f",
-  "d": "2026-12-09"
+  "d": "2026-12-09",
+  "p": "2026-09-24"
  },
  "/resources/slot-game-development-guide/": {
-  "h": "0f6823ade95e",
-  "d": "2026-12-10"
+  "h": "464e9eb6a2f9",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/slot-game-math-rtp/": {
-  "h": "4b2e08a21ce0",
-  "d": "2026-11-27"
+  "h": "b72ece584bc5",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/slot-game-rng-explained/": {
-  "h": "8c956dee5d99",
-  "d": "2026-11-27"
+  "h": "499dd1dbf95a",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/sports-exchange-vs-sportsbook/": {
-  "h": "d31f2f09ac47",
-  "d": "2026-12-09"
+  "h": "6608db5bd142",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/rng-integration-testing/": {
   "h": "23bcb624e456",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-09-24"
  },
  "/security-audit-penetration-testing/": {
-  "h": "d6228ca10f4d",
-  "d": "2026-11-27"
+  "h": "98065e82b311",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/services/": {
   "h": "0a6a580931e8",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/slot-game-development/": {
-  "h": "ac92be9202e9",
-  "d": "2026-12-09"
+  "h": "234df39e7fc4",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/slot-game-development-company-uk/": {
   "h": "cb9857745cbc",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/slot-game-math-rng/": {
-  "h": "fd9d5adb69aa",
-  "d": "2026-11-27"
+  "h": "956933fe5eb7",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/solutions/crypto-casino-solutions/": {
   "h": "b7510962046b",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/solutions/custom-igaming-software-solutions/": {
   "h": "02161875c04b",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/solutions/enterprise-igaming-platforms/": {
   "h": "0ed91117ea91",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/solutions/igaming-startup-solutions/": {
   "h": "4d15448f7396",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/solutions/": {
   "h": "f3a9237d60af",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/solutions/real-money-gaming-solutions/": {
   "h": "8beada732968",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/solutions/white-label-casino-solutions/": {
-  "h": "0681c6d9c925",
-  "d": "2026-12-24"
+  "h": "bc8f3765b7ea",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/sports-exchange-development/": {
-  "h": "7693121bee01",
-  "d": "2026-12-09"
+  "h": "30970b975c97",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/sports-exchange-development-company-canada/": {
   "h": "6107d62062ed",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-09-24"
  },
  "/sports-trading-platform/": {
-  "h": "e512997abd62",
-  "d": "2026-11-27"
+  "h": "9178fc5add49",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/sportsbook-mvp-development/": {
   "h": "550f5baf7d02",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/sportsbook-ui-ux-design/": {
   "h": "59c052350634",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/unity-slot-game-development/": {
-  "h": "196548a2563e",
-  "d": "2026-11-27"
+  "h": "e87ce32844dc",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/white-label-casino-software/": {
-  "h": "1975af5956b9",
-  "d": "2026-12-09"
+  "h": "5f6d055b5a9c",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/igaming-certification-testing-guide/": {
   "h": "c56809043026",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/igaming-software-providers/": {
-  "h": "fd129bba95a6",
-  "d": "2026-12-09"
+  "h": "9f966bffbad8",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/igaming-software-development/": {
   "h": "4a1894153be8",
-  "d": "2026-12-09"
+  "d": "2026-12-09",
+  "p": "2026-09-24"
  },
  "/resources/igaming-software-development-cost/": {
-  "h": "29d8a762d69e",
-  "d": "2026-11-27"
+  "h": "1d95c62845e2",
+  "d": "2027-01-01",
+  "p": "2026-09-24"
  },
  "/resources/igaming-software-development-process/": {
   "h": "9de75d026169",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/resources/igaming-tech-stack/": {
   "h": "d97110117bdd",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/resources/hire-igaming-software-developers/": {
   "h": "400b63bd2473",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-24"
  },
  "/resources/igaming-platform-sla-uptime-guide/": {
   "h": "dcef0e44614d",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-25"
  },
  "/casino-game-development/": {
-  "h": "68afdb788322",
-  "d": "2026-12-10"
+  "h": "0b886ddd01b5",
+  "d": "2027-01-01",
+  "p": "2026-09-27"
  },
  "/igaming-payment-solutions/": {
   "h": "e37b6ff3445b",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-27"
  },
  "/sportsbook-payment-software/": {
-  "h": "2a0a6ec074a2",
-  "d": "2026-11-27"
+  "h": "4ad4459230e9",
+  "d": "2027-01-01",
+  "p": "2026-09-27"
  },
  "/psp-integration-casino/": {
-  "h": "8cb2058fa0be",
-  "d": "2026-12-09"
+  "h": "7da4715aed3d",
+  "d": "2027-01-01",
+  "p": "2026-09-29"
  },
  "/igaming-kyc-solutions/": {
   "h": "da5934c6b85e",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-09-29"
  },
  "/sportsbook-software/": {
-  "h": "50ec2a5bd2de",
-  "d": "2026-12-09"
+  "h": "d5f0b6408e62",
+  "d": "2027-01-01",
+  "p": "2026-10-01"
  },
  "/sportsbook-software-platform/": {
-  "h": "60678ff34c23",
-  "d": "2026-11-27"
+  "h": "25b09d2da7ba",
+  "d": "2027-01-01",
+  "p": "2026-10-01"
  },
  "/turnkey-sportsbook-software/": {
-  "h": "eb0acf74a8d3",
-  "d": "2026-12-09"
+  "h": "158ac30c01c4",
+  "d": "2027-01-01",
+  "p": "2026-10-15"
  },
  "/sportsbook-software-cost/": {
-  "h": "e2a9025d44a3",
-  "d": "2026-11-27"
+  "h": "e6567a2dcfd7",
+  "d": "2027-01-01",
+  "p": "2026-10-15"
  },
  "/sportsbook-software-features/": {
-  "h": "ed92d45e09a9",
-  "d": "2026-11-27"
+  "h": "d2fdb3eac173",
+  "d": "2027-01-01",
+  "p": "2026-10-17"
  },
  "/price-per-head-sportsbook-software/": {
-  "h": "eb28f03dc0ee",
-  "d": "2026-11-27"
+  "h": "226e0cf9b193",
+  "d": "2027-01-01",
+  "p": "2026-10-17"
  },
  "/top-sportsbook-software-companies/": {
-  "h": "e69158589f53",
-  "d": "2026-11-27"
+  "h": "2d05d9b30f9d",
+  "d": "2027-01-01",
+  "p": "2026-10-19"
  },
  "/white-label-igaming-solutions/": {
-  "h": "6c2986d1f98c",
-  "d": "2026-11-27"
+  "h": "8e31f90f5502",
+  "d": "2027-01-01",
+  "p": "2026-10-19"
  },
  "/white-label-casino-cost/": {
-  "h": "690de7b0e73e",
-  "d": "2026-11-27"
+  "h": "90e19b0cb544",
+  "d": "2027-01-01",
+  "p": "2026-10-22"
  },
  "/turnkey-igaming-solutions/": {
-  "h": "9b3f76287290",
-  "d": "2026-12-09"
+  "h": "ed45b8f19afb",
+  "d": "2027-01-01",
+  "p": "2026-10-22"
  },
  "/custom-white-label-igaming-software/": {
-  "h": "2e934f4cc307",
-  "d": "2026-11-27"
+  "h": "4428501b9b95",
+  "d": "2027-01-01",
+  "p": "2026-10-24"
  },
  "/online-casino-software/": {
-  "h": "969a3ba6420c",
-  "d": "2026-12-09"
+  "h": "845575f2e1b3",
+  "d": "2027-01-01",
+  "p": "2026-10-24"
  },
  "/how-to-start-an-online-casino/": {
-  "h": "416a10f33385",
-  "d": "2026-11-27"
+  "h": "ec01e3789a97",
+  "d": "2027-01-01",
+  "p": "2026-10-24"
  },
  "/start-an-online-casino/": {
-  "h": "5b7e1d165f75",
-  "d": "2026-11-27"
+  "h": "e190c5b16e0b",
+  "d": "2027-01-01",
+  "p": "2026-10-24"
  },
  "/casino-software-provider/": {
-  "h": "68a38306418e",
-  "d": "2026-11-27"
+  "h": "111d68e1fa11",
+  "d": "2027-01-01",
+  "p": "2026-10-25"
  },
  "/igaming-platform-provider/": {
-  "h": "a5b8de6f537d",
-  "d": "2026-12-09"
+  "h": "4b78e267b6d5",
+  "d": "2027-01-01",
+  "p": "2026-10-25"
  },
  "/casino-platform-provider/": {
-  "h": "5a949d3ed3fe",
-  "d": "2026-11-27"
+  "h": "f7073ffa6785",
+  "d": "2027-01-01",
+  "p": "2026-10-26"
  },
  "/online-casino-business/": {
-  "h": "48ed02f1fc4a",
-  "d": "2026-11-27"
+  "h": "b3389c6421b0",
+  "d": "2027-01-01",
+  "p": "2026-10-26"
  },
  "/igaming-solutions/": {
-  "h": "00d45a1a4b04",
-  "d": "2026-11-27"
+  "h": "76a16345af06",
+  "d": "2027-01-01",
+  "p": "2026-10-27"
  },
  "/igaming-server-solutions/": {
-  "h": "023c0ed4c8f4",
-  "d": "2026-11-27"
+  "h": "aa1fa5e1ee84",
+  "d": "2027-01-01",
+  "p": "2026-10-27"
  },
  "/igaming-crm-solutions/": {
-  "h": "12c06c704637",
-  "d": "2026-11-27"
+  "h": "da1b0503f4c3",
+  "d": "2027-01-01",
+  "p": "2026-10-28"
  },
  "/igaming-retargeting-solutions/": {
-  "h": "57cdfaff6ff9",
-  "d": "2026-11-27"
+  "h": "b05b86522a0e",
+  "d": "2027-01-01",
+  "p": "2026-10-28"
  },
  "/live-casino-software/": {
-  "h": "fdf7f40edda0",
-  "d": "2026-11-27"
+  "h": "4df84057c1b1",
+  "d": "2027-01-01",
+  "p": "2026-10-29"
  },
  "/crypto-casino-software/": {
-  "h": "62edd8498c44",
-  "d": "2026-12-09"
+  "h": "6422023db25c",
+  "d": "2027-01-01",
+  "p": "2026-10-29"
  },
  "/slot-game-development-company/": {
-  "h": "ae04c5119a64",
-  "d": "2026-11-27"
+  "h": "5079ac1f0c4b",
+  "d": "2027-01-01",
+  "p": "2026-10-30"
  },
  "/casino-game-development-company/": {
-  "h": "f16ed914546a",
-  "d": "2026-11-27"
+  "h": "88f66cca6164",
+  "d": "2027-01-01",
+  "p": "2026-10-30"
  },
  "/poker-game-development/": {
-  "h": "cfd5f039eb2c",
-  "d": "2026-11-27"
+  "h": "111cbaf54a93",
+  "d": "2027-01-01",
+  "p": "2026-11-11"
  },
  "/rummy-game-development/": {
-  "h": "d64c2829dbab",
-  "d": "2026-11-27"
+  "h": "412a8961b9d0",
+  "d": "2027-01-01",
+  "p": "2026-11-11"
  },
  "/fantasy-sports-software/": {
-  "h": "f09ab81d21b7",
-  "d": "2026-11-27"
+  "h": "b415a5196bd9",
+  "d": "2027-01-01",
+  "p": "2026-11-12"
  },
  "/sports-betting-app-development/": {
-  "h": "3d1d009abac5",
-  "d": "2026-11-27"
+  "h": "19d9ab18ecd1",
+  "d": "2027-01-01",
+  "p": "2026-11-12"
  },
  "/casino-game-development-cost/": {
-  "h": "d43d93082547",
-  "d": "2026-11-27"
+  "h": "dd060c75887f",
+  "d": "2027-01-01",
+  "p": "2026-11-14"
  },
  "/slot-game-development-cost/": {
-  "h": "5abd1cc08570",
-  "d": "2026-11-27"
+  "h": "af350e6bce12",
+  "d": "2027-01-01",
+  "p": "2026-11-14"
  },
  "/crypto-sportsbook-software/": {
-  "h": "5db2596eaaf7",
-  "d": "2026-11-27"
+  "h": "c8e951073830",
+  "d": "2027-01-01",
+  "p": "2026-11-15"
  },
  "/igaming-platform-development/": {
-  "h": "cff6ae6f8c75",
-  "d": "2026-11-27"
+  "h": "f8b6749008ad",
+  "d": "2027-01-01",
+  "p": "2026-11-15"
  },
  "/lottery-software-development/": {
-  "h": "f36659495f87",
-  "d": "2026-11-27"
+  "h": "cad60dd43a5f",
+  "d": "2027-01-01",
+  "p": "2026-11-17"
  },
  "/bingo-game-development/": {
-  "h": "b58fe9b51e9f",
-  "d": "2026-11-27"
+  "h": "b952885be538",
+  "d": "2027-01-01",
+  "p": "2026-11-17"
  },
  "/casino-api-integration/": {
-  "h": "367b32f4daf4",
-  "d": "2026-11-27"
+  "h": "350b9702ce81",
+  "d": "2027-01-01",
+  "p": "2026-11-23"
  },
  "/igaming-affiliate-software/": {
-  "h": "ed51427dc79a",
-  "d": "2026-11-27"
+  "h": "053233cd37fb",
+  "d": "2027-01-01",
+  "p": "2026-11-23"
  },
  "/turnkey-slot-game-development/": {
   "h": "c769ad255d69",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-11-25"
  },
  "/bookmaker-software/": {
   "h": "aa617905f9d2",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-11-25"
  },
  "/esports-betting-software/": {
   "h": "ae53e05245b9",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-11-26"
  },
  "/virtual-sports-betting-software/": {
   "h": "520624643284",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-11-26"
  },
  "/blackjack-game-development/": {
   "h": "8db3d2e36cc6",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-11-27"
  },
  "/roulette-game-development/": {
   "h": "9843d0617f9f",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-11-27"
  },
  "/crash-game-development/": {
   "h": "89c9aeb971ae",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-11-28"
  },
  "/casino-bonus-system-software/": {
   "h": "76a962d1174a",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "p": "2026-11-27"
  },
  "/igaming-fraud-detection-software/": {
   "h": "8982d1369ae8",
-  "d": "2026-11-29"
+  "d": "2026-11-29",
+  "p": "2026-11-29"
  },
  "/responsible-gambling-software-development/": {
   "h": "5192dac0d9ef",
-  "d": "2026-11-29"
+  "d": "2026-11-29",
+  "p": "2026-11-29"
  },
  "/white-label-sportsbook/": {
   "h": "24155b25c058",
-  "d": "2026-11-30"
+  "d": "2026-11-30",
+  "p": "2026-11-30"
  },
  "/baccarat-game-development/": {
   "h": "00c773b51b0a",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-12-01"
  },
  "/resources/custom-vs-white-label-casino/": {
   "h": "d37f75f1e5c9",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-12-02"
  },
  "/resources/anjouan-gaming-license/": {
   "h": "ef40d198bfb4",
-  "d": "2026-12-01"
+  "d": "2026-12-01",
+  "p": "2026-12-01"
  },
  "/player-account-management-system/": {
   "h": "cff71bd507b4",
-  "d": "2026-12-02"
+  "d": "2026-12-02",
+  "p": "2026-12-02"
  },
  "/white-label-casino-with-license/": {
   "h": "782e3e3b20ed",
-  "d": "2026-12-09"
+  "d": "2026-12-09",
+  "p": "2026-12-03"
  },
  "/sweepstakes-casino-development/": {
   "h": "dd7131ece2e1",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-12-04"
  },
  "/sportsbook-risk-management-software/": {
   "h": "718f0fd73b01",
-  "d": "2026-12-03"
+  "d": "2026-12-03",
+  "p": "2026-12-03"
  },
  "/igaming-geolocation-compliance/": {
   "h": "b38c685b1bf9",
-  "d": "2026-12-04"
+  "d": "2026-12-04",
+  "p": "2026-12-04"
  },
  "/slot-game-art-design/": {
   "h": "c2d746ccb000",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-12-05"
  },
  "/igaming-data-analytics/": {
   "h": "131a087dff87",
-  "d": "2026-12-05"
+  "d": "2026-12-05",
+  "p": "2026-12-05"
  },
  "/resources/how-to-start-a-sportsbook/": {
   "h": "043e217039dd",
-  "d": "2026-12-05"
+  "d": "2026-12-05",
+  "p": "2026-12-05"
  },
  "/casino-wallet-integration/": {
-  "h": "4582c933e29a",
-  "d": "2026-12-06"
+  "h": "e889f0cd3132",
+  "d": "2027-01-01",
+  "p": "2026-12-06"
  },
  "/prediction-market-platform-development/": {
   "h": "4ecc21c461a2",
-  "d": "2026-12-06"
+  "d": "2026-12-06",
+  "p": "2026-12-06"
  },
  "/fish-table-game-development/": {
   "h": "ddbca48519e6",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-12-08"
  },
  "/remote-gaming-server-development/": {
   "h": "144ad4e77ef8",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-12-08"
  },
  "/resources/gli-19-certification/": {
   "h": "a9a597bfa932",
-  "d": "2026-12-09"
+  "d": "2026-12-09",
+  "p": "2026-12-09"
  },
  "/resources/how-online-casinos-make-money/": {
   "h": "ca4ed4dd23bc",
-  "d": "2026-12-08"
+  "d": "2026-12-08",
+  "p": "2026-12-08"
  },
  "/resources/online-casino-architecture/": {
   "h": "455e4274e78b",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-12-10"
  },
  "/resources/sports-betting-license/": {
   "h": "2e534b08cb11",
-  "d": "2026-12-09"
+  "d": "2026-12-09",
+  "p": "2026-12-09"
  },
  "/resources/sportradar-vs-genius-sports/": {
   "h": "cda7cf8ac537",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-12-10"
  },
  "/megaways-slot-development/": {
   "h": "f208e9a3c73e",
-  "d": "2026-12-10"
+  "d": "2026-12-10",
+  "p": "2026-12-10"
  },
  "/gambling-merchant-account/": {
   "h": "191cc142da2a",
-  "d": "2026-12-11"
+  "d": "2026-12-11",
+  "p": "2026-12-11"
  },
  "/social-casino-app-development/": {
   "h": "e041f9733f13",
-  "d": "2026-12-11"
+  "d": "2026-12-11",
+  "p": "2026-12-11"
  },
  "/white-label-to-own-platform-migration/": {
   "h": "31e76801f9f4",
-  "d": "2026-12-13"
+  "d": "2026-12-13",
+  "p": "2026-12-13"
  },
  "/resources/b2b-vs-b2c-igaming/": {
   "h": "76a6672a9f43",
-  "d": "2026-12-13"
+  "d": "2026-12-13",
+  "p": "2026-12-13"
  },
  "/casino-loyalty-program-software/": {
   "h": "ac965c676d05",
-  "d": "2026-12-14"
+  "d": "2026-12-14",
+  "p": "2026-12-14"
  },
  "/resources/choose-white-label-casino-provider/": {
   "h": "af96a0dabfe1",
-  "d": "2026-12-14"
+  "d": "2026-12-14",
+  "p": "2026-12-14"
  },
  "/resources/curacao-gaming-license/": {
   "h": "ccfa2d51076f",
-  "d": "2026-12-14"
+  "d": "2026-12-14",
+  "p": "2026-12-14"
  },
  "/resources/white-label-vs-turnkey-casino/": {
   "h": "ec7b8e64e5e7",
-  "d": "2026-12-14"
+  "d": "2026-12-14",
+  "p": "2026-12-14"
  },
  "/plinko-game-development/": {
   "h": "30c43edc270f",
-  "d": "2026-12-15"
+  "d": "2026-12-15",
+  "p": "2026-12-15"
  },
  "/resources/betting-exchange-matching-engine/": {
   "h": "d1b1c064c2d0",
-  "d": "2026-12-15"
+  "d": "2026-12-15",
+  "p": "2026-12-15"
  },
  "/betfair-api-integration/": {
   "h": "f2678ab0d24f",
-  "d": "2026-12-16"
+  "d": "2026-12-16",
+  "p": "2026-12-16"
  },
  "/resources/ukgc-licence-requirements/": {
   "h": "fca1c8bef638",
-  "d": "2026-12-16"
+  "d": "2026-12-16",
+  "p": "2026-12-16"
  },
  "/gambling-age-verification-integration/": {
   "h": "240d41923522",
-  "d": "2026-12-18"
+  "d": "2026-12-18",
+  "p": "2026-12-18"
  },
  "/resources/igaming-glossary/": {
   "h": "3ea0bd28fd86",
-  "d": "2026-12-18"
+  "d": "2026-12-18",
+  "p": "2026-12-18"
  },
  "/horse-racing-betting-software/": {
   "h": "559367bd6db3",
-  "d": "2026-12-18"
+  "d": "2026-12-18",
+  "p": "2026-12-18"
  },
  "/igaming-payment-orchestration/": {
   "h": "14952d45fba5",
-  "d": "2026-12-18"
+  "d": "2026-12-18",
+  "p": "2026-12-18"
  },
  "/gamstop-integration/": {
   "h": "8b89482059ea",
-  "d": "2026-12-19"
+  "d": "2026-12-19",
+  "p": "2026-12-19"
  },
  "/casino-website-development/": {
   "h": "56713af24c5c",
-  "d": "2026-12-19"
+  "d": "2026-12-19",
+  "p": "2026-12-19"
  },
  "/sports-odds-feed-integration/": {
   "h": "4d3192801434",
-  "d": "2026-12-21"
+  "d": "2026-12-21",
+  "p": "2026-12-21"
  },
  "/resources/igaming-player-retention/": {
-  "h": "34ff156fb7f0",
-  "d": "2026-12-21"
+  "h": "7104c5293d6d",
+  "d": "2027-01-01",
+  "p": "2026-12-21"
  },
  "/resources/seamless-vs-transfer-wallet/": {
   "h": "7367f8cdaf68",
-  "d": "2026-12-21"
+  "d": "2026-12-21",
+  "p": "2026-12-21"
  },
  "/bet-builder-software/": {
   "h": "a8e7132d0b00",
-  "d": "2026-12-21"
+  "d": "2026-12-21",
+  "p": "2026-12-21"
  },
  "/resources/online-casino-license-cost/": {
   "h": "2dc1954a36b5",
-  "d": "2026-12-22"
+  "d": "2026-12-22",
+  "p": "2026-12-22"
  },
  "/casino-back-office-software/": {
   "h": "784928e1ebbd",
-  "d": "2026-12-22"
+  "d": "2026-12-22",
+  "p": "2026-12-22"
  },
  "/resources/igaming-kyc-providers-compared/": {
   "h": "16053eec23d9",
-  "d": "2026-12-23"
+  "d": "2026-12-23",
+  "p": "2026-12-23"
  },
  "/live-betting-software/": {
-  "h": "e0fea5ab91ec",
-  "d": "2026-12-23"
+  "h": "75cc8f5af3b1",
+  "d": "2027-01-01",
+  "p": "2026-12-23"
  },
  "/multi-brand-casino-platform/": {
   "h": "597eb21f9242",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-12-24"
  },
  "/resources/us-igaming-states-guide/": {
   "h": "26ec76f5b4a7",
-  "d": "2026-12-24"
+  "d": "2026-12-24",
+  "p": "2026-12-24"
  },
  "/resources/betting-exchange-commission/": {
   "h": "e6ceb46437b9",
-  "d": "2026-12-26"
+  "d": "2026-12-26",
+  "p": "2026-12-26"
  },
  "/resources/slot-game-features/": {
   "h": "69cb91160938",
-  "d": "2026-12-26"
+  "d": "2026-12-26",
+  "p": "2026-12-26"
  },
  "/igaming-devops-services/": {
   "h": "4a091de0a2be",
-  "d": "2026-12-26"
+  "d": "2026-12-26",
+  "p": "2026-12-26"
  },
  "/resources/ggr-ngr-igaming/": {
   "h": "41ac25a0a525",
-  "d": "2026-12-26"
+  "d": "2026-12-26",
+  "p": "2026-12-26"
  },
  "/ddos-protection-igaming/": {
   "h": "60a78b90d890",
-  "d": "2026-12-27"
+  "d": "2026-12-27",
+  "p": "2026-12-27"
  },
  "/igaming-chargeback-management/": {
   "h": "09030991216b",
-  "d": "2026-12-27"
+  "d": "2026-12-27",
+  "p": "2026-12-27"
  },
  "/open-banking-casino-payments/": {
   "h": "3d40f2b513a7",
-  "d": "2026-12-28"
+  "d": "2026-12-28",
+  "p": "2026-12-28"
  },
  "/resources/sportsbook-hold-and-margin/": {
   "h": "f9750c5c943d",
-  "d": "2026-12-28"
+  "d": "2026-12-28",
+  "p": "2026-12-28"
  },
  "/resources/malta-gaming-license/": {
   "h": "b05338b0c486",
-  "d": "2026-12-29"
+  "d": "2026-12-29",
+  "p": "2026-12-29"
  },
  "/hold-and-win-slot-development/": {
   "h": "c20996d336f1",
-  "d": "2026-12-29"
+  "d": "2026-12-29",
+  "p": "2026-12-29"
  }
 }

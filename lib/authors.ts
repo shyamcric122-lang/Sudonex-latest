@@ -1,5 +1,6 @@
 import authorsData from '@/data/authors.json';
 import { getPage } from '@/lib/content';
+import LASTMOD from '@/data/lastmod.json';
 
 export interface Author {
   name: string;
@@ -24,10 +25,11 @@ export function authorsForPath(path: string): { author: Author; reviewer: Author
   const config = BY_LAYER[layer] || DEFAULT;
   const author = AUTHORS[config.author];
   const reviewer = AUTHORS[config.reviewer];
-  // Honest date: reflect the current build/deploy date instead of fabricating
-  // per-page publish/update timestamps (a manipulative freshness signal).
-  const TODAY = new Date().toISOString().slice(0, 10);
-  return { author, reviewer, published: TODAY, lastUpdated: TODAY };
+  // Real dates from data/lastmod.json: p = first published (git history), d = last content change.
+  // Same source as the sitemap, so a redeploy never changes a page's dates.
+  const lm = (LASTMOD as Record<string, { d: string; p?: string }>)[path];
+  const lastUpdated = lm?.d ?? '2026-11-26';
+  return { author, reviewer, published: lm?.p ?? lastUpdated, lastUpdated };
 }
 
 export function organizationSchema() {
